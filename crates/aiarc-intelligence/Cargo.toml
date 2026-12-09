@@ -1,0 +1,40 @@
+[package]
+name = "aiarc-intelligence"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+image-search-probe = []
+video-search-probe = ["image-search-probe"]
+
+[[example]]
+name = "phase5_image_search"
+required-features = ["image-search-probe"]
+
+[[example]]
+name = "phase5_text_image_search"
+required-features = ["image-search-probe"]
+
+[[example]]
+name = "phase5_video_search"
+required-features = ["video-search-probe"]
+
+[dependencies]
+aiarc-core = { path = "../aiarc-core", default-features = false, features = ["private-output"] }
+aiarc-format = { path = "../aiarc-format" }
+blake3 = "1"
+rusqlite = { version = "0.43", default-features = false, features = ["bundled", "fallible_uint", "hooks", "limits", "serialize"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+cc = "1"
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Security_Authorization", "Win32_Storage_FileSystem"] }

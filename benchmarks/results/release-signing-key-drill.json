@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cli_sha256": "c40ed6aa4836ba2c5f63d0ab85815db7a3cd32d72a881730bd6e46d0afc6add8",
+  "disposable_keys": true,
+  "approvals": [
+    {
+      "revision": 1,
+      "key_sha256": "4b9d15dc9867b56f206ef5ac15d53b63ddabd1f42993cd4895b9eb24bc09e2db",
+      "archive_sha256": "22dda845ec320a62807031809d722bc11aee72339de40fa62479e1b85f09926b"
+    },
+    {
+      "revision": 2,
+      "key_sha256": "c8a797c56032f0a63c6a5f8b5874a8f4e80a3ebbd4ce7cdc1f60a6c643077492",
+      "archive_sha256": "69528e806cfacf8e5727096a5e2d77fd8572af68e36af1ff6e6509afac41504c"
+    }
+  ],
+  "checks": {
+    "baseline_recipient_acceptance": true,
+    "backup_restored_with_same_public_key_and_signature": true,
+    "wrong_passphrase_rejected_without_output": true,
+    "truncated_backup_rejected_without_output": true,
+    "next_key_rejected_before_approval": true,
+    "approved_current_release_accepted": true,
+    "retired_key_for_current_archive_rejected": true,
+    "retired_signature_with_current_pin_exit_3": true,
+    "previous_revision_rejected": true,
+    "old_archive_signed_by_current_key_rejected": true
+  },
+  "date_jst": "2026-12-09",
+  "approval_channel": "local_simulation",
+  "drill_sha256": "e0eeedf267c6d1a7e292e08252354364b489409dd7ad953ac0bf99a4647b3628",
+  "cargo": {
+    "exit_codes": {
+      "fmt": 0,
+      "clippy": 0,
+      "test": 0,
+      "release": 0
+    },
+    "tests_passed": 61,
+    "tests_failed": 0,
+    "tests_ignored": 1
+  }
+}

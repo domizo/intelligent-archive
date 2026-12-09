@@ -1,0 +1,23 @@
+@echo off
+setlocal DisableDelayedExpansion
+set "IA_PROBE_MEDIA=%~dp0"
+set "IA_PROBE_QUIET="
+if /I "%~1"=="--quiet" set "IA_PROBE_QUIET=1"
+set "IA_PROBE_PS=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
+if exist "%SystemRoot%\Sysnative\WindowsPowerShell\v1.0\powershell.exe" set "IA_PROBE_PS=%SystemRoot%\Sysnative\WindowsPowerShell\v1.0\powershell.exe"
+"%IA_PROBE_PS%" -NoLogo -NoProfile -NonInteractive -Command ^
+  "$ErrorActionPreference='Stop'; try {" ^
+  "$kit=Join-Path $env:IA_PROBE_MEDIA '__JOB__-kit.zip'; $drive=[IO.DriveInfo]::new([IO.Path]::GetPathRoot($env:LOCALAPPDATA)); if ($drive.DriveType -ne 'Fixed' -or $drive.DriveFormat -ne 'NTFS') {throw 'LOCALAPPDATA must be on fixed local NTFS.'};" ^
+  "$base=[IO.DirectoryInfo]::new($env:LOCALAPPDATA); while ($null -ne $base) {if ($base.Attributes -band [IO.FileAttributes]::ReparsePoint) {throw 'Use a physical local directory.'}; $base=$base.Parent};" ^
+  "$name='__JOB__-'+[guid]::NewGuid().ToString('N'); $work=Join-Path $env:LOCALAPPDATA $name; $utf8=[Text.UTF8Encoding]::new($false); Add-Type -AssemblyName System.IO.Compression.FileSystem;" ^
+  "$null=New-Item -ItemType Directory -Path $work; $local=Join-Path $work ($name+'.zip'); [IO.File]::Copy($kit,$local,$false); $inputFile=[IO.File]::Open($local,'Open','Read','Read'); try {if ((Get-FileHash -InputStream $inputFile -Algorithm SHA256).Hash -ne '__KIT_SHA256__') {throw 'Kit SHA-256 mismatch.'}; [IO.Compression.ZipFile]::ExtractToDirectory($local,$work)} finally {$inputFile.Dispose(); [IO.File]::Delete($local)};" ^
+  "$results=Join-Path $work 'results'; $null=New-Item -ItemType Directory -Path $results; $out=Join-Path $work 'stdout.log'; $err=Join-Path $work 'stderr.log'; Write-Host 'Running the native __JOB__ checks...';" ^
+  "$process=Start-Process -FilePath (Join-Path $work 'python\python.exe') -WorkingDirectory $work -ArgumentList '-I -B -X utf8 __PROBE_ARGS__' -Wait -PassThru -NoNewWindow -RedirectStandardOutput $out -RedirectStandardError $err; $code=$process.ExitCode;" ^
+  "$log='Probe exit code: '+$code+[Environment]::NewLine+[IO.File]::ReadAllText($out,$utf8)+[Environment]::NewLine+[IO.File]::ReadAllText($err,$utf8); [IO.File]::WriteAllText((Join-Path $results 'run.log'),$log,$utf8);" ^
+  "$receipt=Join-Path $results 'receipt.json'; if (-not [IO.File]::Exists($receipt)) {$code=1; $failure=@{status='failed';error='Probe produced no receipt. See run.log.'} | ConvertTo-Json; [IO.File]::WriteAllText($receipt,$failure,$utf8)};" ^
+  "[AppContext]::SetSwitch('Switch.System.IO.Compression.ZipFile.UseBackslash',$false); $output=Join-Path $work ($name+'-results.zip'); $partial=$output+'.partial'; [IO.Compression.ZipFile]::CreateFromDirectory($results,$partial,[IO.Compression.CompressionLevel]::Optimal,$true); [IO.File]::Move($partial,$output);" ^
+  "$return=Join-Path $env:IA_PROBE_MEDIA ($name+'-results.zip'); try {[IO.File]::Copy($output,$return,$false); $output=$return} catch {Write-Host 'Return the ZIP from the local result folder.'}; Write-Host ('Result ZIP: '+$output); Write-Host ('SHA-256: '+(Get-FileHash -LiteralPath $output).Hash);" ^
+  "if (-not $env:IA_PROBE_QUIET) {Start-Process -FilePath (Join-Path $env:SystemRoot 'explorer.exe') -ArgumentList ('/select,'+[char]34+$output+[char]34)}; exit $code} catch {Write-Host $_.Exception.Message; exit 1}"
+set "IA_PROBE_EXIT=%ERRORLEVEL%"
+if not "%IA_PROBE_EXIT%"=="0" if not defined IA_PROBE_QUIET pause
+exit /b %IA_PROBE_EXIT%

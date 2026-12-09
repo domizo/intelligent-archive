@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "status": "validated",
+  "kit_sha256": "839128b15ac6e8f9c42695b86101cdd1c4c004429429d389ec3707b33a04b888",
+  "return_sha256": "7454e17c68c0cad4aa2f5273622928bd33031609e59f7b99e97fcd44343445fe",
+  "macos_cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94",
+  "windows_receipt_sha256": "632a3d2be832491b9023d2836d15b8a5c048b2a5ef8edcf278b025f01b47075b",
+  "windows_native_receipt": {
+    "schema_version": 1,
+    "job": "phase5-sync-compaction-native",
+    "status": "passed",
+    "checks": [
+      "macos-inbound-and-legacy-verify",
+      "compact-and-restore-all",
+      "old-cli-append-and-current-restore",
+      "concurrent-output",
+      "ntfs-junction-and-existing-output",
+      "reject-missing-and-corrupt-history"
+    ],
+    "manifest_sha256": "d71f3919c4a633070df4430a26abaeb5c5094d3912ff557a92598c11e4271f4e",
+    "environment": {
+      "system": "Windows",
+      "machine": "AMD64",
+      "bits": 64,
+      "version": "10.0.22631",
+      "python": "3.13.17",
+      "process_machine": "0x0000",
+      "native_machine": "0x8664",
+      "wine": false,
+      "filesystem": "NTFS",
+      "drive_type": 3,
+      "expected_address_local": true
+    },
+    "binaries": {
+      "aiarc.exe": "a42305a77aa89aaf59c4ce949bdfc570a7d91b30ef6440447c49b246ca7e04e4",
+      "previous-aiarc.exe": "2a6b8dfe3a84332eb933c3f366773575738f9ea5e667efb7b960684d58dfcc9a"
+    },
+    "elapsed_ms": 41.9861,
+    "compaction": {
+      "schema_version": 1,
+      "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1037638,
+      "omitted_objects": 18,
+      "omitted_bytes": 1313745,
+      "ignored_entries": 1
+    },
+    "restored": [
+      {
+        "revision": 1,
+        "manifest": "916713ccccc8b1ac1a9fd664033741ec54a7fdc91ed8f8a4e2d63417963d82e9",
+        "archive_bytes": 869578,
+        "sha256": "a63ecfd690815501602c6ef1c702a774727f8c5fa2098e92ae59a575d9eaa3e9"
+      },
+      {
+        "revision": 2,
+        "manifest": "a001791dd9f6c5fb3f39b5d26e0fe3e4be807cef1e3f12ced80e9731a3b9a507",
+        "archive_bytes": 869578,
+        "sha256": "419d9b7dcb4cb735451b67a96129cd628bb79330301530b09374f287f32edd30"
+      },
+      {
+        "revision": 3,
+        "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+        "archive_bytes": 869578,
+        "sha256": "bd21889f990776bd08614fcd50136f787606ea99444ac094e55bb4394c434e68"
+      }
+    ],
+    "append": {
+      "schema_version": 1,
+      "manifest": "1d6675f2b614993fd7d727c8513213e0da99e541dffcef44095821b347e25a73",
+      "previous_manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+      "revision": 4,
+      "archive_bytes": 869578,
+      "objects_written": 1,
+      "objects_reused": 15,
+      "bytes_written": 632
+    },
+    "races": {
+      "output_exits": [
+        0,
+        7
+      ]
+    },
+    "concurrent_writer": {
+      "staged_manifest": "1d6675f2b614993fd7d727c8513213e0da99e541dffcef44095821b347e25a73",
+      "staged_objects": 1,
+      "compaction": {
+        "schema_version": 1,
+        "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+        "revisions": 3,
+        "objects_written": 24,
+        "bytes_written": 1037638,
+        "omitted_objects": 19,
+        "omitted_bytes": 1314377,
+        "ignored_entries": 1
+      },
+      "committed_after_compaction": true
+    },
+    "rejected": {
+      "junction_source": 7,
+      "junction_output_parent": 7,
+      "junction_objects": 7,
+      "missing_historical_object": 5,
+      "corrupt_historical_object": 3,
+      "missing_historical_manifest": 5,
+      "corrupt_historical_manifest": 3,
+      "existing_output": 7,
+      "output_is_source": 7,
+      "nested_output": 7,
+      "nested_output_case_alias": 7
+    },
+    "source_unchanged": true,
+    "finished_utc": "2026-12-08T14:15:14.925045+00:00"
+  },
+  "windows_to_macos": {
+    "same_store_bytes": true,
+    "macos_compaction": {
+      "schema_version": 1,
+      "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1037638,
+      "omitted_objects": 18,
+      "omitted_bytes": 1313745,
+      "ignored_entries": 1
+    },
+    "macos_restores": [
+      {
+        "revision": 1,
+        "manifest": "916713ccccc8b1ac1a9fd664033741ec54a7fdc91ed8f8a4e2d63417963d82e9",
+        "archive_bytes": 869578,
+        "sha256": "a63ecfd690815501602c6ef1c702a774727f8c5fa2098e92ae59a575d9eaa3e9"
+      },
+      {
+        "revision": 2,
+        "manifest": "a001791dd9f6c5fb3f39b5d26e0fe3e4be807cef1e3f12ced80e9731a3b9a507",
+        "archive_bytes": 869578,
+        "sha256": "419d9b7dcb4cb735451b67a96129cd628bb79330301530b09374f287f32edd30"
+      },
+      {
+        "revision": 3,
+        "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+        "archive_bytes": 869578,
+        "sha256": "bd21889f990776bd08614fcd50136f787606ea99444ac094e55bb4394c434e68"
+      }
+    ],
+    "macos_append": {
+      "schema_version": 1,
+      "manifest": "1d6675f2b614993fd7d727c8513213e0da99e541dffcef44095821b347e25a73",
+      "previous_manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+      "revision": 4,
+      "archive_bytes": 869578,
+      "objects_written": 1,
+      "objects_reused": 15,
+      "bytes_written": 632
+    }
+  },
+  "date": "2026-12-08",
+  "metrics": {
+    "windows_checks_passed": 6,
+    "windows_fault_cases_rejected": 11,
+    "input_canonical_objects": 42,
+    "input_canonical_object_bytes": 2351383,
+    "compacted_objects": 24,
+    "compacted_object_bytes": 1037638,
+    "omitted_objects": 18,
+    "omitted_object_bytes": 1313745,
+    "omitted_object_bytes_pct": 55.87116178010983,
+    "elapsed_ms_single_run_windows": 41.9861
+  },
+  "accounting": "Canonical object lengths include manifest objects. HEAD, LOCK, and temporary-file entries are separate."
+}

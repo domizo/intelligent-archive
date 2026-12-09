@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "environment": {
+    "macos": "macOS 26.6.2 arm64 / APFS",
+    "linux": "Debian 12.15 x86_64 / LinuxKit 7.0.14, Docker Desktop, offline, unprivileged",
+    "rust": "1.100.1"
+  },
+  "common_fixture": {
+    "source_object_bytes": 1581227,
+    "retained_object_bytes": 1185685,
+    "omitted_object_bytes": 395542,
+    "omitted_bytes_pct": 25.01487768675845
+  },
+  "exchange_fixture": {
+    "source_object_bytes": 2351383,
+    "retained_object_bytes": 1037638,
+    "omitted_object_bytes": 1313745,
+    "omitted_bytes_pct": 55.87116178010983
+  },
+  "macos": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94",
+    "previous_cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+    "compaction": {
+      "schema_version": 1,
+      "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1185685,
+      "omitted_objects": 7,
+      "omitted_bytes": 395542,
+      "ignored_entries": 1
+    },
+    "elapsed_ms": 170.647083,
+    "retained_archives": [
+      {
+        "revision": 1,
+        "manifest": "87a50bf86d593f77f61441bffb985aab6a85dff43b85a802ae84df0ccede0c27",
+        "archive_bytes": 1148222,
+        "basic_sha256": "a18a834ba21a63b660e38b10d0e71f8b7bab192b8e2cf02dac8b88a06a6f3adc",
+        "pre_compaction_cli_pull_verified": true
+      },
+      {
+        "revision": 2,
+        "manifest": "3335e2d38551c4ba57663c9e27a2fb0d626d182803b82a62e1d2c115762a9e7b",
+        "archive_bytes": 1049951,
+        "basic_sha256": "1a063b96fd484b441dfb2256adc6494de582138d771ecd42e26f6cab2ebd3407",
+        "pre_compaction_cli_pull_verified": true
+      },
+      {
+        "revision": 3,
+        "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+        "archive_bytes": 1082680,
+        "basic_sha256": "d952d2803a7cb3befda1e1d1ffd77579418305a37fcd13f2e8c55bc1dd96c5fa",
+        "pre_compaction_cli_pull_verified": true
+      }
+    ],
+    "source_unchanged": true,
+    "staged_upload": {
+      "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+      "objects_staged": 7,
+      "killed_before_commit": true,
+      "compacted_while_writer_waited": true
+    },
+    "rejected": {
+      "missing_historical_object": 5,
+      "corrupt_historical_object": 3,
+      "missing_historical_manifest": 5,
+      "corrupt_historical_manifest": 3,
+      "existing_output": 7,
+      "output_is_source": 7,
+      "nested_output": 7,
+      "nested_output_case_alias": 7,
+      "symbolic_historical_object": 7,
+      "symbolic_output_parent": 7,
+      "symbolic_output": 7,
+      "staging_write_failure": 5
+    },
+    "unsafe_inventory": {
+      "schema_version": 1,
+      "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1185685,
+      "omitted_objects": 7,
+      "omitted_bytes": 395542,
+      "ignored_entries": 3
+    },
+    "output_race_exits": [
+      0,
+      7
+    ],
+    "empty_compaction": {
+      "schema_version": 1,
+      "manifest": null,
+      "revisions": 0,
+      "objects_written": 0,
+      "bytes_written": 0,
+      "omitted_objects": 1,
+      "omitted_bytes": 848,
+      "ignored_entries": 0
+    },
+    "append_with_previous_cli": {
+      "schema_version": 1,
+      "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+      "previous_manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revision": 4,
+      "archive_bytes": 1443334,
+      "objects_written": 7,
+      "objects_reused": 15,
+      "bytes_written": 395542
+    }
+  },
+  "linux": {
+    "schema_version": 1,
+    "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+    "cli_sha256": "0aee2d5bc26b522ea7d866286b4f9b5e95f5dd3f4061210b33f93bd4bafa70ef",
+    "previous_cli_sha256": "81a4482e25f3eb89f7fcde9d49999a95350bf0dded189e91cf2e7b93b3aa2a07",
+    "compaction": {
+      "schema_version": 1,
+      "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1185685,
+      "omitted_objects": 7,
+      "omitted_bytes": 395542,
+      "ignored_entries": 1
+    },
+    "elapsed_ms": 90.743292,
+    "retained_archives": [
+      {
+        "revision": 1,
+        "manifest": "87a50bf86d593f77f61441bffb985aab6a85dff43b85a802ae84df0ccede0c27",
+        "archive_bytes": 1148222,
+        "basic_sha256": "a18a834ba21a63b660e38b10d0e71f8b7bab192b8e2cf02dac8b88a06a6f3adc",
+        "pre_compaction_cli_pull_verified": true
+      },
+      {
+        "revision": 2,
+        "manifest": "3335e2d38551c4ba57663c9e27a2fb0d626d182803b82a62e1d2c115762a9e7b",
+        "archive_bytes": 1049951,
+        "basic_sha256": "1a063b96fd484b441dfb2256adc6494de582138d771ecd42e26f6cab2ebd3407",
+        "pre_compaction_cli_pull_verified": true
+      },
+      {
+        "revision": 3,
+        "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+        "archive_bytes": 1082680,
+        "basic_sha256": "d952d2803a7cb3befda1e1d1ffd77579418305a37fcd13f2e8c55bc1dd96c5fa",
+        "pre_compaction_cli_pull_verified": true
+      }
+    ],
+    "source_unchanged": true,
+    "staged_upload": {
+      "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+      "objects_staged": 7,
+      "killed_before_commit": true,
+      "compacted_while_writer_waited": true
+    },
+    "rejected": {
+      "missing_historical_object": 5,
+      "corrupt_historical_object": 3,
+      "missing_historical_manifest": 5,
+      "corrupt_historical_manifest": 3,
+      "existing_output": 7,
+      "output_is_source": 7,
+      "nested_output": 7,
+      "symbolic_historical_object": 7,
+      "symbolic_output_parent": 7,
+      "symbolic_output": 7,
+      "staging_write_failure": 5
+    },
+    "unsafe_inventory": {
+      "schema_version": 1,
+      "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1185685,
+      "omitted_objects": 7,
+      "omitted_bytes": 395542,
+      "ignored_entries": 3
+    },
+    "output_race_exits": [
+      0,
+      7
+    ],
+    "empty_compaction": {
+      "schema_version": 1,
+      "manifest": null,
+      "revisions": 0,
+      "objects_written": 0,
+      "bytes_written": 0,
+      "omitted_objects": 1,
+      "omitted_bytes": 848,
+      "ignored_entries": 0
+    },
+    "append_with_previous_cli": {
+      "schema_version": 1,
+      "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+      "previous_manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revision": 4,
+      "archive_bytes": 1443334,
+      "objects_written": 7,
+      "objects_reused": 15,
+      "bytes_written": 395542
+    }
+  },
+  "macos_additional_checks": {
+    "source_advanced_while_compactor_paused_after_pinning": {
+      "schema_version": 1,
+      "manifest": "1996e09b622608c778abf4c671df29029a7ae6214d587d5786d0bc6d8539cada",
+      "previous_manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revision": 4,
+      "archive_bytes": 417,
+      "objects_written": 3,
+      "objects_reused": 1,
+      "bytes_written": 553
+    },
+    "compaction_pinned_prior_head": {
+      "schema_version": 1,
+      "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+      "revisions": 3,
+      "objects_written": 24,
+      "bytes_written": 1185685,
+      "omitted_objects": 10,
+      "omitted_bytes": 396095,
+      "ignored_entries": 1
+    },
+    "prior_archive_byte_exact": true,
+    "dictionary_compaction": {
+      "schema_version": 1,
+      "manifest": "829acefeebfc783ff00819c732986560448a59a6ced1dc65f6ae9d768a235c53",
+      "revisions": 1,
+      "objects_written": 7,
+      "bytes_written": 5270,
+      "omitted_objects": 0,
+      "omitted_bytes": 0,
+      "ignored_entries": 0
+    },
+    "dictionary_byte_exact": true
+  },
+  "pinned_head": {
+    "macos": {
+      "checks": {
+        "source_advanced_while_compaction_was_suspended": true,
+        "only_initial_revision_in_output": true,
+        "new_revision_still_restorable_in_source": true
+      },
+      "compaction": {
+        "schema_version": 1,
+        "manifest": "6d53892778c1411ec0a515ba97f42c16386717960eb7fc984dce96c437cbef5c",
+        "revisions": 1,
+        "objects_written": 214,
+        "bytes_written": 16796690,
+        "omitted_objects": 3,
+        "omitted_bytes": 19409,
+        "ignored_entries": 0
+      },
+      "source_advance": {
+        "schema_version": 1,
+        "manifest": "f0a842c7ee2da47b90c6f1e503b5805346fffe63c3805e2cc0f6ba054464b1f2",
+        "previous_manifest": "6d53892778c1411ec0a515ba97f42c16386717960eb7fc984dce96c437cbef5c",
+        "revision": 2,
+        "archive_bytes": 16788929,
+        "objects_written": 3,
+        "objects_reused": 211,
+        "bytes_written": 19409
+      },
+      "cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94"
+    },
+    "linux": {
+      "checks": {
+        "source_advanced_while_compaction_was_suspended": true,
+        "only_initial_revision_in_output": true,
+        "new_revision_still_restorable_in_source": true
+      },
+      "compaction": {
+        "schema_version": 1,
+        "manifest": "cbd01e4fc85088db7da6d8be800082c788d6901127a96e5329c3046aed3983fe",
+        "revisions": 1,
+        "objects_written": 214,
+        "bytes_written": 16796690,
+        "omitted_objects": 3,
+        "omitted_bytes": 19409,
+        "ignored_entries": 0
+      },
+      "source_advance": {
+        "schema_version": 1,
+        "manifest": "a111a9f80f5896507511d0da6408b6c4767fba9650f2674d8261ac734209b87e",
+        "previous_manifest": "cbd01e4fc85088db7da6d8be800082c788d6901127a96e5329c3046aed3983fe",
+        "revision": 2,
+        "archive_bytes": 16788929,
+        "objects_written": 3,
+        "objects_reused": 211,
+        "bytes_written": 19409
+      },
+      "cli_sha256": "0aee2d5bc26b522ea7d866286b4f9b5e95f5dd3f4061210b33f93bd4bafa70ef"
+    }
+  },
+  "exchange": {
+    "schema_version": 1,
+    "macos_cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94",
+    "macos_prior_cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+    "macos_elapsed_ms": 165.2062079992902,
+    "macos_prior_cli_restores": [
+      {
+        "schema_version": 1,
+        "manifest": "916713ccccc8b1ac1a9fd664033741ec54a7fdc91ed8f8a4e2d63417963d82e9",
+        "revision": 1,
+        "archive_bytes": 869578,
+        "sha256": "a63ecfd690815501602c6ef1c702a774727f8c5fa2098e92ae59a575d9eaa3e9"
+      },
+      {
+        "schema_version": 1,
+        "manifest": "a001791dd9f6c5fb3f39b5d26e0fe3e4be807cef1e3f12ced80e9731a3b9a507",
+        "revision": 2,
+        "archive_bytes": 869578,
+        "sha256": "419d9b7dcb4cb735451b67a96129cd628bb79330301530b09374f287f32edd30"
+      },
+      {
+        "schema_version": 1,
+        "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+        "revision": 3,
+        "archive_bytes": 869578,
+        "sha256": "bd21889f990776bd08614fcd50136f787606ea99444ac094e55bb4394c434e68"
+      }
+    ],
+    "linux": {
+      "schema_version": 1,
+      "cli_sha256": "0aee2d5bc26b522ea7d866286b4f9b5e95f5dd3f4061210b33f93bd4bafa70ef",
+      "prior_cli_sha256": "81a4482e25f3eb89f7fcde9d49999a95350bf0dded189e91cf2e7b93b3aa2a07",
+      "elapsed_ms": 86.92950000113342,
+      "compact": {
+        "schema_version": 1,
+        "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+        "revisions": 3,
+        "objects_written": 24,
+        "bytes_written": 1037638,
+        "omitted_objects": 18,
+        "omitted_bytes": 1313745,
+        "ignored_entries": 1
+      },
+      "prior_cli_restores": [
+        {
+          "schema_version": 1,
+          "manifest": "916713ccccc8b1ac1a9fd664033741ec54a7fdc91ed8f8a4e2d63417963d82e9",
+          "revision": 1,
+          "archive_bytes": 869578,
+          "sha256": "a63ecfd690815501602c6ef1c702a774727f8c5fa2098e92ae59a575d9eaa3e9"
+        },
+        {
+          "schema_version": 1,
+          "manifest": "a001791dd9f6c5fb3f39b5d26e0fe3e4be807cef1e3f12ced80e9731a3b9a507",
+          "revision": 2,
+          "archive_bytes": 869578,
+          "sha256": "419d9b7dcb4cb735451b67a96129cd628bb79330301530b09374f287f32edd30"
+        },
+        {
+          "schema_version": 1,
+          "manifest": "2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da",
+          "revision": 3,
+          "archive_bytes": 869578,
+          "sha256": "bd21889f990776bd08614fcd50136f787606ea99444ac094e55bb4394c434e68"
+        }
+      ],
+      "inventory_sha256": {
+        "HEAD": "e6f2f85b19904032d2b2bc0ecc8bf877d2f227b7d4597f0ef30ab117534bb7ca",
+        "LOCK": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "objects/f8bba24c68052d6fc15fd9a83b644745f993907e66aa61a212d22ed8f4ef936d": "14e260a99d2637c00b807a294949a9fcaaee2a2037e22b0d7d4c977aaefc37d5",
+        "objects/46b98f57d926f6f1b88e146511e7fb990cd5761f0c269660234b6e47c45a941d": "0b9b7d0b0e428a8aa12dbad05efb4db79d8c34d3f4705a9115282e4feb3c67f7",
+        "objects/33f8ea5c3fcb50833066d561f54361062352d4eade04d02d5a6419e4fbbcec40": "d80cbc6239f704b2c6ad0d5fe11c43e1c17a870fe6928a0c84840e5d23123555",
+        "objects/916713ccccc8b1ac1a9fd664033741ec54a7fdc91ed8f8a4e2d63417963d82e9": "65157bac346584e589914ec1eb66b25739f2eada17145b41d0ffad338c189d80",
+        "objects/1a91b302efe094210f6e5a81d998c3beb7724e0db39bc2ad49acf69e324445dd": "0c23f53d5b6b2e50ea1497b218d81c0efa0e04c674a54b43c131511e06c8b1e4",
+        "objects/8e0269e414950f370c6f2cec7ada174e82ded1576db1b62824689bd52c92980c": "c16694589fd077e624cbd0fb8be36e714142733afa4bd6b72e9f8f0cef6571e8",
+        "objects/a37eb8397c9cc0dff810d3b77759a67dd8f3f3eb43a8261c2dd2076ae2924168": "0479dc74f69f9635e7647974aaffec9e56e0adcb90b6bac7d822c605fbd210d9",
+        "objects/a001791dd9f6c5fb3f39b5d26e0fe3e4be807cef1e3f12ced80e9731a3b9a507": "a63d32276ddf8842ce8eba3d0c8cf2aef0d56ddf868baee04966fcb0b48c5533",
+        "objects/4214bfed171a0dbc8be5e7c412c0aa560f209d3071addf235efaeab4481e75d0": "4592bb8ab8f762accc7006a75ca06d8cb0bfef4c6462aa4eb8d1f1b2cd92450c",
+        "objects/a38cc2c0146f34e419a55f71d035d353692b6d5ed9f05d39b23bc8f409582414": "713cc77d04ed2056184e4d1f0eeeae88b895d314f7ffb5d5ab10a72b333cc995",
+        "objects/444215e20aaf78ea8ea1feee7ba27444b86488a8bd63e2b623823fd192039caf": "5adbdb39ec57328556fa8272c7d4aafb194e6c55fcaf58643befd89fc78e8a9d",
+        "objects/829b375ffd1c24e65cc96c02c890f460f887b66a058741df22fd64444dc0d74e": "13e74a20f2978df69c1d7f546184145d0c6a38f3bf06da1ce36608250de0a1f7",
+        "objects/d99d4ea1637c7c20768cced32290ca098ee74ec960807795988ea8d5e5d13b9d": "965871f12b3ecd15da3f3a37635f3b3322803c8908b12753357020f9ea1e78c3",
+        "objects/96752bfadbee7b8ae1c23527b2db6a411b29d0689ff95394e654662a3477eeb8": "3303eb5a7318ed342c130b8b57653aa858840b2bf8c062f61ddc4e078ec3c052",
+        "objects/d41c32acf7926df8f0a78b47437914177d7a01b086d775efcec096ca3b888d5c": "ea59f3ee6ff19a7c2a225054a26b0cdf69a23eb2f864d5f0728155b4390be548",
+        "objects/29b2b0d7b0f928866b97b7f8cfb1ea5a377e7e64761fdffbcc940527c2a73556": "8ed8faf2691af13cb3b072df96071e83b33ccf61f9206169c0ef4f548283c30c",
+        "objects/ef4b96d6f5374809c1bb77ef353ea67f5606f3d8889f38116781b8de49cdacd4": "1bdae82d3b3564b290d61b95017335bef6481f30c8695b6a299c987cfb631339",
+        "objects/b6d11762edb03853c1c733bee091c9b97037933dda6ac0416b2ee36f0f2b840e": "37ed09d9936f704846c962cfda80744d0188e00170e7a9ef620345264505782e",
+        "objects/63e92a1d616f037fcdd89dc3b33026c622828beebcc41c8677d67e3b145daea1": "6a7a8b5213c9ab426460b09c6a7c8373711c4d5e241507a3b35ae521a4414e81",
+        "objects/83ea9342483ae3bd825466202cfb00a9d13e4c8c58ef5d3980cb9ad965404cdb": "0332da29274d76b6362dbfd30b87688c9431e387640f50af393539ca6482861e",
+        "objects/606e19ff4571ffb0855006114a08366c541fc281bc4a71d88aff856109f35ae2": "7522c7acb3709a1c26e365a5e607bffa78a31bd17c0821f11bc1cde1b0855639",
+        "objects/9bb146a56e19902a9d749f117d636276108849b33a52b64f5dcc47d5e16862c7": "fc5df7f78239fa908b796860816771f415a8efe72036bd00054f87a255b2435d",
+        "objects/e181c1f919fa48364661326bbc30e41501de879b111b29ca364fa3333cb951a9": "a9bca7cae57ff3b75825f6dbe1076c61de1c7ee84567de43a3b9ccb47b70afc4",
+        "objects/2f68a5e2e70d2d965d70e67142a3912566e01337bcca304c53ccc713677c27da": "b4c6f8edf37479bc0e66c904d0f35eb9ceae53aeee8e2eccbacac9e55f2beee9"
+      }
+    },
+    "orphan": {
+      "manifest": "3a9432af6b6d959d98e614b66c948579be6c800b14237991476dc6325ad6c273",
+      "objects": 18,
+      "bytes": 1313745,
+      "process_exit": -9
+    },
+    "source_preserved": true,
+    "compacted_store_bytes_equal": true,
+    "full_revision_archive_bytes_equal": true
+  },
+  "regression": {
+    "rust_test_counts": {
+      "macos_default": {
+        "passed": 61,
+        "failed": 0,
+        "ignored": 1
+      },
+      "macos_all_features": {
+        "passed": 62,
+        "failed": 0,
+        "ignored": 1
+      }
+    },
+    "macos_fmt_clippy_release": "passed",
+    "linux_workspace_release": "passed",
+    "delta_sync_cli": "passed",
+    "rustsec": {
+      "dependencies": 312,
+      "advisories_matched": 0
+    },
+    "windows_cross_build": {
+      "target": "x86_64-pc-windows-gnullvm",
+      "native_runtime_tested": false,
+      "format": "PE32+ executable (console) x86-64, for MS Windows",
+      "bytes": 3442688,
+      "sha256": "a42305a77aa89aaf59c4ce949bdfc570a7d91b30ef6440447c49b246ca7e04e4"
+    }
+  },
+  "source_sha256": {
+    "crates/aiarc-core/src/sync.rs": "5e1f41d02817c49b186e6aa5598d64645ca1e11cf712e7fa4034eb52424b4bdb",
+    "crates/aiarc-core/src/sync_store.rs": "4dfb57e2f909be4c22ac14227e98c3e5354408244c8ecebaae3b8a5895cbfd8d",
+    "crates/aiarc-cli/src/sync.rs": "21cbeed7127dcfadb1a11678c1aeec9059a2ed44a1ebc3d95d974bccee4b256f",
+    "tests/phase5/sync_compaction.py": "bf4f4ba94a5d786dec6d8e063e9a84ce46a6575ab2056bdba2a5b1f06a0d163e",
+    "tests/phase5/delta_sync.py": "ff29e6a6f294722c1d0234d21fb239b30c3b176b591642fc1e4944158998bac0",
+    "tests/phase5/compaction.py": "fb84aa301b9193c498b6e2f8fd43b51077f86f7f5eec4b962f437c0baec04c3c",
+    "spec/delta-sync-local.md": "1e4f796715970097875af596b784c79dd2a7630c64273275f19ccf02fdf29779",
+    "docs/adr/0030-sync-store-compaction.md": "6cf63cf416489ca8a7ee48288edab2110e0cc07f215bd901794b748e899e47dd",
+    "Cargo.lock": "b8f4a24a51a94e719c0e0ba6a07f5c6d0524a4cb790e7ceba63e43f1fd2fdc3a"
+  }
+}

@@ -1,0 +1,1700 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "archive_sha256": "128a73098ca02a7931badb56bb1d88cd55a603676560f803eeb9a019b71521ea",
+  "archive_bytes": 14454,
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "38d2aebbdcdeddce2ebbf432cf1c0d8ba1c201829553a32d527bb5225c2f05f7",
+  "corpus_manifest_sha256": "ca99937203ab6b0f104cebb4714dd9127cb02c41cf2092bd8b57ddd2181f0ba9",
+  "corpus": {
+    "schema_version": 1,
+    "seed": 182635,
+    "references": [
+      {
+        "path": "636373.png",
+        "sha256": "888c1c6715e8a4ccd423d6fde027457e85507ea45d2d92adf47233368d99692b",
+        "family": "mountains"
+      },
+      {
+        "path": "936867.png",
+        "sha256": "adff03396cc43164ef3658cf1713e4f40c10aa2ecab487d38827fa361a3b6201",
+        "family": "mountains"
+      },
+      {
+        "path": "770677.png",
+        "sha256": "d23e851408b2eef1cf463da5d2dd636b2a3ac1846741c1a7d63d6e3589532a25",
+        "family": "mountains"
+      },
+      {
+        "path": "545090.png",
+        "sha256": "4c508b9973e81056c4e8c298ec9498f94bfef1aeb7d663f5a59deb679f38e8f8",
+        "family": "skyline"
+      },
+      {
+        "path": "878510.png",
+        "sha256": "625aad3a98983243f498758038971b5279f026f408e7d3c1b97c1343d5d51c86",
+        "family": "skyline"
+      },
+      {
+        "path": "307218.png",
+        "sha256": "b896eaa5fdb46a7b42d8262db7f18f9d33d5a832dec05ae518e02ec5361792ce",
+        "family": "skyline"
+      },
+      {
+        "path": "248784.png",
+        "sha256": "fb97f0f87fe6801ea38ef9b50b0bf4b3d85e1984e14ad704ae77456dd2343b61",
+        "family": "orchard"
+      },
+      {
+        "path": "683751.png",
+        "sha256": "69b6c53a3766ee8177ecb875ae2e4dc2e9736e69ce8792b2e6a8247b4d619cc6",
+        "family": "orchard"
+      },
+      {
+        "path": "770283.png",
+        "sha256": "26c46c1796b2c9b90120345cdc6ca131fbfa54011c1b625814d6bd5f50b42411",
+        "family": "orchard"
+      },
+      {
+        "path": "408453.png",
+        "sha256": "f672841d00be79aed99a415eb60fd063e065692d5c537ec545c99769f17c6053",
+        "family": "sailboat"
+      },
+      {
+        "path": "946064.png",
+        "sha256": "7bb33682eb75a316d2f068d057b494e2f8dc3de98bca64ac9046b1eb1043eef4",
+        "family": "sailboat"
+      },
+      {
+        "path": "825837.png",
+        "sha256": "b7300c7a948db760c151cd797671d9df64cef89c181d60a46897504673e9e77c",
+        "family": "sailboat"
+      },
+      {
+        "path": "536440.png",
+        "sha256": "f77e56c9ab810b5a91166c46eaf4f9c3d99748632cd83498d3d0ed1fdf08e784",
+        "family": "flower"
+      },
+      {
+        "path": "827367.png",
+        "sha256": "cf6b30e7f2f5ad5099ab21808e6c684597c10c0fe3409e84d241277b21823d13",
+        "family": "flower"
+      },
+      {
+        "path": "863774.png",
+        "sha256": "c3216cabe8ad5ef1c2bd15143f702efb21d5f365ec3203d10a84bad189c9d3d8",
+        "family": "flower"
+      }
+    ],
+    "queries": [
+      {
+        "path": "257287.png",
+        "sha256": "f6bb0029d874b36efaef41535d9c2a1584649887072477cda110db0645bec435",
+        "family": "mountains",
+        "variation": "geometry"
+      },
+      {
+        "path": "444190.png",
+        "sha256": "20040d05c8af85038ce73aa17419e303bc3230c157e3bc04191fd5a9913eaa4f",
+        "family": "mountains",
+        "variation": "brightness"
+      },
+      {
+        "path": "242806.png",
+        "sha256": "55c8d466de79fa2bb2e7adef1180806fc37d222b058d01d866fbf8efba00aa50",
+        "family": "mountains",
+        "variation": "occlusion"
+      },
+      {
+        "path": "541369.png",
+        "sha256": "ded1c32973ad926df8122c8e4cdf825625b7984bd255150004b3e0d2458f658e",
+        "family": "skyline",
+        "variation": "geometry"
+      },
+      {
+        "path": "816791.png",
+        "sha256": "9b72fc1067d0253caaea7b5717acbc991fba08d8c458ad703ff7fe83ee86ad2e",
+        "family": "skyline",
+        "variation": "brightness"
+      },
+      {
+        "path": "145877.png",
+        "sha256": "9c381c184e16b33ca8d86f2dc4ad6d279d7dffaaf5987f02eda2b0933280cae2",
+        "family": "skyline",
+        "variation": "occlusion"
+      },
+      {
+        "path": "770400.png",
+        "sha256": "8ade81e376955c21f8ca2d75c02b3bb7edcdadde7048f891c359378cc20a30d6",
+        "family": "orchard",
+        "variation": "geometry"
+      },
+      {
+        "path": "939044.png",
+        "sha256": "ede0ea9d15a9d88aaeaa22ad54e5e5e0eed9fee2ccf343693a1fb0fd442553ec",
+        "family": "orchard",
+        "variation": "brightness"
+      },
+      {
+        "path": "568733.png",
+        "sha256": "e1cf1ffa147295162eb3de58a55bda08b7b0b89bb7b684511a9b8ee766696ee8",
+        "family": "orchard",
+        "variation": "occlusion"
+      },
+      {
+        "path": "653162.png",
+        "sha256": "e3f551b10823914a1e2a0650acd57afebe94398a268a0498ba46720383369583",
+        "family": "sailboat",
+        "variation": "geometry"
+      },
+      {
+        "path": "770229.png",
+        "sha256": "f89cabde6edf83d7d8222773ba7df146dda51174857e3354d214d04c164dfb4a",
+        "family": "sailboat",
+        "variation": "brightness"
+      },
+      {
+        "path": "189514.png",
+        "sha256": "c1209fe6127473957cc465857d5ba0e70e8c3393b4e94065b2c4e468e1b356cc",
+        "family": "sailboat",
+        "variation": "occlusion"
+      },
+      {
+        "path": "998037.png",
+        "sha256": "bc72bf984f69321716839066c69607854ad97da08d502dbaa09b9ce7fb73ff80",
+        "family": "flower",
+        "variation": "geometry"
+      },
+      {
+        "path": "807947.png",
+        "sha256": "d2253461aaec6ab751e968296e85f216ac04072c34ca25e75e2e3bad1e064844",
+        "family": "flower",
+        "variation": "brightness"
+      },
+      {
+        "path": "933374.png",
+        "sha256": "010ddfef117170b264351cff516f50639d10bd6346ee54dfb2359237587621df",
+        "family": "flower",
+        "variation": "occlusion"
+      }
+    ],
+    "duplicates": [
+      {
+        "path": "938712.png",
+        "sha256": "888c1c6715e8a4ccd423d6fde027457e85507ea45d2d92adf47233368d99692b",
+        "family": "mountains",
+        "of": "636373.png"
+      }
+    ],
+    "non_images": [
+      {
+        "path": "997897.txt",
+        "sha256": "070468ba407f37a927f4ae89c1372265fb750ba2c0dde1700e4e5452632a1359"
+      }
+    ]
+  },
+  "originals_verified": 17,
+  "result_ranges_verified": [
+    "248784.png",
+    "307218.png",
+    "408453.png",
+    "536440.png",
+    "545090.png",
+    "636373.png",
+    "683751.png",
+    "770283.png",
+    "770677.png",
+    "825837.png",
+    "827367.png",
+    "863774.png",
+    "878510.png",
+    "936867.png",
+    "938712.png",
+    "946064.png"
+  ],
+  "expected_queries": [
+    {
+      "query": "mountain",
+      "family": "mountains",
+      "variant": "literal"
+    },
+    {
+      "query": "snow-covered peaks",
+      "family": "mountains",
+      "variant": "description"
+    },
+    {
+      "query": "a rocky alpine landscape",
+      "family": "mountains",
+      "variant": "description"
+    },
+    {
+      "query": "city skyline",
+      "family": "skyline",
+      "variant": "literal"
+    },
+    {
+      "query": "tall buildings with lit windows",
+      "family": "skyline",
+      "variant": "description"
+    },
+    {
+      "query": "an urban horizon at dusk",
+      "family": "skyline",
+      "variant": "description"
+    },
+    {
+      "query": "orchard",
+      "family": "orchard",
+      "variant": "literal"
+    },
+    {
+      "query": "fruit trees with apples",
+      "family": "orchard",
+      "variant": "description"
+    },
+    {
+      "query": "a grove with fruit on the branches",
+      "family": "orchard",
+      "variant": "description"
+    },
+    {
+      "query": "sailboat",
+      "family": "sailboat",
+      "variant": "literal"
+    },
+    {
+      "query": "a vessel with sails on the water",
+      "family": "sailboat",
+      "variant": "description"
+    },
+    {
+      "query": "a small craft driven by wind",
+      "family": "sailboat",
+      "variant": "description"
+    },
+    {
+      "query": "flower",
+      "family": "flower",
+      "variant": "literal"
+    },
+    {
+      "query": "a blossom with colorful petals",
+      "family": "flower",
+      "variant": "description"
+    },
+    {
+      "query": "a plant with a bloom and broad leaves",
+      "family": "flower",
+      "variant": "description"
+    }
+  ],
+  "scores": {
+    "lexical": {
+      "top_1": 1,
+      "top_3": 1,
+      "queries_with_hits": 1,
+      "queries": 15,
+      "by_variant": {
+        "literal": {
+          "top_1": 1,
+          "top_3": 1,
+          "queries_with_hits": 1,
+          "queries": 5
+        },
+        "description": {
+          "top_1": 0,
+          "top_3": 0,
+          "queries_with_hits": 0,
+          "queries": 10
+        }
+      },
+      "routes": {
+        "lexical": 15
+      },
+      "batch_wall_ms": 576.757584,
+      "query_median_ms": 0.003458,
+      "query_p95_ms": 0.005791
+    },
+    "hybrid": {
+      "top_1": 8,
+      "top_3": 10,
+      "queries_with_hits": 14,
+      "queries": 15,
+      "by_variant": {
+        "literal": {
+          "top_1": 2,
+          "top_3": 4,
+          "queries_with_hits": 4,
+          "queries": 5
+        },
+        "description": {
+          "top_1": 6,
+          "top_3": 6,
+          "queries_with_hits": 10,
+          "queries": 10
+        }
+      },
+      "routes": {
+        "hybrid": 15
+      },
+      "batch_wall_ms": 325.093292,
+      "query_median_ms": 0.063292,
+      "query_p95_ms": 0.401625
+    },
+    "archive_order": {
+      "top_1": 3,
+      "top_3": 9,
+      "queries_with_hits": 15,
+      "queries": 15,
+      "paths": [
+        "248784.png",
+        "307218.png",
+        "408453.png",
+        "536440.png",
+        "545090.png"
+      ]
+    }
+  },
+  "responses": {
+    "lexical": {
+      "classifier": {
+        "id": "apple-vision-classification",
+        "max_labels": 8,
+        "preprocessing": "imageio-thumbnail-512-orientation",
+        "revision": 2
+      },
+      "coverage": {
+        "candidates": 16,
+        "indexed": 16,
+        "invalid": 0,
+        "limited": 0,
+        "original_bytes_read": 14973
+      },
+      "index_ms": 257.838042,
+      "mode": "lexical",
+      "queries": [
+        {
+          "query": "mountain",
+          "query_ms": 0.005791,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "snow-covered peaks",
+          "query_ms": 0.0035,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "a rocky alpine landscape",
+          "query_ms": 0.003708,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "city skyline",
+          "query_ms": 0.00275,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "tall buildings with lit windows",
+          "query_ms": 0.004167,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "an urban horizon at dusk",
+          "query_ms": 0.003375,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "orchard",
+          "query_ms": 0.002084,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "fruit trees with apples",
+          "query_ms": 0.003709,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "a grove with fruit on the branches",
+          "query_ms": 0.003209,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "sailboat",
+          "query_ms": 0.003625,
+          "results": [
+            {
+              "confidence": 0.321044921875,
+              "cosine": null,
+              "file_id": 16,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.321044921875,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.293701171875,
+              "cosine": null,
+              "file_id": 10,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.293701171875,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.280517578125,
+              "cosine": null,
+              "file_id": 3,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.280517578125,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            }
+          ],
+          "route": "lexical"
+        },
+        {
+          "query": "a vessel with sails on the water",
+          "query_ms": 0.002291,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "a small craft driven by wind",
+          "query_ms": 0.003917,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "flower",
+          "query_ms": 0.001916,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "a blossom with colorful petals",
+          "query_ms": 0.003458,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "a plant with a bloom and broad leaves",
+          "query_ms": 0.003458,
+          "results": [],
+          "route": "lexical"
+        },
+        {
+          "query": "qqqvvvzzzxxyyy",
+          "query_ms": 0.001833,
+          "results": [],
+          "route": "lexical"
+        }
+      ],
+      "schema_version": 1,
+      "text_model": null
+    },
+    "hybrid": {
+      "classifier": {
+        "id": "apple-vision-classification",
+        "max_labels": 8,
+        "preprocessing": "imageio-thumbnail-512-orientation",
+        "revision": 2
+      },
+      "coverage": {
+        "candidates": 16,
+        "indexed": 16,
+        "invalid": 0,
+        "limited": 0,
+        "original_bytes_read": 14973
+      },
+      "index_ms": 312.243542,
+      "mode": "hybrid",
+      "queries": [
+        {
+          "query": "mountain",
+          "query_ms": 0.211084,
+          "results": [
+            {
+              "confidence": 0.12060546875,
+              "cosine": 0.3841908276081085,
+              "file_id": 14,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1049,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "936867.png",
+              "score": 0.013900655321776867,
+              "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.3841908276081085,
+              "file_id": 6,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "636373.png",
+              "score": 0.010580255649983883,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.3841908276081085,
+              "file_id": 15,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "938712.png",
+              "score": 0.010580255649983883,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            },
+            {
+              "confidence": 0.091064453125,
+              "cosine": 0.3841908276081085,
+              "file_id": 9,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1056,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770677.png",
+              "score": 0.010495838709175587,
+              "source_digest": "5f0f07eee8869738a7c5ca203ab52448276beb95689d98bd26732ebcbcbc6518"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "snow-covered peaks",
+          "query_ms": 0.401625,
+          "results": [
+            {
+              "confidence": 0.22705078125,
+              "cosine": 0.3525993525981903,
+              "file_id": 13,
+              "label": "domino",
+              "lexical": 0.0,
+              "locator": {
+                "end": 686,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "878510.png",
+              "score": 0.024017388001084328,
+              "source_digest": "4775e137b3abf757a36ea8f137dc1e955e5bc2611f45b233da0fe2944908e498"
+            },
+            {
+              "confidence": 0.175048828125,
+              "cosine": 0.3525993525981903,
+              "file_id": 5,
+              "label": "domino",
+              "lexical": 0.0,
+              "locator": {
+                "end": 631,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "545090.png",
+              "score": 0.018516631796956062,
+              "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+            },
+            {
+              "confidence": 0.16357421875,
+              "cosine": 0.3525993525981903,
+              "file_id": 2,
+              "label": "domino",
+              "lexical": 0.0,
+              "locator": {
+                "end": 683,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "307218.png",
+              "score": 0.017302850261330605,
+              "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+            },
+            {
+              "confidence": 0.12060546875,
+              "cosine": 0.3853151202201843,
+              "file_id": 14,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1049,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "936867.png",
+              "score": 0.013941334560513496,
+              "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.3853151202201843,
+              "file_id": 6,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "636373.png",
+              "score": 0.010611217468976974,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a rocky alpine landscape",
+          "query_ms": 0.121584,
+          "results": [
+            {
+              "confidence": 0.12060546875,
+              "cosine": 0.36074724793434143,
+              "file_id": 14,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1049,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "936867.png",
+              "score": 0.01305242720991373,
+              "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.36074724793434143,
+              "file_id": 6,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "636373.png",
+              "score": 0.009934641420841217,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.36074724793434143,
+              "file_id": 15,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "938712.png",
+              "score": 0.009934641420841217,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            },
+            {
+              "confidence": 0.091064453125,
+              "cosine": 0.36074724793434143,
+              "file_id": 9,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1056,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770677.png",
+              "score": 0.009855375625193119,
+              "source_digest": "5f0f07eee8869738a7c5ca203ab52448276beb95689d98bd26732ebcbcbc6518"
+            },
+            {
+              "confidence": 0.028808873146772385,
+              "cosine": 0.3778737485408783,
+              "file_id": 2,
+              "label": "outdoor",
+              "lexical": 0.0,
+              "locator": {
+                "end": 683,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "307218.png",
+              "score": 0.0032658351119607687,
+              "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "city skyline",
+          "query_ms": 0.361167,
+          "results": [
+            {
+              "confidence": 0.12060546875,
+              "cosine": 0.37827268242836,
+              "file_id": 14,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1049,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "936867.png",
+              "score": 0.013686527498066425,
+              "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+            },
+            {
+              "confidence": 0.09423828125,
+              "cosine": 0.45895853638648987,
+              "file_id": 2,
+              "label": "apartment",
+              "lexical": 0.0,
+              "locator": {
+                "end": 683,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "307218.png",
+              "score": 0.012975439429283142,
+              "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+            },
+            {
+              "confidence": 0.08154296875,
+              "cosine": 0.45895853638648987,
+              "file_id": 5,
+              "label": "apartment",
+              "lexical": 0.0,
+              "locator": {
+                "end": 631,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "545090.png",
+              "score": 0.011227453127503395,
+              "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.37827268242836,
+              "file_id": 6,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "636373.png",
+              "score": 0.010417276062071323,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            },
+            {
+              "confidence": 0.091796875,
+              "cosine": 0.37827268242836,
+              "file_id": 15,
+              "label": "pyramid",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1045,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "938712.png",
+              "score": 0.010417276062071323,
+              "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "tall buildings with lit windows",
+          "query_ms": 0.101125,
+          "results": [
+            {
+              "confidence": 0.32104504108428955,
+              "cosine": 0.3693174123764038,
+              "file_id": 16,
+              "label": "vehicle",
+              "lexical": 0.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.035570260137319565,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.2937012314796448,
+              "cosine": 0.3693174123764038,
+              "file_id": 10,
+              "label": "vehicle",
+              "lexical": 0.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.0325406938791275,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.2805178463459015,
+              "cosine": 0.3693174123764038,
+              "file_id": 3,
+              "label": "vehicle",
+              "lexical": 0.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.031080039218068123,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            },
+            {
+              "confidence": 0.22705078125,
+              "cosine": 0.36744895577430725,
+              "file_id": 13,
+              "label": "domino",
+              "lexical": 0.0,
+              "locator": {
+                "end": 686,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "878510.png",
+              "score": 0.02502887323498726,
+              "source_digest": "4775e137b3abf757a36ea8f137dc1e955e5bc2611f45b233da0fe2944908e498"
+            },
+            {
+              "confidence": 0.175048828125,
+              "cosine": 0.36744895577430725,
+              "file_id": 5,
+              "label": "domino",
+              "lexical": 0.0,
+              "locator": {
+                "end": 631,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "545090.png",
+              "score": 0.01929645426571369,
+              "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "an urban horizon at dusk",
+          "query_ms": 0.288709,
+          "results": [
+            {
+              "confidence": 0.321044921875,
+              "cosine": 0.37133660912513733,
+              "file_id": 16,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.03576472029089928,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.293701171875,
+              "cosine": 0.37133660912513733,
+              "file_id": 10,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.03271859884262085,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.280517578125,
+              "cosine": 0.37133660912513733,
+              "file_id": 3,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.031249934807419777,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            },
+            {
+              "confidence": 0.036134470254182816,
+              "cosine": 0.3528607189655304,
+              "file_id": 14,
+              "label": "recreation",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1049,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "936867.png",
+              "score": 0.003825130872428417,
+              "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+            },
+            {
+              "confidence": 0.028808873146772385,
+              "cosine": 0.4137137532234192,
+              "file_id": 2,
+              "label": "outdoor",
+              "lexical": 0.0,
+              "locator": {
+                "end": 683,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "307218.png",
+              "score": 0.0035755883436650038,
+              "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "orchard",
+          "query_ms": 0.047292,
+          "results": [],
+          "route": "hybrid"
+        },
+        {
+          "query": "fruit trees with apples",
+          "query_ms": 0.05925,
+          "results": [
+            {
+              "confidence": 0.16821296513080597,
+              "cosine": 0.5078443884849548,
+              "file_id": 8,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1070,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770283.png",
+              "score": 0.025627803057432175,
+              "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+            },
+            {
+              "confidence": 0.1013197973370552,
+              "cosine": 0.5078443884849548,
+              "file_id": 1,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1095,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "248784.png",
+              "score": 0.015436407178640366,
+              "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+            },
+            {
+              "confidence": 0.08300892263650894,
+              "cosine": 0.5078443884849548,
+              "file_id": 7,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.012646684423089027,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.029053131118416786,
+              "cosine": 0.5078443884849548,
+              "file_id": 12,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1038,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "863774.png",
+              "score": 0.004426341038197279,
+              "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+            },
+            {
+              "confidence": 0.029052816331386566,
+              "cosine": 0.5078443884849548,
+              "file_id": 11,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.004426293075084686,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a grove with fruit on the branches",
+          "query_ms": 0.07975,
+          "results": [
+            {
+              "confidence": 0.16821296513080597,
+              "cosine": 0.43606024980545044,
+              "file_id": 8,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1070,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770283.png",
+              "score": 0.022005297243595123,
+              "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+            },
+            {
+              "confidence": 0.1013197973370552,
+              "cosine": 0.43606024980545044,
+              "file_id": 1,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1095,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "248784.png",
+              "score": 0.01325446180999279,
+              "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+            },
+            {
+              "confidence": 0.08300892263650894,
+              "cosine": 0.43606024980545044,
+              "file_id": 7,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.010859068483114243,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.029053131118416786,
+              "cosine": 0.43606024980545044,
+              "file_id": 12,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1038,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "863774.png",
+              "score": 0.0038006750401109457,
+              "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+            },
+            {
+              "confidence": 0.029052816331386566,
+              "cosine": 0.43606024980545044,
+              "file_id": 11,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.003800633829087019,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "sailboat",
+          "query_ms": 0.04375,
+          "results": [
+            {
+              "confidence": 0.321044921875,
+              "cosine": 0.999999463558197,
+              "file_id": 16,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.3210448920726776,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.293701171875,
+              "cosine": 0.999999463558197,
+              "file_id": 10,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.2937011420726776,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.280517578125,
+              "cosine": 0.999999463558197,
+              "file_id": 3,
+              "label": "sailboat",
+              "lexical": 1.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.2805175483226776,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            },
+            {
+              "confidence": 0.0322265625,
+              "cosine": 0.39731088280677795,
+              "file_id": 7,
+              "label": "balloon",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.0038411894347518682,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.01708984375,
+              "cosine": 0.39731088280677795,
+              "file_id": 11,
+              "label": "balloon",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.0020369943231344223,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a vessel with sails on the water",
+          "query_ms": 0.049209,
+          "results": [
+            {
+              "confidence": 0.321044921875,
+              "cosine": 0.7395223379135132,
+              "file_id": 16,
+              "label": "boat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.07122597098350525,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.293701171875,
+              "cosine": 0.7395223379135132,
+              "file_id": 10,
+              "label": "boat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.06515957415103912,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.280517578125,
+              "cosine": 0.7395223379135132,
+              "file_id": 3,
+              "label": "boat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.06223470717668533,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            },
+            {
+              "confidence": 0.0322265625,
+              "cosine": 0.39762404561042786,
+              "file_id": 7,
+              "label": "balloon",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.0038442169316112995,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.01708984375,
+              "cosine": 0.39762404561042786,
+              "file_id": 11,
+              "label": "balloon",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.0020385999232530594,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a small craft driven by wind",
+          "query_ms": 0.061083,
+          "results": [
+            {
+              "confidence": 0.321044921875,
+              "cosine": 0.48120978474617004,
+              "file_id": 16,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 804,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "946064.png",
+              "score": 0.046346988528966904,
+              "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+            },
+            {
+              "confidence": 0.293701171875,
+              "cosine": 0.48120978474617004,
+              "file_id": 10,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 822,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "825837.png",
+              "score": 0.0423995666205883,
+              "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+            },
+            {
+              "confidence": 0.280517578125,
+              "cosine": 0.48120978474617004,
+              "file_id": 3,
+              "label": "sailboat",
+              "lexical": 0.0,
+              "locator": {
+                "end": 825,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "408453.png",
+              "score": 0.0404963418841362,
+              "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+            },
+            {
+              "confidence": 0.3115234375,
+              "cosine": 0.3859823942184448,
+              "file_id": 12,
+              "label": "origami",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1038,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "863774.png",
+              "score": 0.03607277199625969,
+              "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+            },
+            {
+              "confidence": 0.222412109375,
+              "cosine": 0.3859823942184448,
+              "file_id": 4,
+              "label": "origami",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1023,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "536440.png",
+              "score": 0.02575415000319481,
+              "source_digest": "453b8ca54c80f2a3f4c07ca7eb0922c06fb15bdb3391a30f8349a187ee158613"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "flower",
+          "query_ms": 0.050374999999999996,
+          "results": [
+            {
+              "confidence": 0.03250311315059662,
+              "cosine": 0.4666912853717804,
+              "file_id": 7,
+              "label": "decoration",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.0045506758615374565,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.018900824710726738,
+              "cosine": 0.4666912853717804,
+              "file_id": 1,
+              "label": "decoration",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1095,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "248784.png",
+              "score": 0.002646255074068904,
+              "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+            },
+            {
+              "confidence": 0.01709175482392311,
+              "cosine": 0.4666912853717804,
+              "file_id": 11,
+              "label": "decoration",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.002392972121015191,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            },
+            {
+              "confidence": 0.021484375,
+              "cosine": 0.357042133808136,
+              "file_id": 8,
+              "label": "birdhouse",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1070,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770283.png",
+              "score": 0.0023012482561171055,
+              "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a blossom with colorful petals",
+          "query_ms": 0.06179199999999999,
+          "results": [
+            {
+              "confidence": 0.3115234375,
+              "cosine": 0.3871200978755951,
+              "file_id": 12,
+              "label": "origami",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1038,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "863774.png",
+              "score": 0.03617909923195839,
+              "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+            },
+            {
+              "confidence": 0.222412109375,
+              "cosine": 0.3871200978755951,
+              "file_id": 4,
+              "label": "origami",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1023,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "536440.png",
+              "score": 0.025830060243606567,
+              "source_digest": "453b8ca54c80f2a3f4c07ca7eb0922c06fb15bdb3391a30f8349a187ee158613"
+            },
+            {
+              "confidence": 0.168212890625,
+              "cosine": 0.4026634693145752,
+              "file_id": 8,
+              "label": "candy",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1070,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770283.png",
+              "score": 0.020319955423474312,
+              "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+            },
+            {
+              "confidence": 0.130126953125,
+              "cosine": 0.3871200978755951,
+              "file_id": 11,
+              "label": "origami",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1068,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "827367.png",
+              "score": 0.015112428925931454,
+              "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+            },
+            {
+              "confidence": 0.101318359375,
+              "cosine": 0.4026634693145752,
+              "file_id": 1,
+              "label": "candy",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1095,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "248784.png",
+              "score": 0.01223916094750166,
+              "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "a plant with a bloom and broad leaves",
+          "query_ms": 0.063292,
+          "results": [
+            {
+              "confidence": 0.16821296513080597,
+              "cosine": 0.3590543866157532,
+              "file_id": 8,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1070,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "770283.png",
+              "score": 0.01811928115785122,
+              "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+            },
+            {
+              "confidence": 0.1013197973370552,
+              "cosine": 0.3590543866157532,
+              "file_id": 1,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1095,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "248784.png",
+              "score": 0.010913795791566372,
+              "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+            },
+            {
+              "confidence": 0.08300892263650894,
+              "cosine": 0.3590543866157532,
+              "file_id": 7,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1033,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "683751.png",
+              "score": 0.008941415697336197,
+              "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+            },
+            {
+              "confidence": 0.02880886010825634,
+              "cosine": 0.38266488909721375,
+              "file_id": 2,
+              "label": "building",
+              "lexical": 0.0,
+              "locator": {
+                "end": 683,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "307218.png",
+              "score": 0.0033072419464588165,
+              "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+            },
+            {
+              "confidence": 0.029053131118416786,
+              "cosine": 0.3590543866157532,
+              "file_id": 12,
+              "label": "food",
+              "lexical": 0.0,
+              "locator": {
+                "end": 1038,
+                "start": 0,
+                "type": "byte_range"
+              },
+              "path": "863774.png",
+              "score": 0.0031294964719563723,
+              "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+            }
+          ],
+          "route": "hybrid"
+        },
+        {
+          "query": "qqqvvvzzzxxyyy",
+          "query_ms": 0.034083,
+          "results": [],
+          "route": "lexical_no_embedding"
+        }
+      ],
+      "schema_version": 1,
+      "text_model": {
+        "dimension": 300,
+        "dtype": "float32-le",
+        "id": "apple-word-en",
+        "license": "Apple macOS system model (OS-provided asset)",
+        "metric": "cosine",
+        "normalization": "l2",
+        "preprocessing": "nl-word-en-posix-lower-mean-known-128-v1",
+        "revision": 1
+      }
+    }
+  },
+  "negative_checks": {
+    "exit_codes": {
+      "invalid_archive": 3,
+      "truncated_archive": 3,
+      "blank_query": 7,
+      "long_query": 6,
+      "too_many_queries": 7
+    },
+    "malformed_and_oversized_image_coverage": {
+      "candidates": 3,
+      "indexed": 1,
+      "invalid": 1,
+      "limited": 1,
+      "original_bytes_read": 1104
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-09",
+  "platform": "macOS 26.6.2 arm64",
+  "cli_sha256": "66f0b7a07ea13ce5b15453b30407a795001aec9a7678eb87b3c82df0fc4e1fb6",
+  "llama_cpp": "version: 1.1.1 (build 12977, commit 1579b0254)",
+  "mcp_stdio": {
+    "tools": [
+      "get_bootstrap",
+      "get_context",
+      "get_metadata",
+      "get_preview",
+      "get_summary",
+      "inspect_archive",
+      "list_archives",
+      "list_files",
+      "read_range",
+      "read_text",
+      "search"
+    ],
+    "denied_requests": 27,
+    "mutation": "changed_handle_rejected",
+    "protocol": "2025-11-25",
+    "indexed_archive_sha256": "40b1f68b451179e320ce9ab981222bf19fbfe27cb848722da5ff71fde2af166d",
+    "opening_io": {
+      "bytes": 569,
+      "cache_hits": 0,
+      "calls": 4,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "metadata_search_io": {
+      "bytes": 0,
+      "cache_hits": 0,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "category_counts": {
+      "markdown": 1,
+      "other": 1
+    },
+    "inspect_io": {
+      "bytes": 0,
+      "cache_hits": 0,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "metadata_io": {
+      "bytes": 0,
+      "cache_hits": 0,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "first_content_io": {
+      "bytes": 49152,
+      "cache_hits": 0,
+      "calls": 1,
+      "chunks_decoded": 0,
+      "index_bytes": 49152,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "warm_search_io": {
+      "bytes": 0,
+      "cache_hits": 0,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "maximum_observed_frame_bytes": 350809,
+    "wire_bytes_for_64kib_original": 88671,
+    "raw_binary_roundtrip_bytes": 262144,
+    "segment_range_match": true,
+    "untrusted_text_returned_as_data": true,
+    "capped_session_wire_bytes": 351768,
+    "missing_operator_model": {
+      "id": "apple-sentence-en",
+      "fallback_route": [
+        "fts5_trigram"
+      ]
+    }
+  },
+  "codex_app_server": {
+    "codex": "codex-cli 0.174.0-alpha.17",
+    "transport": "stdio",
+    "registered_tools": [
+      "get_bootstrap",
+      "get_context",
+      "get_metadata",
+      "get_preview",
+      "get_summary",
+      "inspect_archive",
+      "list_archives",
+      "list_files",
+      "read_range",
+      "read_text",
+      "search"
+    ],
+    "tool_calls": [
+      "list_archives",
+      "get_bootstrap",
+      "search",
+      "read_text",
+      "read_range",
+      "list_files",
+      "search",
+      "read_range"
+    ],
+    "basic_bootstrap_literal_text_range_match": true,
+    "derived_segment_matches_original": true,
+    "config_added_and_removed": true,
+    "ephemeral_client_only": true,
+    "model_turns_started": 0
+  },
+  "local_model": {
+    "codex": "codex-cli 0.174.0-alpha.17",
+    "model": "gpt-oss-20b-MXFP4.gguf",
+    "server": "llama-server",
+    "transport": "loopback + local stdio",
+    "archive_profile": "basic",
+    "provider_schema_adapter": "expose common properties for target oneOf; MCP validation unchanged",
+    "model_search_scenario": "metadata filename to original byte range",
+    "provider_config": "ephemeral",
+    "permitted_model_port": "loopback only",
+    "source_directory_removed_before_inference": true,
+    "archive_sha256": "34bd18b0320eb7438d568db055d24150b33d4be2f7fdd8ab6040ce18d4b1633b",
+    "codex_model_tools": [
+      "list_mcp_resource_templates",
+      "list_mcp_resource_templates",
+      "list_mcp_resource_templates",
+      "list_mcp_resource_templates",
+      "list_mcp_resource_templates",
+      "list_mcp_resources"
+    ],
+    "codex_mcp_startup_errors": 0,
+    "codex_model_verified": false,
+    "codex_model_status": "required_tool_sequence_or_answer_not_observed",
+    "autonomous_local_mcp_host": {
+      "tools": [
+        "list_archives",
+        "get_bootstrap",
+        "search",
+        "read_text",
+        "read_range",
+        "read_range"
+      ],
+      "attempts": [
+        {
+          "tool": "list_archives",
+          "outcome": "ok",
+          "argument_names": [],
+          "hits": null
+        },
+        {
+          "tool": "get_bootstrap",
+          "outcome": "ok",
+          "argument_names": [
+            "archive_id"
+          ],
+          "hits": null
+        },
+        {
+          "tool": "search",
+          "outcome": "ok",
+          "argument_names": [
+            "archive_id",
+            "mode",
+            "query",
+            "top_k"
+          ],
+          "hits": 1
+        },
+        {
+          "tool": "read_text",
+          "outcome": "ok",
+          "argument_names": [
+            "archive_id",
+            "file_id",
+            "offset",
+            "segment_id"
+          ],
+          "hits": null
+        },
+        {
+          "tool": "read_range",
+          "outcome": "INVALID_ARGUMENT",
+          "argument_names": [
+            "archive_id",
+            "length",
+            "offset"
+          ],
+          "hits": null
+        },
+        {
+          "tool": "read_range",
+          "outcome": "ok",
+          "argument_names": [
+            "archive_id",
+            "file_id",
+            "length",
+            "offset"
+          ],
+          "hits": null
+        }
+      ],
+      "all_required_tools_succeeded": true,
+      "source_range_verified": true,
+      "model_answer_verified": true
+    },
+    "guided_local_host_answer_verified": true,
+    "guided_local_host_tools": [
+      "list_archives",
+      "get_bootstrap",
+      "search",
+      "read_text",
+      "read_range"
+    ],
+    "grounded_answer": {
+      "value": "SPEC-E76DEED7",
+      "path": "docs/status_code.txt",
+      "start": 0,
+      "end": 26
+    },
+    "archive_sha256_unchanged": true,
+    "elapsed_seconds": 27.192
+  },
+  "prior_trials": [
+    {
+      "scenario": "Basic scoped original literal search",
+      "codex_model_verified": false,
+      "autonomous_host_verified": false,
+      "tool_calls": [
+        "list_archives",
+        "get_bootstrap",
+        "search",
+        "search",
+        "search",
+        "search",
+        "search",
+        "search",
+        "search",
+        "search"
+      ],
+      "error": "INDEX_NOT_AVAILABLE",
+      "guided_local_host_answer_verified": true
+    },
+    {
+      "scenario": "Basic metadata search, full schema supplied to local model",
+      "tools": [
+        "list_archives",
+        "get_bootstrap",
+        "search",
+        "read_text",
+        "read_text",
+        "read_text",
+        "read_text",
+        "read_text",
+        "read_text",
+        "read_text"
+      ],
+      "succeeded_through": "metadata search",
+      "omitted_argument": "archive_id on read_text",
+      "native_codex_verified": false,
+      "guided_host_verified": true
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "run_date_jst": "2026-12-09",
+  "environment": {
+    "macos": "26.6.2 arm64",
+    "linux": "Debian 12.15 x86_64 on Docker Desktop, no network",
+    "rust": "1.100.1"
+  },
+  "core": {
+    "exit_codes": {
+      "fmt": 0,
+      "python-fmt": 0,
+      "clippy": 0,
+      "clippy-all": 0,
+      "test-default": 0,
+      "test-all": 0,
+      "test-no-default": 0,
+      "release-all": 0,
+      "release-default": 0,
+      "python-check": 0
+    },
+    "test_runs": {
+      "test-default": {
+        "passed": 61,
+        "failed": 0,
+        "ignored": 1
+      },
+      "test-all": {
+        "passed": 62,
+        "failed": 0,
+        "ignored": 1
+      },
+      "test-no-default": {
+        "passed": 59,
+        "failed": 0,
+        "ignored": 1
+      }
+    },
+    "standalone_loopback_tls": {
+      "default_cli_rejected_untrusted_certificate": true,
+      "untrusted_http_requests": 0,
+      "test_ca_validated": true,
+      "https_ranges": [
+        [
+          "bytes=0-0",
+          null
+        ],
+        [
+          "bytes=6-8",
+          "\"tls-fixture\""
+        ]
+      ],
+      "response_bytes": 4,
+      "tls_library_of_test_origin": "OpenSSL 3.5.10 1 Dec 2026"
+    }
+  },
+  "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+  "protected_search": {
+    "macos": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    },
+    "linux": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    },
+    "windows_x64_wine": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    }
+  },
+  "windows": {
+    "target": "x86_64-pc-windows-gnullvm",
+    "cross_build_exit_code": 0,
+    "cli_sha256": "9d8dd7162b539db81af711014aca822ce43110bae429773a775a9da0a8906bd0",
+    "native_ntfs_final_command_tested": false,
+    "wine_version": "11.0",
+    "wine_host": "macOS 26.6.2 arm64",
+    "wine_test_execution": "offline IP traffic denied"
+  },
+  "regression": {
+    "snapshot": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "verified": [
+        "independent two-generation golden vector and latest reads",
+        "new CLI reads legacy fixtures; old CLI rejects 0.2 and reads byte-identical 0.1 export",
+        "six partial frame boundaries recover to the exact previous committed bytes",
+        "complete malformed records and a footer outside a frame are rejected",
+        "whole-archive verification detects stored DATA damage",
+        "metadata, physical map and 256-generation bounds",
+        "real updates reuse unchanged RAW chunks and append only new stored DATA",
+        "older generations retain logically deleted files and latest extraction matches originals",
+        "unchanged and empty generations append zero DATA and verify historical payloads",
+        "export excludes unselected history and compacts a logically empty latest generation",
+        "existing output files remain byte-identical on create and export conflicts",
+        "unsupported snapshot inputs leave existing archives and new paths intact",
+        "symlink and hardlink targets are refused for in-place mutation",
+        "competing update and recovery cannot mutate a writer-locked archive",
+        "actual SIGKILL after DATA write recovers byte-identical prior commit and allows retry",
+        "kernel file-size I/O failure preserves and recovers the exact previous commit"
+      ],
+      "checks_passed": 16,
+      "legacy_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "independent_fixture_sha256": "d46a97bffab44ee20c94af9d7cadee97ad05f2cd7dad5d359596d360d2357772",
+      "simulated_tail_bytes_removed": {
+        "frame_prefix": 43,
+        "data": 97,
+        "metadata": 111,
+        "physical_map": 315,
+        "directory": 377,
+        "footer": 459
+      },
+      "size": {
+        "source_basic_data_bytes": 2097226,
+        "generation_two_appended_data_bytes": 74,
+        "history_bytes": 2104695,
+        "compacted_latest_bytes": 300
+      },
+      "interruption": {
+        "stopped_after_appended_bytes": 734451,
+        "exit_code": -9,
+        "planned_new_data_bytes": 134217728,
+        "restored_commit_bytes": 481
+      },
+      "file_size_io_failure": {
+        "bytes_before_recovery": 4673,
+        "removed_bytes": 4192,
+        "exit_code": 5
+      }
+    },
+    "dictionary": {
+      "platform": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "legacy_sha256": "c4fbe2b402fec66b919da7a8c3feb3933c0a1a7904a1c5678cc098ada12ba21a",
+      "training_library": "python-zstandard 0.25.0",
+      "training_zstd": "1.5.7",
+      "passed": [
+        "independent 0.1 vector, four files, three codecs, range/full and old CLI exit 4",
+        "Basic 0.1 and legacy optional type 0x400 stay readable with identical JSON",
+        "10 malformed headers, sections, dictionaries and frames rejected",
+        "no-gain pack is byte-identical, invalid inputs and existing outputs are preserved",
+        "Snapshot 0.2 rejects dictionary codec on both create and update",
+        "0.3 encrypted reads, byte-for-byte decrypted archive and detached signature",
+        "B01 and MIXED restored byte-for-byte in both ordinary and dictionary profiles"
+      ],
+      "measurements": {
+        "B01": {
+          "files": 256,
+          "logical_bytes": 73376,
+          "basic": {
+            "archive_bytes": 46121,
+            "data_bytes": 15894,
+            "metadata_bytes": 29931,
+            "dictionary_bytes": 0,
+            "raw_chunks": 24,
+            "plain_zstd_chunks": 232,
+            "dictionary_chunks": 0,
+            "sha256": "844eb899e6de48cf89cf0dd7dbe4024cb82d130e54ed91ef210e0be981f4537c"
+          },
+          "dictionary": {
+            "archive_bytes": 42236,
+            "data_bytes": 7852,
+            "metadata_bytes": 29928,
+            "dictionary_bytes": 4096,
+            "raw_chunks": 0,
+            "plain_zstd_chunks": 0,
+            "dictionary_chunks": 256,
+            "sha256": "23c7bbe224767a737157cc832e33369fda0e227b33ea951f34ee2301dc8cdbd9"
+          }
+        },
+        "MIXED": {
+          "files": 2270,
+          "logical_bytes": 1380185,
+          "basic": {
+            "archive_bytes": 1214235,
+            "data_bytes": 938937,
+            "metadata_bytes": 275002,
+            "dictionary_bytes": 0,
+            "raw_chunks": 448,
+            "plain_zstd_chunks": 1792,
+            "dictionary_chunks": 0,
+            "sha256": "a2fcfe9c7e3c13432b8bc12af461200227fec6a3c8ccb8d760fd3278076aefd4"
+          },
+          "dictionary": {
+            "archive_bytes": 682672,
+            "data_bytes": 405421,
+            "metadata_bytes": 272795,
+            "dictionary_bytes": 4096,
+            "raw_chunks": 448,
+            "plain_zstd_chunks": 0,
+            "dictionary_chunks": 1792,
+            "sha256": "468a66aa8def79d509b92c14deb8893230efd3a42b268b6fe2cc895ac68288e8"
+          }
+        }
+      }
+    },
+    "snapshot_compaction": {
+      "schema_version": 1,
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "legacy_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+      "previous_cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "source_sha256": "10e99475208909a5ef882afc1d87c20ea075a45483e2748c9412b9980cf66f3e",
+      "compacted_sha256": "a67616da7ecda701f8b2cdaa46d1360e9fd65c588a77f5755f709f7437920df8",
+      "source_bytes": 2037716,
+      "output_bytes": 462337,
+      "saved_bytes": 1575379,
+      "wall_ms": 91.623833,
+      "compaction": {
+        "schema_version": 1,
+        "source_bytes": 2037716,
+        "output_bytes": 462337,
+        "generations": [
+          {
+            "source_generation": 3,
+            "output_generation": 1
+          },
+          {
+            "source_generation": 4,
+            "output_generation": 2
+          },
+          {
+            "source_generation": 5,
+            "output_generation": 3
+          }
+        ]
+      },
+      "source_unchanged": true,
+      "source_appended_data_bytes": [
+        786449,
+        1048657,
+        98321,
+        18,
+        98321
+      ],
+      "compacted_appended_data_bytes": [
+        360546,
+        18,
+        98321
+      ],
+      "retained_exports": [
+        {
+          "source_generation": 3,
+          "output_generation": 1,
+          "files": 5,
+          "directories": 2,
+          "original_bytes": 407313,
+          "metadata_entries": 7,
+          "byte_identical_basic_exports": true
+        },
+        {
+          "source_generation": 4,
+          "output_generation": 2,
+          "files": 4,
+          "directories": 2,
+          "original_bytes": 309010,
+          "metadata_entries": 6,
+          "byte_identical_basic_exports": true
+        },
+        {
+          "source_generation": 5,
+          "output_generation": 3,
+          "files": 5,
+          "directories": 2,
+          "original_bytes": 407313,
+          "metadata_entries": 7,
+          "byte_identical_basic_exports": true
+        }
+      ],
+      "keep_all_verified": true,
+      "keep_latest_verified": true,
+      "idempotent_keep_all": true,
+      "append_after_compaction": true,
+      "output_race_exit_codes": [
+        0,
+        7
+      ],
+      "source_lock": {
+        "read_only_input_verified": true,
+        "writer_lock_rejection_exit": 7
+      },
+      "rejected": {
+        "zero_keep": 7,
+        "exceeds_history": 7,
+        "basic_input": 4,
+        "missing_keep": 2,
+        "unfinished_tail": 7,
+        "corrupted_pruned_data": 3,
+        "corrupted_shared_predecessor": 3,
+        "corrupted_latest_data": 3,
+        "existing_output": 7,
+        "source_is_destination": 7,
+        "symbolic_input": 7,
+        "hardlinked_input": 7,
+        "dangling_output": 7,
+        "output_io_failure": 5
+      }
+    },
+    "delta_sync": {
+      "schema_version": 1,
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "legacy_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+      "source_basic_sha256": [
+        "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+        "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+      ],
+      "first_push": {
+        "schema_version": 1,
+        "manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+        "previous_manifest": null,
+        "revision": 1,
+        "archive_bytes": 3148654,
+        "objects_written": 45,
+        "objects_reused": 0,
+        "bytes_written": 3150330
+      },
+      "incremental_push": {
+        "schema_version": 1,
+        "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+        "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+        "revision": 2,
+        "archive_bytes": 3181437,
+        "objects_written": 4,
+        "objects_reused": 42,
+        "bytes_written": 37311
+      },
+      "first_push_ms": 586.142167,
+      "incremental_push_ms": 107.808334,
+      "pulled": {
+        "prior_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+        "current_sha256": "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+      },
+      "source_archives_unchanged": true,
+      "rejected": {
+        "wrong_initial_condition": 7,
+        "stale_condition": 7,
+        "missing_manifest": 7,
+        "noncanonical_manifest": 7,
+        "missing_object": 5,
+        "corrupted_object": 3,
+        "symbolic_object": 7,
+        "corrupted_manifest": 3,
+        "corrupted_source": 3,
+        "existing_output": 7,
+        "existing_store": 7,
+        "symbolic_store": 7,
+        "symbolic_output": 7,
+        "malformed_manifest_valid_hash": 3
+      },
+      "races": {
+        "writer_exits": [
+          0,
+          7
+        ],
+        "reader_exits": [
+          0,
+          7
+        ],
+        "winner_manifest": "e6bfa549458f0e1ad6c0f6dc54cc2f89e5b2221a2c5046cbfe2ed4c88a2703c7",
+        "winner_basic_sha256": "239c5723e21d6d82f13cb6466263eea8536fb3d4060641d2785f6c62166b29bb"
+      },
+      "interruption": {
+        "tested": true,
+        "killed_before_commit": true,
+        "staged_objects_before_retry": 4,
+        "staged_manifest_rejected": true,
+        "uninterrupted_bytes_written": 37311,
+        "retry_bytes_written": 0,
+        "retry_verified": true
+      },
+      "snapshot_generation": {
+        "generation": 1,
+        "manifest": "e67d9e43a0f6796ad4803e0bf5b21840648fa68165e883ef6ad440519680afe6",
+        "basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb"
+      },
+      "formats": {
+        "dictionary_basic_sha256": "4d92a5cbb68d99a853617655f5345a8d622d32f49eb5465b9591989776058edc",
+        "protected_source_exit": 4
+      }
+    },
+    "sync_store_compaction": {
+      "schema_version": 1,
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "previous_cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+      "compaction": {
+        "schema_version": 1,
+        "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+        "revisions": 3,
+        "objects_written": 24,
+        "bytes_written": 1185685,
+        "omitted_objects": 7,
+        "omitted_bytes": 395542,
+        "ignored_entries": 1
+      },
+      "elapsed_ms": 167.082041,
+      "retained_archives": [
+        {
+          "revision": 1,
+          "manifest": "87a50bf86d593f77f61441bffb985aab6a85dff43b85a802ae84df0ccede0c27",
+          "archive_bytes": 1148222,
+          "basic_sha256": "a18a834ba21a63b660e38b10d0e71f8b7bab192b8e2cf02dac8b88a06a6f3adc",
+          "pre_compaction_cli_pull_verified": true
+        },
+        {
+          "revision": 2,
+          "manifest": "3335e2d38551c4ba57663c9e27a2fb0d626d182803b82a62e1d2c115762a9e7b",
+          "archive_bytes": 1049951,
+          "basic_sha256": "1a063b96fd484b441dfb2256adc6494de582138d771ecd42e26f6cab2ebd3407",
+          "pre_compaction_cli_pull_verified": true
+        },
+        {
+          "revision": 3,
+          "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+          "archive_bytes": 1082680,
+          "basic_sha256": "d952d2803a7cb3befda1e1d1ffd77579418305a37fcd13f2e8c55bc1dd96c5fa",
+          "pre_compaction_cli_pull_verified": true
+        }
+      ],
+      "source_unchanged": true,
+      "staged_upload": {
+        "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+        "objects_staged": 7,
+        "killed_before_commit": true,
+        "compacted_while_writer_waited": true
+      },
+      "rejected": {
+        "missing_historical_object": 5,
+        "corrupt_historical_object": 3,
+        "missing_historical_manifest": 5,
+        "corrupt_historical_manifest": 3,
+        "existing_output": 7,
+        "output_is_source": 7,
+        "nested_output": 7,
+        "nested_output_case_alias": 7,
+        "symbolic_historical_object": 7,
+        "symbolic_output_parent": 7,
+        "symbolic_output": 7,
+        "staging_write_failure": 5
+      },
+      "unsafe_inventory": {
+        "schema_version": 1,
+        "manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+        "revisions": 3,
+        "objects_written": 24,
+        "bytes_written": 1185685,
+        "omitted_objects": 7,
+        "omitted_bytes": 395542,
+        "ignored_entries": 3
+      },
+      "output_race_exits": [
+        0,
+        7
+      ],
+      "empty_compaction": {
+        "schema_version": 1,
+        "manifest": null,
+        "revisions": 0,
+        "objects_written": 0,
+        "bytes_written": 0,
+        "omitted_objects": 1,
+        "omitted_bytes": 848,
+        "ignored_entries": 0
+      },
+      "append_with_previous_cli": {
+        "schema_version": 1,
+        "manifest": "7f5042ec25fa4fff55f4978f30243668e144158cafae6fd6db7e0c99a473b02c",
+        "previous_manifest": "3f98b00ce727f06dc7bfcf9ccf9dffc7ee47fe36ca1beda8a6ce0038ac77def0",
+        "revision": 4,
+        "archive_bytes": 1443334,
+        "objects_written": 7,
+        "objects_reused": 15,
+        "bytes_written": 395542
+      }
+    },
+    "zip_exchange": {
+      "schema_version": 1,
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "python": "3.11.13",
+      "aiarc_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "adapter_sha256": "a85aa53df3b139b82abf22f96a3dae0d6c0597220f1e445d32407ad6010e89da",
+      "sha256": {
+        "zip_source": "d4ff2d2979ec221c6cc096a8ae64f3542d159ab9ac82f2ea82d2e1247934601e",
+        "basic_import": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874",
+        "zip_export": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2",
+        "basic_roundtrip": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+      },
+      "archive_bytes": {
+        "zip_source": 780,
+        "basic_import": 983,
+        "zip_export": 990
+      },
+      "original_sha256": {
+        "raw.bin": "2198c3219e43e23ac010dd9e8d6e66678d187c479acb92bf59e0ab23e76af09b",
+        "empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "資料/設計 メモ/原本.txt": "a45c5245260373623ea8f6700f85ab0a49f53372cd41e3b9fffcb488488663ea",
+        "資料/readme.txt": "1186bf9d83cc3638285ac8614420c8955d44648787d9f10b75b2ccd4c94db3d7",
+        "資料/notes.txt": "d9d4326f0f0f989ce5390b3f4d9bd379a7c232a094fed76b7974d0f330b8793d"
+      },
+      "verified_directories": [
+        "空のフォルダー",
+        "資料",
+        "資料/設計 メモ"
+      ],
+      "external_zip_readers": {
+        "source": {
+          "methods": [
+            0,
+            8
+          ],
+          "unzip_checked": true
+        },
+        "export": {
+          "methods": [
+            8
+          ],
+          "unzip_checked": true
+        }
+      },
+      "conversion": {
+        "import": {
+          "schema_version": 1,
+          "operation": "import",
+          "entries": 8,
+          "files": 5,
+          "original_bytes": 2484
+        },
+        "export": {
+          "schema_version": 1,
+          "operation": "export",
+          "entries": 8,
+          "files": 5,
+          "original_bytes": 2484
+        },
+        "reimport": {
+          "schema_version": 1,
+          "operation": "import",
+          "entries": 8,
+          "files": 5,
+          "original_bytes": 2484
+        }
+      },
+      "wall_ms": {
+        "import": 206.944959,
+        "export": 190.373542,
+        "reimport": 174.303208
+      },
+      "rejected_zip": {
+        "parent_path": 1,
+        "absolute_path": 1,
+        "backslash": 1,
+        "windows_drive": 1,
+        "duplicate": 1,
+        "case_collision": 1,
+        "unicode_collision": 1,
+        "parent_file": 1,
+        "directory_payload": 1,
+        "symlink": 1,
+        "fifo": 1,
+        "unsupported_method": 1,
+        "crc": 1,
+        "truncated": 1,
+        "encrypted": 1,
+        "local_name_mismatch": 1,
+        "nul_filename": 1,
+        "logical_size_cap": 1,
+        "understated_deflate": 1
+      },
+      "external_zip_producer": {
+        "tested": true,
+        "producer": "bsdtar",
+        "zip_sha256": "147eb33e9f84b938c47fc8176166fded5d2ed08fa81ee843f829a69e3cca3311"
+      },
+      "data_descriptors": {
+        "signed": true,
+        "unsigned": true
+      },
+      "legacy_filenames": {
+        "cp437": {
+          "name": "é.txt",
+          "default_exit": 1
+        },
+        "cp932": {
+          "name": "表.txt",
+          "default_exit": 1
+        },
+        "utf-8": {
+          "name": "波.txt",
+          "default_exit": 1
+        }
+      },
+      "damaged_aiarc_export_exit": 1,
+      "output_guards": {
+        "import": {
+          "existing": 1,
+          "dangling_symlink": 1,
+          "concurrent_exits": [
+            0,
+            1
+          ],
+          "winner_sha256": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+        },
+        "export": {
+          "existing": 1,
+          "dangling_symlink": 1,
+          "concurrent_exits": [
+            0,
+            1
+          ],
+          "winner_sha256": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2"
+        }
+      },
+      "inputs_unchanged": true
+    },
+    "protection": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+      "previous_cli_sha256": "dbf5fa3dbd2a1fd3dcbf41a94fb649664f4c36957c3a01f584235c39800845f0",
+      "checks_passed": 16,
+      "verified": [
+        "independent encrypted, signature and pinned-key vectors; unchanged 0.1 compatibility",
+        "independent encrypted seed yields identical deterministic Ed25519 signatures",
+        "Basic, Preview, Intelligence, and Snapshot round trips preserve every original byte",
+        "protected list, single-file/range read, extraction, and full verification match plaintext archives",
+        "same input and password receive fresh salt, nonce prefix and ciphertext",
+        "explicit passphrase input handles EOF and CRLF and refuses wrong/malformed input",
+        "framing, header, AEAD tag, truncation and append failures publish no plaintext",
+        "sealing refuses invalid inner archives and incomplete snapshot tails",
+        "terminal passphrase and confirmation disable echo and produce a valid archive",
+        "valid AEAD tags cannot bypass inner content verification or publish an invalid archive",
+        "unaccessed corrupted data blocks permit listing/unrelated reads, and targeted/full reads fail authentication",
+        "same-size encrypted block substitution/reordering is detected and publishes no plaintext",
+        "generated key is encrypted and private; signatures require the correct externally pinned key",
+        "signature and exact signed bytes reject alteration, truncation, append and a weak pin",
+        "wrong key-unlock password and archive/key role confusion cannot publish output",
+        "every output-producing command refuses to replace existing files"
+      ],
+      "profile_sizes": {
+        "basic-0.1.aiarc": {
+          "plain_bytes": 417,
+          "protected_bytes": 529
+        },
+        "preview-1.aiarc": {
+          "plain_bytes": 679,
+          "protected_bytes": 791
+        },
+        "intelligence-1.aiarc": {
+          "plain_bytes": 49633,
+          "protected_bytes": 49745
+        },
+        "snapshot-0.2.aiarc": {
+          "plain_bytes": 999,
+          "protected_bytes": 1111
+        }
+      },
+      "partial_authentication": {
+        "file_bytes": 3145728,
+        "archive_bytes": 3148205,
+        "encrypted_bytes": 3148509,
+        "changed_block_index": 5
+      },
+      "posix_terminal_tested": true
+    },
+    "composite_recovery": {
+      "fixture_sha256": "d46a97bffab44ee20c94af9d7cadee97ad05f2cd7dad5d359596d360d2357772",
+      "incomplete_bytes": 998,
+      "exact_recovery_bytes": 481,
+      "removed_bytes": 517,
+      "rejected_pre_recovery_compaction_exit_code": 7,
+      "rejected_pre_recovery_encryption_exit_code": 7,
+      "exact_post_decryption_match": true,
+      "old_cli_full_verify": true,
+      "exact_original_basic_hash": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+      "cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94"
+    }
+  },
+  "audit": {
+    "rustsec_commit": "3fb8d8a3cefedbe6f98a6ecea0b2af55080e800b",
+    "rustsec_commit_date": "2026-12-07",
+    "advisories_in_database": 1627,
+    "crate_dependencies": 312,
+    "cargo_audit_exit_code": 0,
+    "cargo_deny_exit_code": 0,
+    "cargo_deny_warnings": 10
+  },
+  "protected_search_benchmark": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "archive": "fixtures/intelligence-1.aiarc",
+    "archive_sha256": "b3141344a6483640adcee1d945b6e280ffdf7ff10743cfe2ba92e0c846ce311d",
+    "cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+    "plain_bytes": 49633,
+    "protected_bytes": 49745,
+    "query": "hello",
+    "matches": 1,
+    "method": "7 interleaved invocations after one warmup per mode; subprocess wall time includes binary startup and protected Argon2id",
+    "milliseconds": {
+      "plain": {
+        "runs": [
+          7.276208,
+          6.8075,
+          6.593792,
+          6.833916,
+          6.387458,
+          6.932625,
+          6.707583
+        ],
+        "median": 6.8075
+      },
+      "protected": {
+        "runs": [
+          116.497667,
+          109.561875,
+          109.838792,
+          114.684,
+          111.854125,
+          115.547583,
+          107.288416
+        ],
+        "median": 111.854125
+      }
+    }
+  },
+  "historical_evidence": {
+    "json_parsed": 19,
+    "zip_crc_and_sha256_verified": 21,
+    "cloudflare_r2": "benchmarks/results/phase5-r2-sync.json"
+  }
+}

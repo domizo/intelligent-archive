@@ -1,0 +1,95 @@
+{
+  "as_of_utc": "2026-12-07T15:53:10.353254+00:00",
+  "releases": [
+    {
+      "package": "apsw",
+      "version": "3.54.0.0",
+      "url": "https://pypi.org/pypi/apsw/3.54.0.0/json",
+      "licenses": [
+        "any-OSI"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "blake3",
+      "version": "1.0.10",
+      "url": "https://pypi.org/pypi/blake3/1.0.10/json",
+      "licenses": [
+        "CC0-1.0 OR Apache-2.0"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "fastcdc",
+      "version": "1.7.0",
+      "url": "https://pypi.org/pypi/fastcdc/1.7.0/json",
+      "licenses": [
+        "MIT"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "zstandard",
+      "version": "0.25.0",
+      "url": "https://pypi.org/pypi/zstandard/0.25.0/json",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "click",
+      "version": "8.5.1",
+      "url": "https://pypi.org/pypi/click/8.5.1/json",
+      "licenses": [
+        "BSD-3-Clause"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "click-default-group",
+      "version": "1.2.4",
+      "url": "https://pypi.org/pypi/click-default-group/1.2.4/json",
+      "licenses": [
+        "License :: Public Domain"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "codetiming",
+      "version": "1.4.0",
+      "url": "https://pypi.org/pypi/codetiming/1.4.0/json",
+      "licenses": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "humanize",
+      "version": "4.16.0",
+      "url": "https://pypi.org/pypi/humanize/4.16.0/json",
+      "licenses": [
+        "MIT"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "py-cpuinfo",
+      "version": "9.0.0",
+      "url": "https://pypi.org/pypi/py-cpuinfo/9.0.0/json",
+      "licenses": [
+        "MIT"
+      ],
+      "published_advisories": []
+    },
+    {
+      "package": "typing-extensions",
+      "version": "4.16.0",
+      "url": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+      "licenses": [
+        "PSF-2.0"
+      ],
+      "published_advisories": []
+    }
+  ]
+}

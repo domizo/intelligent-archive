@@ -1,0 +1,440 @@
+{
+  "codex": "codex-cli 0.174.0-alpha.17",
+  "llama_cpp": "version: 1.1.1 (build 12977, commit 1579b0254)",
+  "model": "gpt-oss-20b-MXFP4.gguf",
+  "transport": "macOS sandbox with loopback-only endpoints",
+  "archive": "basic-0.1.aiarc",
+  "archive_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+  "cli_sha256": "66f0b7a07ea13ce5b15453b30407a795001aec9a7678eb87b3c82df0fc4e1fb6",
+  "trials": [
+    {
+      "exit_code": 0,
+      "requests": [
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "message"
+          ],
+          "flat_archive_tools": [],
+          "replayed_archive_calls": 0,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [],
+          "replayed_archive_calls": 0,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [],
+          "replayed_archive_calls": 0,
+          "http_status": 200
+        }
+      ],
+      "tool_calls": [
+        {
+          "server": "codex",
+          "tool": "list_mcp_resources",
+          "status": "completed"
+        },
+        {
+          "server": "codex",
+          "tool": "list_mcp_resource_templates",
+          "status": "completed"
+        }
+      ],
+      "unexpected_actions": [],
+      "original_bytes_verified": false,
+      "source_blake3": null,
+      "grounded_answer": null,
+      "mode": "direct",
+      "prompt": "explicit",
+      "seconds": 7.144,
+      "namespace_skip_warnings": 6
+    },
+    {
+      "exit_code": 1,
+      "requests": [
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "message"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 0,
+          "http_status": 500,
+          "provider_error": "Error: join() can only join arrays of strings or numerics"
+        }
+      ],
+      "tool_calls": [],
+      "unexpected_actions": [],
+      "original_bytes_verified": false,
+      "source_blake3": null,
+      "grounded_answer": null,
+      "mode": "namespace_only",
+      "prompt": "explicit",
+      "seconds": 0.086,
+      "namespace_skip_warnings": 0
+    },
+    {
+      "exit_code": 0,
+      "requests": [
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "message"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 0,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 1,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 2,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 3,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 4,
+          "http_status": 200
+        }
+      ],
+      "tool_calls": [
+        {
+          "server": "archive",
+          "tool": "list_archives",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "search",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "read_text",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "read_range",
+          "status": "completed"
+        }
+      ],
+      "unexpected_actions": [],
+      "original_bytes_verified": true,
+      "source_blake3": "8e4c7c1b99dbfd50e7a95185fead5ee1448fa904a2fdd778eaf5f2dbfd629a99",
+      "grounded_answer": {
+        "value": "hello",
+        "path": "docs/a.txt",
+        "start": 0,
+        "end": 6
+      },
+      "mode": "adapted",
+      "prompt": "explicit",
+      "seconds": 9.477,
+      "namespace_skip_warnings": 0
+    },
+    {
+      "exit_code": 0,
+      "requests": [
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "message"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 0,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 1,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 2,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 3,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 4,
+          "http_status": 200
+        },
+        {
+          "advertised_archive_tools": [
+            "list_archives",
+            "read_range",
+            "read_text",
+            "search"
+          ],
+          "request_item_types": [
+            "function_call",
+            "function_call_output",
+            "message",
+            "reasoning"
+          ],
+          "flat_archive_tools": [
+            "archive_list_archives",
+            "archive_read_range",
+            "archive_read_text",
+            "archive_search"
+          ],
+          "replayed_archive_calls": 5,
+          "http_status": 200
+        }
+      ],
+      "tool_calls": [
+        {
+          "server": "archive",
+          "tool": "list_archives",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "search",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "read_text",
+          "status": "failed"
+        },
+        {
+          "server": "archive",
+          "tool": "read_text",
+          "status": "completed"
+        },
+        {
+          "server": "archive",
+          "tool": "read_range",
+          "status": "completed"
+        }
+      ],
+      "unexpected_actions": [],
+      "original_bytes_verified": true,
+      "source_blake3": "8e4c7c1b99dbfd50e7a95185fead5ee1448fa904a2fdd778eaf5f2dbfd629a99",
+      "grounded_answer": {
+        "value": "hello",
+        "path": "docs/a.txt",
+        "start": 0,
+        "end": 6
+      },
+      "mode": "adapted",
+      "prompt": "natural",
+      "seconds": 6.204,
+      "namespace_skip_warnings": 0
+    }
+  ],
+  "archive_sha256_unchanged": true
+}

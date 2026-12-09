@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "status": "validated",
+  "kit_sha256": "2b72c1ccdec415ddb63754a3d0fbc4969648d37fb1559bc6a2e300ef7097c315",
+  "return_sha256": "1ee6939a0022af2f2091e6addeb74786ede07e7b6807e9afcbf27f0c0aab52c3",
+  "macos_cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+  "windows_receipt_sha256": "c7f4d4398d09b087f56a5e62170a4548f9804c7307599cb97971f55be8dd6710",
+  "windows_native_receipt": {
+    "schema_version": 1,
+    "job": "phase5-delta-sync-native",
+    "status": "passed",
+    "checks": [
+      "macos-inbound-and-legacy-verify",
+      "windows-update-and-historical-pull",
+      "concurrent-commit-and-output",
+      "ntfs-junction-and-existing-output",
+      "missing-and-corrupted-objects",
+      "interruption-and-zero-byte-retry"
+    ],
+    "manifest_sha256": "11ad8a87d53ed965cb05a864da18329692a9dffa34aa694084e19b623c8435b5",
+    "environment": {
+      "system": "Windows",
+      "machine": "AMD64",
+      "bits": 64,
+      "version": "10.0.22631",
+      "python": "3.13.17",
+      "process_machine": "0x0000",
+      "native_machine": "0x8664",
+      "wine": false,
+      "filesystem": "NTFS",
+      "drive_type": 3,
+      "expected_address_local": true
+    },
+    "binaries": {
+      "aiarc.exe": "2a6b8dfe3a84332eb933c3f366773575738f9ea5e667efb7b960684d58dfcc9a",
+      "legacy-aiarc.exe": "1aa94e0b0961323b3692025ed901b1d3553c8291c4c004f1132ba37c2ee23250"
+    },
+    "exchange": {
+      "initial_manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+      "initial_archive_sha256": "5478fa7e3d375fb165c85f0a490ffec846c4f7664aa9ce71a1b1a6de8cb1ad03",
+      "initial_pull": {
+        "schema_version": 1,
+        "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 1,
+        "archive_bytes": 2099246
+      },
+      "push": {
+        "schema_version": 1,
+        "manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+        "previous_manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 2,
+        "archive_bytes": 2099246,
+        "objects_written": 4,
+        "objects_reused": 28,
+        "bytes_written": 3238
+      },
+      "windows_archive_sha256": "9456b7ded825cfd6ba617d7c057fe6c4092e76174657a30c82ec15bcb47ec0d8",
+      "pull_prior": {
+        "schema_version": 1,
+        "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 1,
+        "archive_bytes": 2099246
+      },
+      "pull_current": {
+        "schema_version": 1,
+        "manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+        "revision": 2,
+        "archive_bytes": 2099246
+      }
+    },
+    "races": {
+      "writer_exits": [
+        0,
+        7
+      ],
+      "reader_exits": [
+        0,
+        7
+      ],
+      "winner_manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+      "winner_basic_sha256": "9456b7ded825cfd6ba617d7c057fe6c4092e76174657a30c82ec15bcb47ec0d8"
+    },
+    "faults": {
+      "existing_output": 7,
+      "existing_store": 7,
+      "junction_store": 7,
+      "junction_output_parent": 7,
+      "junction_objects": 7,
+      "missing_object": 5,
+      "corrupted_object": 3,
+      "corrupted_manifest": 3
+    },
+    "interruption": {
+      "process_exit": 1,
+      "objects_staged": 4,
+      "retry": {
+        "schema_version": 1,
+        "manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+        "previous_manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 2,
+        "archive_bytes": 2099246,
+        "objects_written": 0,
+        "objects_reused": 32,
+        "bytes_written": 0
+      },
+      "head_unchanged_before_retry": true,
+      "uncommitted_manifest_rejected": true
+    },
+    "finished_utc": "2026-12-08T09:55:28.571355+00:00"
+  },
+  "windows_to_macos": {
+    "same_manifest_transfer_and_store_bytes": true,
+    "macos_replay": {
+      "schema_version": 1,
+      "manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+      "previous_manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+      "revision": 2,
+      "archive_bytes": 2099246,
+      "objects_written": 4,
+      "objects_reused": 28,
+      "bytes_written": 3238
+    },
+    "macos_pull_current": {
+      "schema_version": 1,
+      "manifest": "857abcc5f0ee168a11568094decdf2e05a35cb65e5d0eaa5099937be0f53f8dd",
+      "revision": 2,
+      "archive_bytes": 2099246
+    },
+    "macos_pull_prior": {
+      "schema_version": 1,
+      "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+      "revision": 1,
+      "archive_bytes": 2099246
+    },
+    "windows_originals_matched": 3
+  },
+  "date": "2026-12-08",
+  "metrics": {
+    "windows_checks_passed": 6,
+    "windows_fault_cases_rejected": 8,
+    "initial_push": {
+      "archive_bytes": 2099246,
+      "bytes_written": 2100454,
+      "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+      "objects_reused": 0,
+      "objects_written": 32,
+      "previous_manifest": null,
+      "revision": 1,
+      "schema_version": 1
+    },
+    "full_update_archive_bytes": 2099246,
+    "incremental_new_object_bytes": 3238,
+    "reduction_vs_copying_full_updated_archive_pct": 99.84575414220154,
+    "updated_store_object_count": 36,
+    "updated_store_object_bytes": 2103692,
+    "windows_to_macos_return_zip_bytes": 4214179,
+    "retry_new_object_bytes": 0
+  },
+  "accounting": "New immutable object bytes include the manifest and exclude HEAD and temporary-file writes; the return ZIP is separate."
+}

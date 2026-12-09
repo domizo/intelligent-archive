@@ -1,0 +1,1627 @@
+{
+  "cli_sha256": "3204628dc2b798ef94c1605d04b0dda5c8f0af18f1b09fab38f6aee051a0c714",
+  "trials": [
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 0,
+      "archive_bytes": 8208933,
+      "wall_s": 0.074297458,
+      "cpu_s": 0.082312,
+      "peak_rss_bytes": 30523392
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 6,
+      "trial": 0,
+      "archive_bytes": 8789177,
+      "wall_s": 0.263808,
+      "cpu_s": 0.260683,
+      "peak_rss_bytes": 2211840
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 0,
+      "archive_bytes": 8506757,
+      "wall_s": 0.043457583,
+      "cpu_s": 0.047898,
+      "peak_rss_bytes": 15450112
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 0,
+      "archive_bytes": 8226244,
+      "wall_s": 0.055878792,
+      "cpu_s": 0.062755,
+      "peak_rss_bytes": 27934720
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 0,
+      "archive_bytes": 4006020,
+      "wall_s": 0.149686333,
+      "cpu_s": 0.15442999999999998,
+      "peak_rss_bytes": 88113152
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 0,
+      "archive_bytes": 4018520,
+      "wall_s": 0.062129292,
+      "cpu_s": 0.066034,
+      "peak_rss_bytes": 31539200
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 0,
+      "archive_bytes": 4016601,
+      "wall_s": 0.090333334,
+      "cpu_s": 0.09393499999999999,
+      "peak_rss_bytes": 62996480
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 1,
+      "trial": 0,
+      "archive_bytes": 8901451,
+      "wall_s": 0.267909334,
+      "cpu_s": 0.265899,
+      "peak_rss_bytes": 2228224
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 0,
+      "archive_bytes": 3920350,
+      "wall_s": 0.690683833,
+      "cpu_s": 0.6876929999999999,
+      "peak_rss_bytes": 71254016
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 0,
+      "archive_bytes": 8216289,
+      "wall_s": 0.063848709,
+      "cpu_s": 0.074491,
+      "peak_rss_bytes": 30539776
+    },
+    {
+      "dataset": "combined",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 0,
+      "archive_bytes": 4171600,
+      "wall_s": 0.096572917,
+      "cpu_s": 0.070116,
+      "peak_rss_bytes": 9945088
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 0,
+      "archive_bytes": 3874881,
+      "wall_s": 0.799663625,
+      "cpu_s": 0.802997,
+      "peak_rss_bytes": 105463808
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 9,
+      "trial": 0,
+      "archive_bytes": 8768915,
+      "wall_s": 0.401300125,
+      "cpu_s": 0.39944799999999997,
+      "peak_rss_bytes": 2179072
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 0,
+      "archive_bytes": 8218061,
+      "wall_s": 0.055891292,
+      "cpu_s": 0.065125,
+      "peak_rss_bytes": 27918336
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 0,
+      "archive_bytes": 8258127,
+      "wall_s": 0.045846875,
+      "cpu_s": 0.054953999999999996,
+      "peak_rss_bytes": 26066944
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 1,
+      "archive_bytes": 4006020,
+      "wall_s": 0.132214625,
+      "cpu_s": 0.136219,
+      "peak_rss_bytes": 88129536
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 6,
+      "trial": 1,
+      "archive_bytes": 8789177,
+      "wall_s": 0.249843125,
+      "cpu_s": 0.24786599999999998,
+      "peak_rss_bytes": 2211840
+    },
+    {
+      "dataset": "combined",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 1,
+      "archive_bytes": 4171600,
+      "wall_s": 0.068610292,
+      "cpu_s": 0.055083999999999994,
+      "peak_rss_bytes": 8077312
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 1,
+      "archive_bytes": 4018520,
+      "wall_s": 0.068273625,
+      "cpu_s": 0.07292599999999999,
+      "peak_rss_bytes": 31571968
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 1,
+      "trial": 1,
+      "archive_bytes": 8901451,
+      "wall_s": 0.194826542,
+      "cpu_s": 0.19305799999999998,
+      "peak_rss_bytes": 2195456
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 1,
+      "archive_bytes": 8226244,
+      "wall_s": 0.053878792,
+      "cpu_s": 0.06347599999999999,
+      "peak_rss_bytes": 27967488
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 1,
+      "archive_bytes": 4016601,
+      "wall_s": 0.087822209,
+      "cpu_s": 0.091941,
+      "peak_rss_bytes": 62980096
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 1,
+      "archive_bytes": 8258127,
+      "wall_s": 0.0486525,
+      "cpu_s": 0.058842000000000005,
+      "peak_rss_bytes": 26099712
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 1,
+      "archive_bytes": 8216289,
+      "wall_s": 0.055364875,
+      "cpu_s": 0.06409699999999999,
+      "peak_rss_bytes": 30556160
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 1,
+      "archive_bytes": 8218061,
+      "wall_s": 0.056375292,
+      "cpu_s": 0.06426199999999999,
+      "peak_rss_bytes": 27918336
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 1,
+      "archive_bytes": 8506757,
+      "wall_s": 0.041188666,
+      "cpu_s": 0.046951,
+      "peak_rss_bytes": 15450112
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 1,
+      "archive_bytes": 3920350,
+      "wall_s": 0.41874925,
+      "cpu_s": 0.42303,
+      "peak_rss_bytes": 71303168
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 1,
+      "archive_bytes": 3874881,
+      "wall_s": 0.869842666,
+      "cpu_s": 0.867678,
+      "peak_rss_bytes": 105480192
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 1,
+      "archive_bytes": 8208933,
+      "wall_s": 0.0638945,
+      "cpu_s": 0.07328399999999999,
+      "peak_rss_bytes": 30523392
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 9,
+      "trial": 1,
+      "archive_bytes": 8768915,
+      "wall_s": 0.435563416,
+      "cpu_s": 0.43127399999999994,
+      "peak_rss_bytes": 2211840
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 1,
+      "trial": 2,
+      "archive_bytes": 8901451,
+      "wall_s": 0.2230435,
+      "cpu_s": 0.22045399999999998,
+      "peak_rss_bytes": 2228224
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 2,
+      "archive_bytes": 3874881,
+      "wall_s": 0.77736175,
+      "cpu_s": 0.7812009999999999,
+      "peak_rss_bytes": 105463808
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 2,
+      "archive_bytes": 8218061,
+      "wall_s": 0.057484792,
+      "cpu_s": 0.06759799999999999,
+      "peak_rss_bytes": 27918336
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 2,
+      "archive_bytes": 4006020,
+      "wall_s": 0.128239417,
+      "cpu_s": 0.132326,
+      "peak_rss_bytes": 88113152
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 2,
+      "archive_bytes": 3920350,
+      "wall_s": 0.429103417,
+      "cpu_s": 0.431218,
+      "peak_rss_bytes": 71319552
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 2,
+      "archive_bytes": 8506757,
+      "wall_s": 0.041350292,
+      "cpu_s": 0.047597,
+      "peak_rss_bytes": 15466496
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 2,
+      "archive_bytes": 8226244,
+      "wall_s": 0.048944833,
+      "cpu_s": 0.057856000000000005,
+      "peak_rss_bytes": 27951104
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 2,
+      "archive_bytes": 8208933,
+      "wall_s": 0.064151875,
+      "cpu_s": 0.073131,
+      "peak_rss_bytes": 30523392
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 2,
+      "archive_bytes": 4018520,
+      "wall_s": 0.0618385,
+      "cpu_s": 0.065529,
+      "peak_rss_bytes": 31555584
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 2,
+      "archive_bytes": 4016601,
+      "wall_s": 0.083117125,
+      "cpu_s": 0.08688699999999999,
+      "peak_rss_bytes": 62980096
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 6,
+      "trial": 2,
+      "archive_bytes": 8789177,
+      "wall_s": 0.248465,
+      "cpu_s": 0.242423,
+      "peak_rss_bytes": 2146304
+    },
+    {
+      "dataset": "combined",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 2,
+      "archive_bytes": 4171600,
+      "wall_s": 0.068000167,
+      "cpu_s": 0.05409799999999999,
+      "peak_rss_bytes": 8044544
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 9,
+      "trial": 2,
+      "archive_bytes": 8768915,
+      "wall_s": 0.403247167,
+      "cpu_s": 0.399391,
+      "peak_rss_bytes": 2211840
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 2,
+      "archive_bytes": 8216289,
+      "wall_s": 0.057531791,
+      "cpu_s": 0.065174,
+      "peak_rss_bytes": 30539776
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 2,
+      "archive_bytes": 8258127,
+      "wall_s": 0.048916,
+      "cpu_s": 0.058256,
+      "peak_rss_bytes": 26050560
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 6,
+      "trial": 0,
+      "archive_bytes": 886262,
+      "wall_s": 0.021115833,
+      "cpu_s": 0.018341999999999997,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 0,
+      "archive_bytes": 889648,
+      "wall_s": 0.009600083,
+      "cpu_s": 0.008838,
+      "peak_rss_bytes": 14974976
+    },
+    {
+      "dataset": "B04",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 0,
+      "archive_bytes": 886952,
+      "wall_s": 0.016366375,
+      "cpu_s": 0.004691,
+      "peak_rss_bytes": 5373952
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 0,
+      "archive_bytes": 889669,
+      "wall_s": 0.008473833,
+      "cpu_s": 0.007689,
+      "peak_rss_bytes": 4505600
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 0,
+      "archive_bytes": 887677,
+      "wall_s": 0.008025166,
+      "cpu_s": 0.007444999999999999,
+      "peak_rss_bytes": 7110656
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 9,
+      "trial": 0,
+      "archive_bytes": 886262,
+      "wall_s": 0.018737417,
+      "cpu_s": 0.017353999999999998,
+      "peak_rss_bytes": 1884160
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 0,
+      "archive_bytes": 889648,
+      "wall_s": 0.015464708,
+      "cpu_s": 0.014359,
+      "peak_rss_bytes": 71565312
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 1,
+      "trial": 0,
+      "archive_bytes": 886262,
+      "wall_s": 0.017890209,
+      "cpu_s": 0.016498,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 0,
+      "archive_bytes": 889648,
+      "wall_s": 0.008721666,
+      "cpu_s": 0.007915,
+      "peak_rss_bytes": 9715712
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 0,
+      "archive_bytes": 889652,
+      "wall_s": 0.029087083,
+      "cpu_s": 0.027750999999999998,
+      "peak_rss_bytes": 54837248
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 0,
+      "archive_bytes": 886479,
+      "wall_s": 0.039122875,
+      "cpu_s": 0.037593999999999995,
+      "peak_rss_bytes": 88915968
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 0,
+      "archive_bytes": 887686,
+      "wall_s": 0.008074333,
+      "cpu_s": 0.007303,
+      "peak_rss_bytes": 7110656
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 0,
+      "archive_bytes": 889648,
+      "wall_s": 0.015916875,
+      "cpu_s": 0.009679,
+      "peak_rss_bytes": 46432256
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 0,
+      "archive_bytes": 887677,
+      "wall_s": 0.007936291,
+      "cpu_s": 0.0071649999999999995,
+      "peak_rss_bytes": 9732096
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 0,
+      "archive_bytes": 889833,
+      "wall_s": 0.007673833,
+      "cpu_s": 0.007037,
+      "peak_rss_bytes": 5210112
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 1,
+      "archive_bytes": 889648,
+      "wall_s": 0.009667958,
+      "cpu_s": 0.008819,
+      "peak_rss_bytes": 46415872
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 1,
+      "archive_bytes": 889669,
+      "wall_s": 0.007462875,
+      "cpu_s": 0.006787,
+      "peak_rss_bytes": 4489216
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 6,
+      "trial": 1,
+      "archive_bytes": 886262,
+      "wall_s": 0.018595083,
+      "cpu_s": 0.017307,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 1,
+      "archive_bytes": 889652,
+      "wall_s": 0.031248375,
+      "cpu_s": 0.029894999999999998,
+      "peak_rss_bytes": 54837248
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 1,
+      "archive_bytes": 886479,
+      "wall_s": 0.042906709,
+      "cpu_s": 0.041776,
+      "peak_rss_bytes": 88915968
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 1,
+      "trial": 1,
+      "archive_bytes": 886262,
+      "wall_s": 0.017678709,
+      "cpu_s": 0.016323999999999998,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 1,
+      "archive_bytes": 887686,
+      "wall_s": 0.008551625,
+      "cpu_s": 0.007829,
+      "peak_rss_bytes": 7127040
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 9,
+      "trial": 1,
+      "archive_bytes": 886262,
+      "wall_s": 0.019360167,
+      "cpu_s": 0.018014,
+      "peak_rss_bytes": 1884160
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 1,
+      "archive_bytes": 887677,
+      "wall_s": 0.008600125,
+      "cpu_s": 0.007729999999999999,
+      "peak_rss_bytes": 7110656
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 1,
+      "archive_bytes": 889648,
+      "wall_s": 0.015901209,
+      "cpu_s": 0.008101,
+      "peak_rss_bytes": 14974976
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 1,
+      "archive_bytes": 889648,
+      "wall_s": 0.014548375,
+      "cpu_s": 0.013505999999999999,
+      "peak_rss_bytes": 71565312
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 1,
+      "archive_bytes": 887677,
+      "wall_s": 0.007905084,
+      "cpu_s": 0.0071519999999999995,
+      "peak_rss_bytes": 9715712
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 1,
+      "archive_bytes": 889833,
+      "wall_s": 0.007628625,
+      "cpu_s": 0.0070739999999999996,
+      "peak_rss_bytes": 5210112
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 1,
+      "archive_bytes": 889648,
+      "wall_s": 0.007705834,
+      "cpu_s": 0.007023,
+      "peak_rss_bytes": 9715712
+    },
+    {
+      "dataset": "B04",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 1,
+      "archive_bytes": 886952,
+      "wall_s": 0.017884125,
+      "cpu_s": 0.004385,
+      "peak_rss_bytes": 5390336
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 8,
+      "trial": 2,
+      "archive_bytes": 889648,
+      "wall_s": 0.008999917,
+      "cpu_s": 0.008317999999999999,
+      "peak_rss_bytes": 9732096
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 5,
+      "trial": 2,
+      "archive_bytes": 887686,
+      "wall_s": 0.008078292,
+      "cpu_s": 0.007305,
+      "peak_rss_bytes": 7110656
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 3,
+      "trial": 2,
+      "archive_bytes": 889833,
+      "wall_s": 0.007857,
+      "cpu_s": 0.0073019999999999995,
+      "peak_rss_bytes": 5210112
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 15,
+      "trial": 2,
+      "archive_bytes": 889648,
+      "wall_s": 0.014603583,
+      "cpu_s": 0.013509,
+      "peak_rss_bytes": 71565312
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 9,
+      "trial": 2,
+      "archive_bytes": 886262,
+      "wall_s": 0.0187585,
+      "cpu_s": 0.01729,
+      "peak_rss_bytes": 1933312
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 1,
+      "trial": 2,
+      "archive_bytes": 886262,
+      "wall_s": 0.018112916,
+      "cpu_s": 0.016888,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "aiarc",
+      "setting": "balanced",
+      "trial": 2,
+      "archive_bytes": 886952,
+      "wall_s": 0.016025834,
+      "cpu_s": 0.004678999999999999,
+      "peak_rss_bytes": 5390336
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 17,
+      "trial": 2,
+      "archive_bytes": 889652,
+      "wall_s": 0.031367291,
+      "cpu_s": 0.030438,
+      "peak_rss_bytes": 54837248
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 7,
+      "trial": 2,
+      "archive_bytes": 887677,
+      "wall_s": 0.009803875,
+      "cpu_s": 0.008035,
+      "peak_rss_bytes": 9715712
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 1,
+      "trial": 2,
+      "archive_bytes": 889669,
+      "wall_s": 0.00850175,
+      "cpu_s": 0.007639,
+      "peak_rss_bytes": 4521984
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 6,
+      "trial": 2,
+      "archive_bytes": 886262,
+      "wall_s": 0.019595917,
+      "cpu_s": 0.018101,
+      "peak_rss_bytes": 1900544
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 6,
+      "trial": 2,
+      "archive_bytes": 887677,
+      "wall_s": 0.009320417,
+      "cpu_s": 0.008664,
+      "peak_rss_bytes": 7094272
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 19,
+      "trial": 2,
+      "archive_bytes": 886479,
+      "wall_s": 0.044351291,
+      "cpu_s": 0.043092,
+      "peak_rss_bytes": 88932352
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 12,
+      "trial": 2,
+      "archive_bytes": 889648,
+      "wall_s": 0.010082125,
+      "cpu_s": 0.009082999999999999,
+      "peak_rss_bytes": 46432256
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 9,
+      "trial": 2,
+      "archive_bytes": 889648,
+      "wall_s": 0.008963667,
+      "cpu_s": 0.008062,
+      "peak_rss_bytes": 14974976
+    }
+  ],
+  "summary": [
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 8,
+      "runs": 3,
+      "archive_bytes": 8208933,
+      "wall_s": {
+        "median": 0.064151875,
+        "min": 0.0638945,
+        "max": 0.074297458
+      },
+      "cpu_s": {
+        "median": 0.07328399999999999,
+        "min": 0.073131,
+        "max": 0.082312
+      },
+      "peak_rss_bytes": {
+        "median": 30523392,
+        "min": 30523392,
+        "max": 30523392
+      },
+      "size_relative_to_balanced": 1.9678140281906222,
+      "time_relative_to_balanced": 0.9350182476996307
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 6,
+      "runs": 3,
+      "archive_bytes": 8789177,
+      "wall_s": {
+        "median": 0.249843125,
+        "min": 0.248465,
+        "max": 0.263808
+      },
+      "cpu_s": {
+        "median": 0.24786599999999998,
+        "min": 0.242423,
+        "max": 0.260683
+      },
+      "peak_rss_bytes": {
+        "median": 2211840,
+        "min": 2146304,
+        "max": 2211840
+      },
+      "size_relative_to_balanced": 2.1069079010451626,
+      "time_relative_to_balanced": 3.6414817327989217
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 1,
+      "runs": 3,
+      "archive_bytes": 8506757,
+      "wall_s": {
+        "median": 0.041350292,
+        "min": 0.041188666,
+        "max": 0.043457583
+      },
+      "cpu_s": {
+        "median": 0.047597,
+        "min": 0.046951,
+        "max": 0.047898
+      },
+      "peak_rss_bytes": {
+        "median": 15450112,
+        "min": 15450112,
+        "max": 15466496
+      },
+      "size_relative_to_balanced": 2.0392072586058108,
+      "time_relative_to_balanced": 0.602683515761746
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 5,
+      "runs": 3,
+      "archive_bytes": 8226244,
+      "wall_s": {
+        "median": 0.053878792,
+        "min": 0.048944833,
+        "max": 0.055878792
+      },
+      "cpu_s": {
+        "median": 0.062755,
+        "min": 0.057856000000000005,
+        "max": 0.06347599999999999
+      },
+      "peak_rss_bytes": {
+        "median": 27951104,
+        "min": 27934720,
+        "max": 27967488
+      },
+      "size_relative_to_balanced": 1.9719637549141815,
+      "time_relative_to_balanced": 0.7852873152033808
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 15,
+      "runs": 3,
+      "archive_bytes": 4006020,
+      "wall_s": {
+        "median": 0.132214625,
+        "min": 0.128239417,
+        "max": 0.149686333
+      },
+      "cpu_s": {
+        "median": 0.136219,
+        "min": 0.132326,
+        "max": 0.15442999999999998
+      },
+      "peak_rss_bytes": {
+        "median": 88113152,
+        "min": 88113152,
+        "max": 88129536
+      },
+      "size_relative_to_balanced": 0.9603077955700451,
+      "time_relative_to_balanced": 1.927037783194393
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 9,
+      "runs": 3,
+      "archive_bytes": 4018520,
+      "wall_s": {
+        "median": 0.062129292,
+        "min": 0.0618385,
+        "max": 0.068273625
+      },
+      "cpu_s": {
+        "median": 0.066034,
+        "min": 0.065529,
+        "max": 0.07292599999999999
+      },
+      "peak_rss_bytes": {
+        "median": 31555584,
+        "min": 31539200,
+        "max": 31571968
+      },
+      "size_relative_to_balanced": 0.9633042477706396,
+      "time_relative_to_balanced": 0.9055389532520864
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 12,
+      "runs": 3,
+      "archive_bytes": 4016601,
+      "wall_s": {
+        "median": 0.087822209,
+        "min": 0.083117125,
+        "max": 0.090333334
+      },
+      "cpu_s": {
+        "median": 0.091941,
+        "min": 0.08688699999999999,
+        "max": 0.09393499999999999
+      },
+      "peak_rss_bytes": {
+        "median": 62980096,
+        "min": 62980096,
+        "max": 62996480
+      },
+      "size_relative_to_balanced": 0.9628442324288043,
+      "time_relative_to_balanced": 1.2800150886983543
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 1,
+      "runs": 3,
+      "archive_bytes": 8901451,
+      "wall_s": {
+        "median": 0.2230435,
+        "min": 0.194826542,
+        "max": 0.267909334
+      },
+      "cpu_s": {
+        "median": 0.22045399999999998,
+        "min": 0.19305799999999998,
+        "max": 0.265899
+      },
+      "peak_rss_bytes": {
+        "median": 2228224,
+        "min": 2195456,
+        "max": 2228224
+      },
+      "size_relative_to_balanced": 2.1338217949947262,
+      "time_relative_to_balanced": 3.2508752476960745
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 17,
+      "runs": 3,
+      "archive_bytes": 3920350,
+      "wall_s": {
+        "median": 0.429103417,
+        "min": 0.41874925,
+        "max": 0.690683833
+      },
+      "cpu_s": {
+        "median": 0.431218,
+        "min": 0.42303,
+        "max": 0.6876929999999999
+      },
+      "peak_rss_bytes": {
+        "median": 71303168,
+        "min": 71254016,
+        "max": 71319552
+      },
+      "size_relative_to_balanced": 0.9397713107680506,
+      "time_relative_to_balanced": 6.2542135369428244
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 7,
+      "runs": 3,
+      "archive_bytes": 8216289,
+      "wall_s": {
+        "median": 0.057531791,
+        "min": 0.055364875,
+        "max": 0.063848709
+      },
+      "cpu_s": {
+        "median": 0.065174,
+        "min": 0.06409699999999999,
+        "max": 0.074491
+      },
+      "peak_rss_bytes": {
+        "median": 30539776,
+        "min": 30539776,
+        "max": 30556160
+      },
+      "size_relative_to_balanced": 1.969577380381628,
+      "time_relative_to_balanced": 0.8385300415278804
+    },
+    {
+      "dataset": "combined",
+      "method": "aiarc",
+      "setting": "balanced",
+      "runs": 3,
+      "archive_bytes": 4171600,
+      "wall_s": {
+        "median": 0.068610292,
+        "min": 0.068000167,
+        "max": 0.096572917
+      },
+      "cpu_s": {
+        "median": 0.055083999999999994,
+        "min": 0.05409799999999999,
+        "max": 0.070116
+      },
+      "peak_rss_bytes": {
+        "median": 8077312,
+        "min": 8044544,
+        "max": 9945088
+      },
+      "size_relative_to_balanced": 1.0,
+      "time_relative_to_balanced": 1.0
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 19,
+      "runs": 3,
+      "archive_bytes": 3874881,
+      "wall_s": {
+        "median": 0.799663625,
+        "min": 0.77736175,
+        "max": 0.869842666
+      },
+      "cpu_s": {
+        "median": 0.802997,
+        "min": 0.7812009999999999,
+        "max": 0.867678
+      },
+      "peak_rss_bytes": {
+        "median": 105463808,
+        "min": 105463808,
+        "max": 105480192
+      },
+      "size_relative_to_balanced": 0.9288716559593442,
+      "time_relative_to_balanced": 11.65515554138729
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "setting": 9,
+      "runs": 3,
+      "archive_bytes": 8768915,
+      "wall_s": {
+        "median": 0.403247167,
+        "min": 0.401300125,
+        "max": 0.435563416
+      },
+      "cpu_s": {
+        "median": 0.39944799999999997,
+        "min": 0.399391,
+        "max": 0.43127399999999994
+      },
+      "peak_rss_bytes": {
+        "median": 2211840,
+        "min": 2179072,
+        "max": 2211840
+      },
+      "size_relative_to_balanced": 2.102050771886087,
+      "time_relative_to_balanced": 5.877356811132651
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 6,
+      "runs": 3,
+      "archive_bytes": 8218061,
+      "wall_s": {
+        "median": 0.056375292,
+        "min": 0.055891292,
+        "max": 0.057484792
+      },
+      "cpu_s": {
+        "median": 0.065125,
+        "min": 0.06426199999999999,
+        "max": 0.06759799999999999
+      },
+      "peak_rss_bytes": {
+        "median": 27918336,
+        "min": 27918336,
+        "max": 27918336
+      },
+      "size_relative_to_balanced": 1.9700021574455844,
+      "time_relative_to_balanced": 0.8216739844220455
+    },
+    {
+      "dataset": "combined",
+      "method": "tar.zst",
+      "setting": 3,
+      "runs": 3,
+      "archive_bytes": 8258127,
+      "wall_s": {
+        "median": 0.0486525,
+        "min": 0.045846875,
+        "max": 0.048916
+      },
+      "cpu_s": {
+        "median": 0.058256,
+        "min": 0.054953999999999996,
+        "max": 0.058842000000000005
+      },
+      "peak_rss_bytes": {
+        "median": 26066944,
+        "min": 26050560,
+        "max": 26099712
+      },
+      "size_relative_to_balanced": 1.979606625755106,
+      "time_relative_to_balanced": 0.7091137288848735
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 6,
+      "runs": 3,
+      "archive_bytes": 886262,
+      "wall_s": {
+        "median": 0.019595917,
+        "min": 0.018595083,
+        "max": 0.021115833
+      },
+      "cpu_s": {
+        "median": 0.018101,
+        "min": 0.017307,
+        "max": 0.018341999999999997
+      },
+      "peak_rss_bytes": {
+        "median": 1900544,
+        "min": 1900544,
+        "max": 1900544
+      },
+      "size_relative_to_balanced": 0.9992220548575346,
+      "time_relative_to_balanced": 1.197327874987589
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 9,
+      "runs": 3,
+      "archive_bytes": 889648,
+      "wall_s": {
+        "median": 0.009600083,
+        "min": 0.008963667,
+        "max": 0.015901209
+      },
+      "cpu_s": {
+        "median": 0.008101,
+        "min": 0.008062,
+        "max": 0.008838
+      },
+      "peak_rss_bytes": {
+        "median": 14974976,
+        "min": 14974976,
+        "max": 14974976
+      },
+      "size_relative_to_balanced": 1.0030396233392562,
+      "time_relative_to_balanced": 0.586573569284585
+    },
+    {
+      "dataset": "B04",
+      "method": "aiarc",
+      "setting": "balanced",
+      "runs": 3,
+      "archive_bytes": 886952,
+      "wall_s": {
+        "median": 0.016366375,
+        "min": 0.016025834,
+        "max": 0.017884125
+      },
+      "cpu_s": {
+        "median": 0.004678999999999999,
+        "min": 0.004385,
+        "max": 0.004691
+      },
+      "peak_rss_bytes": {
+        "median": 5390336,
+        "min": 5373952,
+        "max": 5390336
+      },
+      "size_relative_to_balanced": 1.0,
+      "time_relative_to_balanced": 1.0
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 1,
+      "runs": 3,
+      "archive_bytes": 889669,
+      "wall_s": {
+        "median": 0.008473833,
+        "min": 0.007462875,
+        "max": 0.00850175
+      },
+      "cpu_s": {
+        "median": 0.007639,
+        "min": 0.006787,
+        "max": 0.007689
+      },
+      "peak_rss_bytes": {
+        "median": 4505600,
+        "min": 4489216,
+        "max": 4521984
+      },
+      "size_relative_to_balanced": 1.0030632999305487,
+      "time_relative_to_balanced": 0.5177586973291276
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 6,
+      "runs": 3,
+      "archive_bytes": 887677,
+      "wall_s": {
+        "median": 0.008600125,
+        "min": 0.008025166,
+        "max": 0.009320417
+      },
+      "cpu_s": {
+        "median": 0.007729999999999999,
+        "min": 0.007444999999999999,
+        "max": 0.008664
+      },
+      "peak_rss_bytes": {
+        "median": 7110656,
+        "min": 7094272,
+        "max": 7110656
+      },
+      "size_relative_to_balanced": 1.000817406127953,
+      "time_relative_to_balanced": 0.525475250322689
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 9,
+      "runs": 3,
+      "archive_bytes": 886262,
+      "wall_s": {
+        "median": 0.0187585,
+        "min": 0.018737417,
+        "max": 0.019360167
+      },
+      "cpu_s": {
+        "median": 0.017353999999999998,
+        "min": 0.01729,
+        "max": 0.018014
+      },
+      "peak_rss_bytes": {
+        "median": 1884160,
+        "min": 1884160,
+        "max": 1933312
+      },
+      "size_relative_to_balanced": 0.9992220548575346,
+      "time_relative_to_balanced": 1.1461609550068357
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 15,
+      "runs": 3,
+      "archive_bytes": 889648,
+      "wall_s": {
+        "median": 0.014603583,
+        "min": 0.014548375,
+        "max": 0.015464708
+      },
+      "cpu_s": {
+        "median": 0.013509,
+        "min": 0.013505999999999999,
+        "max": 0.014359
+      },
+      "peak_rss_bytes": {
+        "median": 71565312,
+        "min": 71565312,
+        "max": 71565312
+      },
+      "size_relative_to_balanced": 1.0030396233392562,
+      "time_relative_to_balanced": 0.8922918483781535
+    },
+    {
+      "dataset": "B04",
+      "method": "zip",
+      "setting": 1,
+      "runs": 3,
+      "archive_bytes": 886262,
+      "wall_s": {
+        "median": 0.017890209,
+        "min": 0.017678709,
+        "max": 0.018112916
+      },
+      "cpu_s": {
+        "median": 0.016498,
+        "min": 0.016323999999999998,
+        "max": 0.016888
+      },
+      "peak_rss_bytes": {
+        "median": 1900544,
+        "min": 1900544,
+        "max": 1900544
+      },
+      "size_relative_to_balanced": 0.9992220548575346,
+      "time_relative_to_balanced": 1.0931076062964464
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 8,
+      "runs": 3,
+      "archive_bytes": 889648,
+      "wall_s": {
+        "median": 0.008721666,
+        "min": 0.007705834,
+        "max": 0.008999917
+      },
+      "cpu_s": {
+        "median": 0.007915,
+        "min": 0.007023,
+        "max": 0.008317999999999999
+      },
+      "peak_rss_bytes": {
+        "median": 9715712,
+        "min": 9715712,
+        "max": 9732096
+      },
+      "size_relative_to_balanced": 1.0030396233392562,
+      "time_relative_to_balanced": 0.5329015130106698
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 17,
+      "runs": 3,
+      "archive_bytes": 889652,
+      "wall_s": {
+        "median": 0.031248375,
+        "min": 0.029087083,
+        "max": 0.031367291
+      },
+      "cpu_s": {
+        "median": 0.029894999999999998,
+        "min": 0.027750999999999998,
+        "max": 0.030438
+      },
+      "peak_rss_bytes": {
+        "median": 54837248,
+        "min": 54837248,
+        "max": 54837248
+      },
+      "size_relative_to_balanced": 1.003044133166169,
+      "time_relative_to_balanced": 1.9093033735326241
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 19,
+      "runs": 3,
+      "archive_bytes": 886479,
+      "wall_s": {
+        "median": 0.042906709,
+        "min": 0.039122875,
+        "max": 0.044351291
+      },
+      "cpu_s": {
+        "median": 0.041776,
+        "min": 0.037593999999999995,
+        "max": 0.043092
+      },
+      "peak_rss_bytes": {
+        "median": 88915968,
+        "min": 88915968,
+        "max": 88932352
+      },
+      "size_relative_to_balanced": 0.9994667129675563,
+      "time_relative_to_balanced": 2.6216379008790893
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 5,
+      "runs": 3,
+      "archive_bytes": 887686,
+      "wall_s": {
+        "median": 0.008078292,
+        "min": 0.008074333,
+        "max": 0.008551625
+      },
+      "cpu_s": {
+        "median": 0.007305,
+        "min": 0.007303,
+        "max": 0.007829
+      },
+      "peak_rss_bytes": {
+        "median": 7110656,
+        "min": 7110656,
+        "max": 7127040
+      },
+      "size_relative_to_balanced": 1.0008275532385067,
+      "time_relative_to_balanced": 0.49359079209660056
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 12,
+      "runs": 3,
+      "archive_bytes": 889648,
+      "wall_s": {
+        "median": 0.010082125,
+        "min": 0.009667958,
+        "max": 0.015916875
+      },
+      "cpu_s": {
+        "median": 0.009082999999999999,
+        "min": 0.008819,
+        "max": 0.009679
+      },
+      "peak_rss_bytes": {
+        "median": 46432256,
+        "min": 46415872,
+        "max": 46432256
+      },
+      "size_relative_to_balanced": 1.0030396233392562,
+      "time_relative_to_balanced": 0.6160267621877172
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 7,
+      "runs": 3,
+      "archive_bytes": 887677,
+      "wall_s": {
+        "median": 0.007936291,
+        "min": 0.007905084,
+        "max": 0.009803875
+      },
+      "cpu_s": {
+        "median": 0.0071649999999999995,
+        "min": 0.0071519999999999995,
+        "max": 0.008035
+      },
+      "peak_rss_bytes": {
+        "median": 9715712,
+        "min": 9715712,
+        "max": 9732096
+      },
+      "size_relative_to_balanced": 1.000817406127953,
+      "time_relative_to_balanced": 0.4849144052974468
+    },
+    {
+      "dataset": "B04",
+      "method": "tar.zst",
+      "setting": 3,
+      "runs": 3,
+      "archive_bytes": 889833,
+      "wall_s": {
+        "median": 0.007673833,
+        "min": 0.007628625,
+        "max": 0.007857
+      },
+      "cpu_s": {
+        "median": 0.0070739999999999996,
+        "min": 0.007037,
+        "max": 0.0073019999999999995
+      },
+      "peak_rss_bytes": {
+        "median": 5210112,
+        "min": 5210112,
+        "max": 5210112
+      },
+      "size_relative_to_balanced": 1.0032482028339753,
+      "time_relative_to_balanced": 0.4688779891698681
+    }
+  ]
+}

@@ -1,0 +1,1306 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "archive_sha256": "db20c5bc12d491cfe7e42d9b7e238407d59cf25c7a1074fc8ca2614ee727bf43",
+  "archive_bytes": 21266,
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "07bbb8721d04f79997303be3d85c72457e5378f920ee4a22322f47c5ddd3a940",
+  "corpus_manifest_sha256": "8682d34bca43e096d685b2443da17a5811a0444d842096ecf300874bc82e5ad1",
+  "corpus": {
+    "schema_version": 1,
+    "seed": 329617,
+    "videos": [
+      {
+        "path": "170709.mp4",
+        "sha256": "f5ce21edfc4f22cde24e3f0168a5ca48a54c532dd6f41d34826828724997ce45",
+        "duration_ms": 6000,
+        "scenes": [
+          {
+            "family": "skyline",
+            "start_ms": 0,
+            "end_ms": 2000
+          },
+          {
+            "family": "sailboat",
+            "start_ms": 2000,
+            "end_ms": 4000
+          },
+          {
+            "family": "mountains",
+            "start_ms": 4000,
+            "end_ms": 6000
+          }
+        ]
+      },
+      {
+        "path": "632853.mov",
+        "sha256": "c282692b997c86b9f7dd2c51cd6ee2790957dc1b8e51754fd9b0d72407d7054f",
+        "duration_ms": 6000,
+        "scenes": [
+          {
+            "family": "orchard",
+            "start_ms": 0,
+            "end_ms": 2000
+          },
+          {
+            "family": "mountains",
+            "start_ms": 2000,
+            "end_ms": 4000
+          },
+          {
+            "family": "flower",
+            "start_ms": 4000,
+            "end_ms": 6000
+          }
+        ]
+      }
+    ],
+    "queries": [
+      {
+        "path": "193324.png",
+        "sha256": "52dce5e06462de0156a2a66baeb41bd34bf0c6140d45cce569d31f6b10df340e",
+        "family": "mountains",
+        "variation": "geometry"
+      },
+      {
+        "path": "749132.png",
+        "sha256": "2d28208e560fc67a4cec3a04a925678081b8f907945e391bbfa669ac555cf1c4",
+        "family": "mountains",
+        "variation": "brightness"
+      },
+      {
+        "path": "601832.png",
+        "sha256": "791c5aa119d18b90bd2c789e51c68eb00aee8f86beb4c158c4628f043efd445b",
+        "family": "mountains",
+        "variation": "occlusion"
+      },
+      {
+        "path": "867314.png",
+        "sha256": "9a743817ec363107fb03641b11f0002ec5d2b3d425e5bf50344d421d295831f1",
+        "family": "skyline",
+        "variation": "geometry"
+      },
+      {
+        "path": "909938.png",
+        "sha256": "97775041e6d864724bd3296264159826c045c1c63f26156999ece17ee2293768",
+        "family": "skyline",
+        "variation": "brightness"
+      },
+      {
+        "path": "249137.png",
+        "sha256": "638e5a50334ea27a15f33ba4a35aa1765517bf94a6885a9881bdd4ed71b3800e",
+        "family": "skyline",
+        "variation": "occlusion"
+      },
+      {
+        "path": "386589.png",
+        "sha256": "a2261799c2bee4a9152d82adaf515524e6c500051dc2d907442a06dc50818920",
+        "family": "orchard",
+        "variation": "geometry"
+      },
+      {
+        "path": "948436.png",
+        "sha256": "b1f816942d07f8eb9016cd093c916693b80e9e02b90f9df436851f64b6966030",
+        "family": "orchard",
+        "variation": "brightness"
+      },
+      {
+        "path": "888347.png",
+        "sha256": "62d4b55ebda19bfcb8f0648a9ceef1ce2d82b34e6be6c9c65f113331105fb708",
+        "family": "orchard",
+        "variation": "occlusion"
+      },
+      {
+        "path": "936728.png",
+        "sha256": "42e900fb4414905137d43d51ce729dbe00fffea41f1b501a45c2c842d98d3b75",
+        "family": "sailboat",
+        "variation": "geometry"
+      },
+      {
+        "path": "330371.png",
+        "sha256": "be338d374e902567e27812bf0325f1f421f0cfc8a846950c16b3bb7679e94b42",
+        "family": "sailboat",
+        "variation": "brightness"
+      },
+      {
+        "path": "966987.png",
+        "sha256": "701430cad79c00b2460e796cf894802bd034b6ca9713177bb75dc2e3dc5a4707",
+        "family": "sailboat",
+        "variation": "occlusion"
+      },
+      {
+        "path": "559908.png",
+        "sha256": "1a456c81d75c59a46b0068bb9dfbcd77ddce9dc3cbe7b2e2eca0ef58ebb68a92",
+        "family": "flower",
+        "variation": "geometry"
+      },
+      {
+        "path": "728483.png",
+        "sha256": "8dd27ed94f7639b8fa0636a047ca2e5760c2ef3dc83bbb346323e8f2e60ffda6",
+        "family": "flower",
+        "variation": "brightness"
+      },
+      {
+        "path": "138911.png",
+        "sha256": "a67f782a5e57ffc830cf93da2cdedbf84ccf95fedef8b7ebf18a7d93528ccaab",
+        "family": "flower",
+        "variation": "occlusion"
+      }
+    ]
+  },
+  "originals_verified": 2,
+  "result_ranges_verified": 2,
+  "result_timestamps_verified": 12,
+  "vision": {
+    "queries": 15,
+    "top_1": 15,
+    "top_3": 15,
+    "batch_wall_ms": 698.164375,
+    "query_median_ms": 5.345791,
+    "query_p95_ms": 8.674334
+  },
+  "archive_order": {
+    "queries": 15,
+    "top_1": 3,
+    "top_3": 6,
+    "selected_frames": [
+      {
+        "path": "170709.mp4",
+        "actual_ms": 0
+      },
+      {
+        "path": "170709.mp4",
+        "actual_ms": 1000
+      },
+      {
+        "path": "170709.mp4",
+        "actual_ms": 2000
+      },
+      {
+        "path": "170709.mp4",
+        "actual_ms": 3000
+      },
+      {
+        "path": "170709.mp4",
+        "actual_ms": 4000
+      }
+    ]
+  },
+  "probe": {
+    "coverage": {
+      "candidates": 2,
+      "frames": 12,
+      "indexed": 2,
+      "invalid": 0,
+      "limited": 0,
+      "original_bytes_read": 22932
+    },
+    "index_ms": 292.768417,
+    "model": {
+      "elements": 768,
+      "id": "apple-vision-feature-print",
+      "preprocessing": "avfoundation-thumbnail-512-orientation;vision-scale-fit",
+      "revision": 2
+    },
+    "queries": [
+      {
+        "query": "193324.png",
+        "query_ms": 8.674334,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.15594860911369324,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.15594860911369324,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 5000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.19298376142978668,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.19298376142978668,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.8024318218231201,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "749132.png",
+        "query_ms": 6.922333999999999,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.18000070750713348,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.18000070750713348,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 5000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.20778454840183258,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.20778454840183258,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.8019303679466248,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "601832.png",
+        "query_ms": 7.079208,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.37301385402679443,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.37301385402679443,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 5000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.39650827646255493,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.39650827646255493,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.7962131500244141,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "867314.png",
+        "query_ms": 5.951208,
+        "results": [
+          {
+            "actual_ms": 1000,
+            "distance": 0.28703999519348145,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.2995070815086365,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 0,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.9438909292221069,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.944122850894928,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.9599652886390686,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          }
+        ]
+      },
+      {
+        "query": "909938.png",
+        "query_ms": 6.0347919999999995,
+        "results": [
+          {
+            "actual_ms": 1000,
+            "distance": 0.2542402446269989,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.2656790614128113,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 0,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.9542745351791382,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.9544532895088196,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.9654553532600403,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          }
+        ]
+      },
+      {
+        "query": "249137.png",
+        "query_ms": 5.944625,
+        "results": [
+          {
+            "actual_ms": 1000,
+            "distance": 0.36174479126930237,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.371412992477417,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 0,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.9643272757530212,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.9645328521728516,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.9687135815620422,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          }
+        ]
+      },
+      {
+        "query": "386589.png",
+        "query_ms": 5.336791,
+        "results": [
+          {
+            "actual_ms": 0,
+            "distance": 0.2801826298236847,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.2848678529262543,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.8481044173240662,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.8481044173240662,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.984866201877594,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "948436.png",
+        "query_ms": 5.277083,
+        "results": [
+          {
+            "actual_ms": 0,
+            "distance": 0.2904064655303955,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.2947630286216736,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.8613721132278442,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.8613721132278442,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 1.0066373348236084,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "888347.png",
+        "query_ms": 5.751958,
+        "results": [
+          {
+            "actual_ms": 1000,
+            "distance": 0.30569905042648315,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.30646249651908875,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.8771011233329773,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.8771011233329773,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 1.0148899555206299,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 1000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "936728.png",
+        "query_ms": 5.345791,
+        "results": [
+          {
+            "actual_ms": 2000,
+            "distance": 0.32940199971199036,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.32951682806015015,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.8272145986557007,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.8272145986557007,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.8366377353668213,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "330371.png",
+        "query_ms": 5.259416,
+        "results": [
+          {
+            "actual_ms": 3000,
+            "distance": 0.32253170013427734,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.32278817892074585,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.8095169067382812,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.8095169067382812,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.8172371983528137,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "966987.png",
+        "query_ms": 5.336125,
+        "results": [
+          {
+            "actual_ms": 3000,
+            "distance": 0.3610353171825409,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.3613787293434143,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.7843788862228394,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 2000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.7843788862228394,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 3000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 4000,
+            "distance": 0.795720636844635,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 4000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "559908.png",
+        "query_ms": 4.90275,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.26159512996673584,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.26159512996673584,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.8071110844612122,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.8071614503860474,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.9604145288467407,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "728483.png",
+        "query_ms": 4.834083000000001,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.2574949860572815,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.2574949860572815,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.8299991488456726,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.8307925462722778,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 2000,
+            "distance": 0.972160279750824,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 2000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      },
+      {
+        "query": "138911.png",
+        "query_ms": 5.136375,
+        "results": [
+          {
+            "actual_ms": 4000,
+            "distance": 0.3261951208114624,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 4000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 5000,
+            "distance": 0.3261951208114624,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 5000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 1000,
+            "distance": 0.7981714010238647,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 1000,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 0,
+            "distance": 0.7982444167137146,
+            "file_id": 2,
+            "locator": {
+              "end": 11104,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "632853.mov",
+            "requested_ms": 0,
+            "source_digest": "a3fffafbec895baa4b1a3c473261f340f49d342dd558baf84bf88353a5a09193"
+          },
+          {
+            "actual_ms": 3000,
+            "distance": 0.9816873073577881,
+            "file_id": 1,
+            "locator": {
+              "end": 11828,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "170709.mp4",
+            "requested_ms": 3000,
+            "source_digest": "f5bd3fcab6bb9c9070fc89a1d2d3dad77d2263d83d3b16e117d94cdc9c711e96"
+          }
+        ]
+      }
+    ],
+    "sample_interval_ms": 1000,
+    "schema_version": 1,
+    "videos": [
+      {
+        "duration_ms": 6000,
+        "file_id": 1,
+        "frames": 6,
+        "path": "170709.mp4"
+      },
+      {
+        "duration_ms": 6000,
+        "file_id": 2,
+        "frames": 6,
+        "path": "632853.mov"
+      }
+    ]
+  },
+  "negative_checks": {
+    "exit_codes": {
+      "invalid_archive": 3,
+      "truncated_archive": 3,
+      "invalid_image_query": 3,
+      "missing_query": 7,
+      "too_many_queries": 7
+    },
+    "malformed_and_oversized_video_coverage": {
+      "candidates": 3,
+      "frames": 6,
+      "indexed": 1,
+      "invalid": 1,
+      "limited": 1,
+      "original_bytes_read": 11839
+    }
+  }
+}

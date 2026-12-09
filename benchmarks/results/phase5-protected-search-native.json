@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "status": "validated",
+  "return_sha256": "e6480688735b89a5f527fa0ff2c6ca4f583a54e79521e9507024a5ccd49f5856",
+  "kit_sha256": "7007977221aa2de5f1f36b4d8ec00af149a9b455cefd83173651707a4c828e0b",
+  "macos_cli_sha256": "7b2126ba62d2e6774d25445c852228ceb0af00245a3b26172bbb3db9cd856c33",
+  "windows_receipt_sha256": "365a4d94febd9db568afa8f8412e1f4afd4604b5291046e5e8cd7a22564cb34f",
+  "artifacts_sha256": {
+    "english-locator.bin": "4f0da7a076f44fca105459e7362fe185e043e833bb255c5d01de77207482b0ae",
+    "english.json": "7e83fd5744a45c1befbe890b8db76633a8a2d50f2bc852b45e5a58625e4def43",
+    "japanese-locator.bin": "b7b6d564c86be2b2794f6340789adaae98cb975dd7b52e1d4e2f04093399e651",
+    "japanese.json": "2bc8019efa59c6adc447aec2d744c8b1ad94ad8ccfacb3ee8bcd1ab27a46c26a",
+    "metadata-damaged.json": "4e3fa0737aadbb8f25010adbfe346d666b41d049d821ca7f8b97513a3a68c387",
+    "receipt.json": "365a4d94febd9db568afa8f8412e1f4afd4604b5291046e5e8cd7a22564cb34f",
+    "run.log": "ebbfb1037ee58c8e04641878dd8280ca848b9b29a06f60cfe2ebabc4931c59b7",
+    "tampered-auto.json": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec",
+    "tampered-fallback.json": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec",
+    "tampered-fulltext.json": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec",
+    "wrong-passphrase.json": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec"
+  },
+  "windows_native_receipt": {
+    "schema_version": 1,
+    "job": "phase5-protected-search-native",
+    "status": "passed",
+    "checks": [
+      "english-fulltext",
+      "japanese-fulltext",
+      "original-locators",
+      "wrong-passphrase",
+      "tampered-index",
+      "metadata-and-read-only"
+    ],
+    "manifest_sha256": "2b03b238e452d4567bea5fc88d91cb2f6a6aa79cd30f7d4813ab59966332c43e",
+    "binaries": {
+      "aiarc.exe": "9d8dd7162b539db81af711014aca822ce43110bae429773a775a9da0a8906bd0"
+    },
+    "fixtures": {
+      "macos.sealed.aiarc": "39d895a8fef9360f7c9661738fb60d21efeb20addcaf6316f5f6257992a8c8f8",
+      "macos.damaged-index.aiarc": "8ca6ca0fe122ccfb366a291c82f86fdbef00a161866c3785731a49c1f27c45ef",
+      "macos-reference.json": "deb5ab329180759996c309a995cc6111c0e53e2c88feeb8a2230af305890ac0f"
+    },
+    "environment": {
+      "system": "Windows",
+      "machine": "AMD64",
+      "bits": 64,
+      "version": "10.0.22631",
+      "python": "3.13.17",
+      "process_machine": "0x0000",
+      "native_machine": "0x8664",
+      "wine": false,
+      "filesystem": "NTFS",
+      "drive_type": 3,
+      "expected_address_local": true
+    },
+    "tamper": {
+      "index_bytes": 1163264,
+      "block": 1,
+      "tag_offset": 524400
+    },
+    "queries": {
+      "english": {
+        "route": [
+          "fts5_unicode61"
+        ],
+        "path": "docs/galaxy.md",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 52
+        },
+        "range_sha256": "4f0da7a076f44fca105459e7362fe185e043e833bb255c5d01de77207482b0ae",
+        "range_bytes": 52,
+        "original_sha256": "4f0da7a076f44fca105459e7362fe185e043e833bb255c5d01de77207482b0ae",
+        "original_bytes": 52
+      },
+      "japanese": {
+        "route": [
+          "fts5_trigram"
+        ],
+        "path": "docs/銀河観測.json",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 62
+        },
+        "range_sha256": "b7b6d564c86be2b2794f6340789adaae98cb975dd7b52e1d4e2f04093399e651",
+        "range_bytes": 62,
+        "original_sha256": "b7b6d564c86be2b2794f6340789adaae98cb975dd7b52e1d4e2f04093399e651",
+        "original_bytes": 62
+      }
+    },
+    "rejected": {
+      "wrong-passphrase": {
+        "exit_code": 3,
+        "stdout_bytes": 0,
+        "stderr_sha256": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec"
+      },
+      "tampered-fulltext": {
+        "exit_code": 3,
+        "stdout_bytes": 0,
+        "stderr_sha256": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec"
+      },
+      "tampered-fallback": {
+        "exit_code": 3,
+        "stdout_bytes": 0,
+        "stderr_sha256": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec"
+      },
+      "tampered-auto": {
+        "exit_code": 3,
+        "stdout_bytes": 0,
+        "stderr_sha256": "aa65a94d8e50d41b457a081e55aa9c5e001e514b449acc1900615bd9f55b6aec"
+      }
+    },
+    "metadata_without_index_io": true,
+    "inputs_unchanged": true,
+    "no_plaintext_files_remaining": true,
+    "finished_utc": "2026-12-08T15:43:42.977669+00:00"
+  },
+  "macos_reference_replay": {
+    "locators_match_original_bytes": 2,
+    "matches_macos_search": 2,
+    "authentication_failures_verified": 4,
+    "index_tag_only_changed": true,
+    "metadata_without_reading_tampered_index": true
+  }
+}

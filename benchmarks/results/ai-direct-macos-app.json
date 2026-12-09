@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "platform": "macOS 26.6.2 arm64, Apple M3 Max",
+  "compiler": "Xcode 27.2",
+  "bundle_id": "dev.domizo.intelligentarchive.local-ai",
+  "service_id": "dev.domizo.intelligentarchive.local-ai-worker",
+  "candidate_binary_sha256": "d759ba0697e812b8c3cd7a6af11057358c671f7976e2dd5be6592b1a22bb4969",
+  "worker_binary_sha256": "7ad7288dc4bf4f912aab9040defbb70f22ae20fd6a397a4cc69475bdaf210219",
+  "embedded_cli_sha256": "78aed90335ac3991ad9b2e0b229447fb76db56c91fae73fc849086741dc6773b",
+  "signed_app_and_worker_verified": true,
+  "application_sandbox_verified": true,
+  "standard_build_extensions_present": true,
+  "standard_build_has_no_local_ai_worker": true,
+  "test": {
+    "mode": "native app; question typed and submitted using UI; real model via XPC",
+    "fixture": "basic-0.1.aiarc",
+    "fixture_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+    "codex": "0.174.0-alpha.17",
+    "llama_cpp": "1.1.1 build 12977",
+    "model": "gpt-oss-20b-MXFP4.gguf",
+    "ui_answer_contains": "hello",
+    "ui_source": {
+      "path": "docs/a.txt",
+      "start": 0,
+      "end": 6
+    },
+    "independent_range_bytes_match": true,
+    "byte_range_includes_newline": true
+  },
+  "regression": {
+    "workspace_default_passed": 79,
+    "workspace_all_features_passed": 81,
+    "workspace_ignored_per_configuration": 1,
+    "mcp_denials": 27,
+    "python_relay_and_app_json_tests_passed": 9,
+    "swift_runner_smoke_cases_passed": 6,
+    "finder_samples_passed": 6,
+    "quick_look_snapshots_passed": 48,
+    "app_model_checks_passed": 16
+  }
+}

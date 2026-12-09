@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-09",
+  "status": "validated",
+  "scope": {
+    "command": "protect decrypt",
+    "data": "synthetic",
+    "termination_before_publication": true,
+    "physical_power_loss_tested": false,
+    "product_code_changed": false
+  },
+  "harness_sha256": "6e5c84a9d175a0ac1bddf291fde8e659828b4e12e2ed4c795381b178e8355169",
+  "synthetic": {
+    "seed": 169484326,
+    "raw_bytes": 201326592,
+    "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+  },
+  "macos": {
+    "filesystem": "APFS",
+    "receipt": {
+      "schema_version": 1,
+      "status": "passed",
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "c40ed6aa4836ba2c5f63d0ab85815db7a3cd32d72a881730bd6e46d0afc6add8",
+      "synthetic": {
+        "seed": 169484326,
+        "raw_bytes": 201326592,
+        "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+      },
+      "archives": {
+        "basic_bytes": 201466444,
+        "basic_sha256": "612c7ec1c806aa499e44fed3f6bee18dfe61bcd30dd882b22185b8490419ede1",
+        "encrypted_bytes": 201478844,
+        "encrypted_sha256": "5d4873da1aabb54a22fdf7614187d86413a5a0c98ab185c59bf5ab5689519f66",
+        "input_unchanged": true
+      },
+      "interruption": {
+        "method": "SIGSTOP+SIGKILL",
+        "exit_code": -9,
+        "attempt": 1,
+        "observed_plaintext_bytes": 524288,
+        "leftover_bytes": 524288,
+        "stage_sha256": "f9d9044b97d3facdde3f11963cbfe45f5bd69678f3d416424ab5baebdf6d3cb9",
+        "matches_original_prefix": true,
+        "stage_mode": "0600",
+        "no_final_output": true
+      },
+      "cleanup": {
+        "stage_removed": true,
+        "unrelated_sentinel_unchanged": true
+      },
+      "retry": {
+        "same_destination": true,
+        "full_verify": true,
+        "restored_archive_sha256": "612c7ec1c806aa499e44fed3f6bee18dfe61bcd30dd882b22185b8490419ede1",
+        "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+        "existing_destination_exit_code": 7,
+        "no_stage_files": true
+      }
+    },
+    "cleanup_guards": {
+      "mismatched_identity": true,
+      "symlink": true,
+      "hard_link": true,
+      "exact_stage_removed": true
+    }
+  },
+  "linux": {
+    "filesystem": "ext4",
+    "release": "Debian 12.15",
+    "host": "Docker Desktop LinuxKit x86_64 guest",
+    "network": "none",
+    "receipt": {
+      "schema_version": 1,
+      "status": "passed",
+      "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+      "cli_sha256": "aff1197cd5a4d32b8da1096a4aaadc3df7cc0abb3de6cd9b27cd069bd5b6f1c3",
+      "synthetic": {
+        "seed": 169484326,
+        "raw_bytes": 201326592,
+        "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+      },
+      "archives": {
+        "basic_bytes": 201466444,
+        "basic_sha256": "f173d2313a9cc87a1d8475c76dbd07252fd80d4a346ae8743de9905bc84cf209",
+        "encrypted_bytes": 201478844,
+        "encrypted_sha256": "b21756f09619e6399ca92914ef0330984508569f301e57fd07524b4266eb26b4",
+        "input_unchanged": true
+      },
+      "interruption": {
+        "method": "SIGSTOP+SIGKILL",
+        "exit_code": -9,
+        "attempt": 1,
+        "observed_plaintext_bytes": 262144,
+        "leftover_bytes": 262144,
+        "stage_sha256": "e27de9ec93bcacffdbf22da1b79b091f37ef78049f12b20141444718f4581fb4",
+        "matches_original_prefix": true,
+        "stage_mode": "0600",
+        "no_final_output": true
+      },
+      "cleanup": {
+        "stage_removed": true,
+        "unrelated_sentinel_unchanged": true
+      },
+      "retry": {
+        "same_destination": true,
+        "full_verify": true,
+        "restored_archive_sha256": "f173d2313a9cc87a1d8475c76dbd07252fd80d4a346ae8743de9905bc84cf209",
+        "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+        "existing_destination_exit_code": 7,
+        "no_stage_files": true
+      }
+    }
+  },
+  "windows": {
+    "validated_return": {
+      "schema_version": 1,
+      "status": "validated",
+      "kit_sha256": "fe9e4eab8a71c57698b60bf21151098e9a6e498ed2483eadb68d4c95c67935f1",
+      "return_sha256": "a5f6df50746cd8398b26aacd6569954a6d553555108839ffe6d4184dba182f1e",
+      "artifacts_sha256": {
+        "receipt.json": "d9bb0370abbaff46a6a8788d6cad9a5662d95d4b3b438de635a36fe4fc426709",
+        "run.log": "ffcd16b8d8f5d63cc69eb69b308c6507c811f4a2dcb6af1d5d4fe0d4c0c89d09"
+      },
+      "windows_native_receipt": {
+        "schema_version": 1,
+        "job": "windows-decrypt-interrupt-native",
+        "status": "passed",
+        "manifest_sha256": "16a3ec0684af5a310c7e2c29ef0d5c4feed05ef6564f3a76e9a2d355e0f2af51",
+        "binaries": {
+          "aiarc.exe": "cb675d6dbdd45d48800d1ed8db819c89adc556c75f2bf83bc2164f6a4ad26056"
+        },
+        "environment": {
+          "system": "Windows",
+          "machine": "AMD64",
+          "bits": 64,
+          "version": "10.0.22631",
+          "python": "3.13.17",
+          "process_machine": "0x0000",
+          "native_machine": "0x8664",
+          "wine": false,
+          "filesystem": "NTFS",
+          "drive_type": 3,
+          "expected_address_local": true
+        },
+        "workspace_acl": {
+          "protected": true,
+          "inherited_only": false,
+          "current_user_only": true,
+          "ace_count": 1
+        },
+        "observed_residue_acl": {
+          "protected": false,
+          "inherited_only": true,
+          "current_user_only": true,
+          "ace_count": 1
+        },
+        "interrupt": {
+          "schema_version": 1,
+          "status": "passed",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "cli_sha256": "cb675d6dbdd45d48800d1ed8db819c89adc556c75f2bf83bc2164f6a4ad26056",
+          "synthetic": {
+            "seed": 169484326,
+            "raw_bytes": 201326592,
+            "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+          },
+          "archives": {
+            "basic_bytes": 201466442,
+            "basic_sha256": "1f1bb5637d4f49218f29086cf05e5f12013b74e05b3a70d74be9c1dc91fa87e3",
+            "encrypted_bytes": 201478842,
+            "encrypted_sha256": "3ba17328e7214ace9c002a90df21137d9e09caee9c73da274c971e27a863e142",
+            "input_unchanged": true
+          },
+          "interruption": {
+            "method": "TerminateProcess",
+            "exit_code": 1,
+            "attempt": 1,
+            "observed_plaintext_bytes": 4980736,
+            "leftover_bytes": 4980736,
+            "stage_sha256": "8b6df41d622779a8310732c3ae3841f4ebe7cbc4f8aba87b0f611fc720b87819",
+            "matches_original_prefix": true,
+            "stage_mode": null,
+            "no_final_output": true,
+            "residue_acl": {
+              "protected": false,
+              "inherited_only": true,
+              "current_user_only": true,
+              "ace_count": 1
+            }
+          },
+          "cleanup": {
+            "stage_removed": true,
+            "unrelated_sentinel_unchanged": true
+          },
+          "retry": {
+            "same_destination": true,
+            "full_verify": true,
+            "restored_archive_sha256": "1f1bb5637d4f49218f29086cf05e5f12013b74e05b3a70d74be9c1dc91fa87e3",
+            "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+            "existing_destination_exit_code": 7,
+            "no_stage_files": true
+          }
+        },
+        "private_workspace_removed": true,
+        "finished_utc": "2026-12-08T16:32:14.862133+00:00"
+      }
+    },
+    "finished_jst": "2026-12-09T01:32:14.862133+09:00",
+    "initial_probe": {
+      "status": "failed",
+      "failed_stage": "interrupt_cleanup_and_retry",
+      "error_type": "AssertionError",
+      "private_workspace_removed": true,
+      "same_cli_on_retry": true,
+      "correction": "Use Windows mkdir default access behavior inside the explicit private NTFS DACL."
+    },
+    "rdp_folder_redirection_restored_to_disabled": true,
+    "rdp_session_disconnected": true
+  },
+  "cargo_macos_default_workspace": {
+    "fmt": 0,
+    "clippy_denied_warnings": 0,
+    "test": 0,
+    "release_build": 0,
+    "passed": 61,
+    "failed": 0,
+    "ignored": 1
+  }
+}

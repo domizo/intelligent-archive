@@ -1,0 +1,36 @@
+[package]
+name = "aiarc-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "aiarc"
+path = "src/main.rs"
+
+[dependencies]
+aiarc-core = { path = "../aiarc-core", default-features = false }
+aiarc-intelligence = { path = "../aiarc-intelligence", optional = true }
+aiarc-mcp = { path = "../aiarc-mcp", optional = true }
+aiarc-http = { path = "../aiarc-http", optional = true }
+tempfile = { version = "3", optional = true }
+clap = { version = "4", features = ["derive"] }
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+rpassword = { version = "7", optional = true }
+zeroize = { version = "1", features = ["alloc"], optional = true }
+
+[features]
+default = ["protection"]
+protection = ["aiarc-core/protection", "dep:rpassword", "dep:zeroize"]
+intelligence = ["dep:aiarc-intelligence"]
+mcp = ["intelligence", "dep:aiarc-mcp"]
+remote = ["dep:aiarc-http", "dep:tempfile"]
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Security_Authorization", "Win32_Storage_FileSystem"] }

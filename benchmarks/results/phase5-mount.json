@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+  "uid": 0,
+  "cli_sha256": "c96aaef70422e9c838ebe16dcdebca61e8994590f0970bfd9d7ca0d53d620bae",
+  "mount_sha256": "772e73993e49b6d7f0489773c4c60a9ca44bdd9e733c21f6a6236db6244f013f",
+  "archive_sha256": "3f5e9d7b677709fb3988eb8793cec0d3123c528edfcfb906aa74dd9267873d6b",
+  "archive_bytes": 1334729,
+  "raw_chunks": 17,
+  "zstd_chunks": 2,
+  "entries_verified": 392,
+  "files_verified": 4,
+  "file_paths": [
+    "00-original.bin",
+    "圧縮.txt",
+    "資料/ネスト/日本語.txt",
+    "資料/空ファイル"
+  ],
+  "paged_directory_entries": 384,
+  "startup_rejections": {
+    "nonempty": 1,
+    "symlink": 1,
+    "writable_parent": 1
+  },
+  "read_ranges": [
+    {
+      "offset": 0,
+      "requested": 23,
+      "returned": 23,
+      "elapsed_ms": 0.821
+    },
+    {
+      "offset": 8192,
+      "requested": 307200,
+      "returned": 307200,
+      "elapsed_ms": 1.036084
+    },
+    {
+      "offset": 1048633,
+      "requested": 2048,
+      "returned": 2048,
+      "elapsed_ms": 0.255
+    },
+    {
+      "offset": 1228797,
+      "requested": 1024,
+      "returned": 7,
+      "elapsed_ms": 0.069333
+    },
+    {
+      "offset": 1228804,
+      "requested": 1024,
+      "returned": 0,
+      "elapsed_ms": 0.046167
+    },
+    {
+      "offset": 1228821,
+      "requested": 1024,
+      "returned": 0,
+      "elapsed_ms": 0.05375
+    }
+  ],
+  "read_only_errors": {
+    "write": "EROFS",
+    "create": "EROFS",
+    "rename": "EROFS",
+    "unlink": "EROFS",
+    "mkdir": "EROFS",
+    "chmod": "EROFS"
+  },
+  "kernel_mount": {
+    "filesystem": "fuse",
+    "source": "aiarc",
+    "mount_id": 114,
+    "options": [
+      "nodev",
+      "noexec",
+      "nosuid",
+      "relatime",
+      "ro"
+    ],
+    "super_options": [
+      "default_permissions",
+      "group_id=0",
+      "ro",
+      "user_id=0"
+    ],
+    "startup_ms": 26.470916999983274,
+    "unmounted_with": "umount",
+    "exit_code": 0
+  },
+  "integrity_failures": {
+    "existing_data_damage": {
+      "errno": "EIO",
+      "disjoint_read_matched": true,
+      "mount": {
+        "filesystem": "fuse",
+        "source": "aiarc",
+        "mount_id": 114,
+        "options": [
+          "nodev",
+          "noexec",
+          "nosuid",
+          "relatime",
+          "ro"
+        ],
+        "super_options": [
+          "default_permissions",
+          "group_id=0",
+          "ro",
+          "user_id=0"
+        ],
+        "startup_ms": 26.76308299999164,
+        "unmounted_with": "umount",
+        "exit_code": 0
+      }
+    },
+    "archive_changed_after_cached_read": {
+      "errno": "EIO",
+      "mount": {
+        "filesystem": "fuse",
+        "source": "aiarc",
+        "mount_id": 114,
+        "options": [
+          "nodev",
+          "noexec",
+          "nosuid",
+          "relatime",
+          "ro"
+        ],
+        "super_options": [
+          "default_permissions",
+          "group_id=0",
+          "ro",
+          "user_id=0"
+        ],
+        "startup_ms": 27.61191700000154,
+        "unmounted_with": "umount",
+        "exit_code": 0
+      }
+    }
+  },
+  "existing_mount_rejection": {
+    "exit_code": 1,
+    "existing_mount": {
+      "filesystem": "fuse",
+      "source": "aiarc",
+      "mount_id": 114,
+      "options": [
+        "nodev",
+        "noexec",
+        "nosuid",
+        "relatime",
+        "ro"
+      ],
+      "super_options": [
+        "default_permissions",
+        "group_id=0",
+        "ro",
+        "user_id=0"
+      ],
+      "startup_ms": 28.432124999994812,
+      "unmounted_with": "umount",
+      "exit_code": 0
+    }
+  },
+  "dictionary_archive": {
+    "files_verified": 4,
+    "dictionary_chunks": 2,
+    "archive_sha256": "4d92a5cbb68d99a853617655f5345a8d622d32f49eb5465b9591989776058edc",
+    "mount": {
+      "filesystem": "fuse",
+      "source": "aiarc",
+      "mount_id": 114,
+      "options": [
+        "nodev",
+        "noexec",
+        "nosuid",
+        "relatime",
+        "ro"
+      ],
+      "super_options": [
+        "default_permissions",
+        "group_id=0",
+        "ro",
+        "user_id=0"
+      ],
+      "startup_ms": 27.957958999991206,
+      "unmounted_with": "umount",
+      "exit_code": 0
+    }
+  },
+  "source_archive_unchanged": true
+}

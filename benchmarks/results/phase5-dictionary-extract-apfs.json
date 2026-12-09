@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-08T06:24:47.980323+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "filesystem": "APFS",
+  "python": "3.10.11",
+  "python_zstandard": "0.25.0",
+  "training_zstd": "1.5.7",
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "runner_sha256": "547d8f6b9bf796217fedb483a33f6b6bc0e2e202ba4b5556c0912e5f34f58577",
+  "operation": "aiarc extract ARCHIVE --output NEW_DIRECTORY",
+  "scope": "Wall clock includes CLI startup, archive opening and validation, and complete extraction. Source generation, dictionary training, packing, warm-ups, content checks and cleanup are outside the timed runs.",
+  "cache_policy": "Warm file cache. The OS page cache was retained, with one untimed warm-up per dataset, round, and method. Every extraction starts a new process and destination.",
+  "verification": "All paths, original bytes, modes and mtimes checked after every extraction",
+  "rounds": 6,
+  "pairs_per_dataset_per_round": 6,
+  "datasets": {
+    "B01": {
+      "files": 256,
+      "directories": 1,
+      "logical_bytes": 73376,
+      "manifest_blake3": "59563ab785b56664bf97ba9cc45efafb2674a284aa4be3367ceef3dfbd2b3050",
+      "training_files": 1024,
+      "trained_dictionary_bytes": 4096,
+      "trained_dictionary_sha256": "52d3a2ac6179fbd2b78cb95801164af7ad615f8ce586c5f5d6944781ea3081e0",
+      "basic": {
+        "archive_bytes": 46121,
+        "data_bytes": 15894,
+        "dictionary_chunks": 0,
+        "sha256": "844eb899e6de48cf89cf0dd7dbe4024cb82d130e54ed91ef210e0be981f4537c"
+      },
+      "dictionary": {
+        "archive_bytes": 42236,
+        "data_bytes": 7852,
+        "dictionary_chunks": 256,
+        "sha256": "23c7bbe224767a737157cc832e33369fda0e227b33ea951f34ee2301dc8cdbd9"
+      },
+      "wall_ms": {
+        "basic": {
+          "runs": 36,
+          "min": 23.140125,
+          "median": 26.8614795,
+          "p95_nearest_rank": 34.9535,
+          "max": 36.15775
+        },
+        "dictionary": {
+          "runs": 36,
+          "min": 24.780083,
+          "median": 26.9220625,
+          "p95_nearest_rank": 36.8075,
+          "max": 41.646333
+        }
+      },
+      "paired_dictionary_over_basic": {
+        "runs": 36,
+        "min": 0.8073385723583799,
+        "median": 1.0104876123282527,
+        "p95_nearest_rank": 1.2011931220025736,
+        "max": 1.2079468203677708
+      }
+    },
+    "MIXED": {
+      "files": 2270,
+      "directories": 1,
+      "logical_bytes": 1380185,
+      "manifest_blake3": "c8ee146724682d4b898b66fa2f73d781710df4b63a2ececbfb3de5cdd34f6f7f",
+      "training_files": 1280,
+      "trained_dictionary_bytes": 4096,
+      "trained_dictionary_sha256": "71ea73b9f7a735ce4f1bc5bd140ef25afe68c1916dea89120c9a4dc5c3975d41",
+      "basic": {
+        "archive_bytes": 1214235,
+        "data_bytes": 938937,
+        "dictionary_chunks": 0,
+        "sha256": "a2fcfe9c7e3c13432b8bc12af461200227fec6a3c8ccb8d760fd3278076aefd4"
+      },
+      "dictionary": {
+        "archive_bytes": 682672,
+        "data_bytes": 405421,
+        "dictionary_chunks": 1792,
+        "sha256": "468a66aa8def79d509b92c14deb8893230efd3a42b268b6fe2cc895ac68288e8"
+      },
+      "wall_ms": {
+        "basic": {
+          "runs": 36,
+          "min": 101.73625,
+          "median": 112.437521,
+          "p95_nearest_rank": 143.423583,
+          "max": 173.478375
+        },
+        "dictionary": {
+          "runs": 36,
+          "min": 100.252667,
+          "median": 109.053979,
+          "p95_nearest_rank": 132.972667,
+          "max": 193.845667
+        }
+      },
+      "paired_dictionary_over_basic": {
+        "runs": 36,
+        "min": 0.6270980921973704,
+        "median": 0.9740163319995374,
+        "p95_nearest_rank": 1.183768886899318,
+        "max": 1.5572007358795488
+      }
+    }
+  },
+  "samples": [
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 27.840875,
+        "dictionary": 25.696208
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 25.713833,
+        "basic": 26.633166
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 25.220625,
+        "dictionary": 26.117875
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 25.722291,
+        "basic": 26.2695
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 24.045083,
+        "dictionary": 25.460084
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 1,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.776292,
+        "basic": 25.833166
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 108.26575,
+        "dictionary": 123.889041
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 109.32,
+        "basic": 109.834042
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 143.423583,
+        "dictionary": 130.683625
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 110.0565,
+        "basic": 109.367041
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 104.934625,
+        "dictionary": 105.431125
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 1,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 102.768917,
+        "basic": 105.437167
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 132.972667,
+        "basic": 127.769042
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 104.588667,
+        "dictionary": 101.80025
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 105.231292,
+        "basic": 113.150666
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 104.49,
+        "dictionary": 105.686583
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 112.273,
+        "basic": 119.205583
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 2,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 114.491416,
+        "dictionary": 103.5395
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.813792,
+        "basic": 25.742625
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 23.140125,
+        "dictionary": 27.034083
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.923,
+        "basic": 28.935375
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 26.41,
+        "dictionary": 26.565542
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.906166,
+        "basic": 28.826708
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 2,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 25.26775,
+        "dictionary": 26.317792
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 25.801625,
+        "dictionary": 25.233875
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 24.780083,
+        "basic": 26.198833
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 26.450958,
+        "dictionary": 25.840666
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.114916,
+        "basic": 30.462292
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 29.380042,
+        "dictionary": 28.544959
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 3,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.921125,
+        "basic": 26.611792
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 110.404042,
+        "dictionary": 114.534416
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 105.260125,
+        "basic": 113.990125
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 107.366125,
+        "dictionary": 110.453458
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 113.652291,
+        "basic": 109.87625
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 117.711459,
+        "dictionary": 106.759
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 3,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 105.837583,
+        "basic": 112.922375
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 103.831959,
+        "basic": 101.73625
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 102.63025,
+        "dictionary": 104.400959
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 102.701167,
+        "basic": 108.3975
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 114.519417,
+        "dictionary": 104.445625
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 193.845667,
+        "basic": 124.483416
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 4,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 139.521792,
+        "dictionary": 130.994416
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 27.260125,
+        "basic": 27.007334
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 25.173959,
+        "dictionary": 28.772583
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 32.090625,
+        "basic": 26.715625
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 30.302833,
+        "dictionary": 31.508416
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 31.472291,
+        "basic": 31.363709
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 4,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 30.769208,
+        "dictionary": 28.186333
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 25.345834,
+        "dictionary": 25.007917
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 26.549292,
+        "basic": 26.244459
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 26.312042,
+        "dictionary": 27.277958
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 27.836792,
+        "basic": 27.324125
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 27.340917,
+        "dictionary": 26.1125
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 5,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 27.298875,
+        "basic": 33.813416
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 1,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 107.59,
+        "dictionary": 100.252667
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 2,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 132.526084,
+        "basic": 111.952667
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 3,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 114.940334,
+        "dictionary": 121.582959
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 4,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 108.247584,
+        "basic": 118.847375
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 5,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 102.40875,
+        "dictionary": 114.300583
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 5,
+      "pair": 6,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 105.31775,
+        "basic": 138.124958
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 115.598583,
+        "basic": 119.911917
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 173.478375,
+        "dictionary": 108.787958
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 109.718292,
+        "basic": 109.79875
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 107.435542,
+        "dictionary": 107.330583
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 112.8185,
+        "basic": 123.670167
+      }
+    },
+    {
+      "dataset": "MIXED",
+      "round": 6,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 126.75725,
+        "dictionary": 117.91875
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 1,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 36.238042,
+        "basic": 31.45325
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 2,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 36.15775,
+        "dictionary": 31.578542
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 3,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 32.873875,
+        "basic": 29.090375
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 4,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 34.476959,
+        "dictionary": 41.646333
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 5,
+      "method_order": [
+        "dictionary",
+        "basic"
+      ],
+      "wall_ms": {
+        "dictionary": 33.104875,
+        "basic": 30.960125
+      }
+    },
+    {
+      "dataset": "B01",
+      "round": 6,
+      "pair": 6,
+      "method_order": [
+        "basic",
+        "dictionary"
+      ],
+      "wall_ms": {
+        "basic": 34.9535,
+        "dictionary": 36.8075
+      }
+    }
+  ],
+  "finished_utc": "2026-12-08T06:25:24.056662+00:00"
+}

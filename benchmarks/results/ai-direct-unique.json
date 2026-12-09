@@ -1,0 +1,357 @@
+{
+  "os": "26.6.2",
+  "architecture": "arm64",
+  "cpu": "Apple M3 Max",
+  "ram_bytes": 137438953472,
+  "cli_sha256": "66f0b7a07ea13ce5b15453b30407a795001aec9a7678eb87b3c82df0fc4e1fb6",
+  "warm_trials": 25,
+  "large_file_mib": 1024,
+  "large_file_layout": "unique",
+  "seed": 20261209,
+  "archive_sha256": "4b008294066c1fba8f06e05f871edc82bd81cec2f971aa3d86379aae0d150777",
+  "archive": {
+    "schema_version": 1,
+    "format_version": "0.1",
+    "profile": "Basic",
+    "has_preview": false,
+    "has_intelligence_index": false,
+    "archive_size": 1074651557,
+    "logical_size": 1079280773,
+    "data_size": 1073781289,
+    "metadata_size": 869972,
+    "unique_raw_bytes": 1076921477,
+    "entry_count": 1030,
+    "unique_chunks": 14508,
+    "raw_chunks": 14496,
+    "zstd_chunks": 12,
+    "optional_flags": 0,
+    "skipped_sections": [],
+    "warnings": [],
+    "size_fraction": 0.99571083251383,
+    "compression_ratio": 1.0043076436914333,
+    "saving": 0.004289167486170031
+  },
+  "full_extract": {
+    "wall_ms": 1536.693,
+    "peak_rss_bytes": 155500544,
+    "cpu_user_s": 1.17,
+    "cpu_system_s": 0.42
+  },
+  "core_reads": [
+    {
+      "path": "assets.bin",
+      "offset": 536868912,
+      "returned": 4096,
+      "physical_DATA": 89102,
+      "decoded_raw": 89102,
+      "chunks": 1,
+      "raw_amplification": 21.75341796875,
+      "physical_amplification": 21.75341796875,
+      "open_bytes": 870268,
+      "warm_bytes": 0,
+      "cold_us": 63,
+      "warm_us": 8
+    },
+    {
+      "path": "assets.bin",
+      "offset": 536868912,
+      "returned": 65536,
+      "physical_DATA": 155338,
+      "decoded_raw": 155338,
+      "chunks": 2,
+      "raw_amplification": 2.370269775390625,
+      "physical_amplification": 2.370269775390625,
+      "open_bytes": 870268,
+      "warm_bytes": 0,
+      "cold_us": 123,
+      "warm_us": 6
+    },
+    {
+      "path": "assets.bin",
+      "offset": 536868912,
+      "returned": 1048576,
+      "physical_DATA": 1100094,
+      "decoded_raw": 1100094,
+      "chunks": 13,
+      "raw_amplification": 1.0491313934326172,
+      "physical_amplification": 1.0491313934326172,
+      "open_bytes": 870268,
+      "warm_bytes": 0,
+      "cold_us": 801,
+      "warm_us": 88
+    },
+    {
+      "path": "long.txt",
+      "offset": 1000000,
+      "returned": 65536,
+      "physical_DATA": 86,
+      "decoded_raw": 524288,
+      "chunks": 2,
+      "raw_amplification": 8.0,
+      "physical_amplification": 0.001312255859375,
+      "open_bytes": 870268,
+      "warm_bytes": 0,
+      "cold_us": 421,
+      "warm_us": 4
+    }
+  ],
+  "index_build": {
+    "build_original_data_bytes": 38949,
+    "build_raw_bytes": 38949,
+    "build_read_bytes": 38949,
+    "build_reads": 1026,
+    "coverage": {
+      "excluded": 0,
+      "failed": 0,
+      "indexed": 1026,
+      "known": true,
+      "limited": 1,
+      "segments": 1026,
+      "selected": 1028,
+      "total_files": 1028,
+      "unsupported": 1,
+      "vector_rows": 0
+    },
+    "open_bytes": 870268,
+    "open_reads": 4,
+    "sidecar_bytes": 303176,
+    "wall_ms": 28.799,
+    "peak_rss_bytes": 13893632,
+    "cpu_user_s": 0.0,
+    "cpu_system_s": 0.0
+  },
+  "basic": {
+    "startup_initialize_ms": 11.411,
+    "bootstrap_frame": 2025,
+    "structural_io": {
+      "open": {
+        "bytes": 870268,
+        "cache_hits": 0,
+        "calls": 4,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "inspect": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "list": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "bootstrap": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    },
+    "metadata": {
+      "median_ms": 0.21,
+      "p95_ms": 0.248
+    },
+    "hit": {
+      "path": "src/auth.py",
+      "locator": {
+        "end": 41,
+        "start": 32,
+        "type": "byte_range"
+      },
+      "usage": {
+        "bytes": 55,
+        "cache_hits": 0,
+        "calls": 1,
+        "chunks_decoded": 1,
+        "index_bytes": 0,
+        "logical_scan_bytes": 55,
+        "original_data_bytes": 55,
+        "raw_decoded_bytes": 55,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 1
+      },
+      "scope": {
+        "complete": true,
+        "eligible_files": 1,
+        "failed_files": 0,
+        "limited_files": 0,
+        "scanned_bytes": 55,
+        "searched_files": 1,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0
+      }
+    },
+    "read_64k": {
+      "median_ms": 0.419,
+      "p95_ms": 0.469
+    },
+    "warm_read_io": {
+      "bytes": 0,
+      "cache_hits": 2,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "read_64k_frame": 88688,
+    "largest_frame": 88703,
+    "peak_rss_bytes": 14336000,
+    "cpu_user_s": 0.01,
+    "cpu_system_s": 0.0
+  },
+  "sidecar": {
+    "startup_initialize_ms": 15.553,
+    "bootstrap_frame": 2019,
+    "structural_io": {
+      "open": {
+        "bytes": 1173444,
+        "cache_hits": 0,
+        "calls": 6,
+        "chunks_decoded": 0,
+        "index_bytes": 303176,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 303176,
+        "unique_chunks_decoded": 0
+      },
+      "inspect": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "list": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "bootstrap": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    },
+    "metadata": {
+      "median_ms": 0.202,
+      "p95_ms": 0.239
+    },
+    "fts": {
+      "median_ms": 0.16,
+      "p95_ms": 0.21
+    },
+    "hit": {
+      "path": "src/auth.py",
+      "locator": {
+        "end": 55,
+        "start": 0,
+        "type": "byte_range"
+      },
+      "usage": {
+        "bytes": 0,
+        "cache_hits": 0,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 0,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      },
+      "scope": {
+        "complete": false,
+        "eligible_files": 1028,
+        "failed_files": 0,
+        "limited_files": 1,
+        "scanned_bytes": 0,
+        "searched_files": 1026,
+        "stopped_by": "partial_index",
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 1
+      }
+    },
+    "read_64k": {
+      "median_ms": 0.413,
+      "p95_ms": 0.48
+    },
+    "warm_read_io": {
+      "bytes": 0,
+      "cache_hits": 2,
+      "calls": 0,
+      "chunks_decoded": 0,
+      "index_bytes": 0,
+      "logical_scan_bytes": 0,
+      "original_data_bytes": 0,
+      "raw_decoded_bytes": 0,
+      "sidecar_index_bytes": 0,
+      "unique_chunks_decoded": 0
+    },
+    "read_64k_frame": 88688,
+    "largest_frame": 88703,
+    "peak_rss_bytes": 17596416,
+    "cpu_user_s": 0.01,
+    "cpu_system_s": 0.0
+  },
+  "gates": {
+    "archive_unchanged": true,
+    "mcp_work_directory_vnode_events": 0,
+    "full_restore_hashes_match": true,
+    "range_bytes_match": true,
+    "warm_metadata_fts_p95_within_300ms": true,
+    "warm_read_64k_p95_within_500ms": true
+  }
+}

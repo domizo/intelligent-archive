@@ -1,0 +1,61 @@
+{
+  "input_sha256": {
+    "writer basic.aiarc": "25c681995a0f4b8c070c3d67c1a15a0a32e2a84da664b3316968b159bbd62788",
+    "indexed.aiarc": "b3141344a6483640adcee1d945b6e280ffdf7ff10743cfe2ba92e0c846ce311d",
+    "golden.aiarc": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf"
+  },
+  "literal_matches": {
+    "署名": {
+      "path": "src/auth.py",
+      "locator": {
+        "end": 6,
+        "start": 0,
+        "type": "byte_range"
+      },
+      "digest": "477c00aa236192e92eafa66c42809e2ef0d417ca5d29443886d30ab623a7f0d5"
+    },
+    "authenticate": {
+      "path": "src/auth.py",
+      "locator": {
+        "end": 51,
+        "start": 39,
+        "type": "byte_range"
+      },
+      "digest": "477c00aa236192e92eafa66c42809e2ef0d417ca5d29443886d30ab623a7f0d5"
+    }
+  },
+  "bootstrap_io": {
+    "bytes": 0,
+    "cache_hits": 0,
+    "calls": 0,
+    "chunks_decoded": 0,
+    "index_bytes": 0,
+    "logical_scan_bytes": 0,
+    "original_data_bytes": 0,
+    "raw_decoded_bytes": 0,
+    "sidecar_index_bytes": 0,
+    "unique_chunks_decoded": 0
+  },
+  "warm_fulltext_io": {
+    "bytes": 0,
+    "cache_hits": 0,
+    "calls": 0,
+    "chunks_decoded": 0,
+    "index_bytes": 0,
+    "logical_scan_bytes": 0,
+    "original_data_bytes": 0,
+    "raw_decoded_bytes": 0,
+    "sidecar_index_bytes": 0,
+    "unique_chunks_decoded": 0
+  },
+  "maximum_frame_bytes": 3335,
+  "local_index": {
+    "status": "refused_by_acl",
+    "index_bytes_published": 0
+  },
+  "archive_bytes_unchanged": true,
+  "extra_outputs": 0,
+  "old_basic_matches": true,
+  "runtime": "Wine",
+  "windows_cli_sha256": "d3dbf06249ff12e04dd444fa3090f107971dc9288b238fc22902eeab1a926e0d"
+}

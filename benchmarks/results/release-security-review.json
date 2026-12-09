@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-09",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cargo_lock_sha256": "b8f4a24a51a94e719c0e0ba6a07f5c6d0524a4cb790e7ceba63e43f1fd2fdc3a",
+  "cargo_exit_codes": {
+    "fmt": 0,
+    "clippy": 0,
+    "clippy-all": 0,
+    "test-default": 0,
+    "test-all": 0,
+    "build-all": 0,
+    "build-default": 0,
+    "test-no-default": 0
+  },
+  "rust_tests": {
+    "test-default": {
+      "passed": 61,
+      "failed": 0,
+      "ignored": 1
+    },
+    "test-all": {
+      "passed": 62,
+      "failed": 0,
+      "ignored": 1
+    },
+    "test-no-default": {
+      "passed": 59,
+      "failed": 0,
+      "ignored": 1
+    }
+  },
+  "protection": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "cli_sha256": "c40ed6aa4836ba2c5f63d0ab85815db7a3cd32d72a881730bd6e46d0afc6add8",
+    "previous_cli_sha256": "dbf5fa3dbd2a1fd3dcbf41a94fb649664f4c36957c3a01f584235c39800845f0",
+    "checks_passed": 16,
+    "verified": [
+      "independent encrypted, signature and pinned-key vectors; unchanged 0.1 compatibility",
+      "independent encrypted seed yields identical deterministic Ed25519 signatures",
+      "Basic, Preview, Intelligence, and Snapshot round trips preserve every original byte",
+      "protected list, single-file/range read, extraction, and full verification match plaintext archives",
+      "same input and password receive fresh salt, nonce prefix and ciphertext",
+      "explicit passphrase input handles EOF and CRLF and refuses wrong/malformed input",
+      "framing, header, AEAD tag, truncation and append failures publish no plaintext",
+      "sealing refuses invalid inner archives and incomplete snapshot tails",
+      "terminal passphrase and confirmation disable echo and produce a valid archive",
+      "valid AEAD tags cannot bypass inner content verification or publish an invalid archive",
+      "unaccessed corrupted data blocks permit listing/unrelated reads, and targeted/full reads fail authentication",
+      "same-size encrypted block substitution/reordering is detected and publishes no plaintext",
+      "generated key is encrypted and private; signatures require the correct externally pinned key",
+      "signature and exact signed bytes reject alteration, truncation, append and a weak pin",
+      "wrong key-unlock password and archive/key role confusion cannot publish output",
+      "every output-producing command refuses to replace existing files"
+    ],
+    "profile_sizes": {
+      "basic-0.1.aiarc": {
+        "plain_bytes": 417,
+        "protected_bytes": 529
+      },
+      "preview-1.aiarc": {
+        "plain_bytes": 679,
+        "protected_bytes": 791
+      },
+      "intelligence-1.aiarc": {
+        "plain_bytes": 49633,
+        "protected_bytes": 49745
+      },
+      "snapshot-0.2.aiarc": {
+        "plain_bytes": 999,
+        "protected_bytes": 1111
+      }
+    },
+    "partial_authentication": {
+      "file_bytes": 3145728,
+      "archive_bytes": 3148205,
+      "encrypted_bytes": 3148509,
+      "changed_block_index": 5
+    },
+    "posix_terminal_tested": true
+  },
+  "protected_search_macos": {
+    "routes": {
+      "fulltext:galaxy": [
+        "fts5_unicode61"
+      ],
+      "fulltext:銀河観測": [
+        "fts5_trigram"
+      ],
+      "semantic:galaxy": [
+        "fts5_unicode61"
+      ]
+    },
+    "locators_matched": 3,
+    "encrypted_index_bytes": 1163264,
+    "tampered_aead_block": 1,
+    "authentication_failures_rejected": 4,
+    "metadata_without_index_io": true,
+    "plain_corrupt_index_fallback": true,
+    "invalid_arguments_rejected_before_unlock": 2,
+    "protected_snapshot_latest_metadata": true,
+    "no_plaintext_files_remaining": true,
+    "encrypted_inputs_unchanged": true
+  },
+  "synthetic_key_custody": {
+    "synthetic_keys_only": true,
+    "posix_key_mode": "0600",
+    "synthetic_backup_restore_public_key_matches": true,
+    "old_and_new_fingerprints_distinct": true,
+    "old_signature_verified_before_pin_replacement": true,
+    "restored_key_signature_accepted_by_new_pin": true,
+    "old_signature_rejected_under_new_pin_exit_code": 3,
+    "verified_encrypted_archive_before_signing": true,
+    "real_key_custody_policy_exercised": false,
+    "sha256_fingerprints_compared_in_separate_synthetic_drill": true
+  },
+  "windows": {
+    "target": "x86_64-pc-windows-gnullvm",
+    "build_exit_code": 0,
+    "binary_sha256": "cb675d6dbdd45d48800d1ed8db819c89adc556c75f2bf83bc2164f6a4ad26056",
+    "wine_version": "wine-11.0",
+    "ip_network_denied": true,
+    "stable_input_sharing_tests_passed": 1,
+    "protected_search_wine": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "invalid_arguments_rejected_before_unlock": 2,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    },
+    "native_ntfs_with_updated_build_tested": false
+  },
+  "offline_dependencies": {
+    "rustsec_db_commit": "3fb8d8a3cefedbe6f98a6ecea0b2af55080e800b",
+    "rustsec_db_commit_date": "2026-12-07",
+    "advisories_loaded": 1627,
+    "dependencies_scanned": 312,
+    "cargo_audit_exit_code": 0,
+    "cargo_deny_exit_code": 0,
+    "cargo_deny_warnings": 10
+  }
+}

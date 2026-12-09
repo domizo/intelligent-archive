@@ -1,0 +1,822 @@
+{
+  "finished_utc": "2026-12-08T01:01:17.942657+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.11",
+  "scope": "IPv4 loopback HTTP/1.0, synthetic, each CLI command starts a fresh process and cache",
+  "seed": 44001,
+  "archive_bytes": 8443859,
+  "archive_sha256": "91a9ee11666d46335202f75bc4024813dcbe6d9d89bed9444b3aa06072997953",
+  "release_cli_sha256": "6710879324f7f98fe482c8a4cbe8e4ba6613643b749688fc7f22901d97b53993",
+  "trials_per_operation": 5,
+  "sections": {
+    "data": [
+      64,
+      8388755
+    ],
+    "metadata": [
+      8388755,
+      8394411
+    ],
+    "sqlite": [
+      8394411,
+      8443563
+    ]
+  },
+  "full_get_baseline": {
+    "runs": 5,
+    "requests_per_run": 1,
+    "body_bytes_per_run": 8443859,
+    "median_download_ms": 2.427,
+    "failure_rate": 0.0
+  },
+  "successes": {
+    "inspect": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 7.898,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3037
+        },
+        {
+          "cli_elapsed_ms": 6.665,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2048
+        },
+        {
+          "cli_elapsed_ms": 7.085,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2071
+        },
+        {
+          "cli_elapsed_ms": 6.486,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 1990
+        },
+        {
+          "cli_elapsed_ms": 7.026,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2114
+        }
+      ],
+      "median_cli_ms": 7.026,
+      "median_body_bytes": 6020,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "list": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 6.537,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2056
+        },
+        {
+          "cli_elapsed_ms": 6.996,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2260
+        },
+        {
+          "cli_elapsed_ms": 6.617,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2157
+        },
+        {
+          "cli_elapsed_ms": 6.77,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2107
+        },
+        {
+          "cli_elapsed_ms": 6.785,
+          "requests": 8,
+          "range_requests": 8,
+          "body_bytes": 6020,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2035
+        }
+      ],
+      "median_cli_ms": 6.77,
+      "median_body_bytes": 6020,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "verify_structure": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 6.528,
+          "requests": 7,
+          "range_requests": 7,
+          "body_bytes": 6019,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2028
+        },
+        {
+          "cli_elapsed_ms": 7.121,
+          "requests": 7,
+          "range_requests": 7,
+          "body_bytes": 6019,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 1943
+        },
+        {
+          "cli_elapsed_ms": 7.172,
+          "requests": 7,
+          "range_requests": 7,
+          "body_bytes": 6019,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2206
+        },
+        {
+          "cli_elapsed_ms": 7.238,
+          "requests": 7,
+          "range_requests": 7,
+          "body_bytes": 6019,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2296
+        },
+        {
+          "cli_elapsed_ms": 8.933,
+          "requests": 7,
+          "range_requests": 7,
+          "body_bytes": 6019,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2942
+        }
+      ],
+      "median_cli_ms": 7.172,
+      "median_body_bytes": 6019,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "metadata": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 9.024,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6022,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3789
+        },
+        {
+          "cli_elapsed_ms": 8.572,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6022,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3109
+        },
+        {
+          "cli_elapsed_ms": 8.504,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6022,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3161
+        },
+        {
+          "cli_elapsed_ms": 8.184,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6022,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2654
+        },
+        {
+          "cli_elapsed_ms": 8.997,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6022,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 4,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3484
+        }
+      ],
+      "median_cli_ms": 8.572,
+      "median_body_bytes": 6022,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "partial_read": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 10.029,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6073,
+          "data_section_bytes": 52,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3903
+        },
+        {
+          "cli_elapsed_ms": 8.992,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6073,
+          "data_section_bytes": 52,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 2993
+        },
+        {
+          "cli_elapsed_ms": 9.015,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6073,
+          "data_section_bytes": 52,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3654
+        },
+        {
+          "cli_elapsed_ms": 8.941,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6073,
+          "data_section_bytes": 52,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3141
+        },
+        {
+          "cli_elapsed_ms": 9.093,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 6073,
+          "data_section_bytes": 52,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3322
+        }
+      ],
+      "median_cli_ms": 9.015,
+      "median_body_bytes": 6073,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "adjacent_read": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 10.17,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 432572,
+          "data_section_bytes": 426551,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 2,
+          "cache_misses": 5,
+          "coalesced_requests": 1,
+          "coalesced_ranges": 3,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4511
+        },
+        {
+          "cli_elapsed_ms": 10.387,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 432572,
+          "data_section_bytes": 426551,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 2,
+          "cache_misses": 5,
+          "coalesced_requests": 1,
+          "coalesced_ranges": 3,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4169
+        },
+        {
+          "cli_elapsed_ms": 10.604,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 432572,
+          "data_section_bytes": 426551,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 2,
+          "cache_misses": 5,
+          "coalesced_requests": 1,
+          "coalesced_ranges": 3,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4334
+        },
+        {
+          "cli_elapsed_ms": 10.493,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 432572,
+          "data_section_bytes": 426551,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 2,
+          "cache_misses": 5,
+          "coalesced_requests": 1,
+          "coalesced_ranges": 3,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3873
+        },
+        {
+          "cli_elapsed_ms": 9.274,
+          "requests": 10,
+          "range_requests": 10,
+          "body_bytes": 432572,
+          "data_section_bytes": 426551,
+          "sqlite_section_bytes": 0,
+          "cache_hits": 2,
+          "cache_misses": 5,
+          "coalesced_requests": 1,
+          "coalesced_ranges": 3,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3360
+        }
+      ],
+      "median_cli_ms": 10.387,
+      "median_body_bytes": 432572,
+      "cache_hit_rate": 0.2857142857142857,
+      "failure_rate": 0.0
+    },
+    "search_en": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 10.621,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4635
+        },
+        {
+          "cli_elapsed_ms": 10.376,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4440
+        },
+        {
+          "cli_elapsed_ms": 9.936,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4187
+        },
+        {
+          "cli_elapsed_ms": 9.819,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4016
+        },
+        {
+          "cli_elapsed_ms": 9.166,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3868
+        }
+      ],
+      "median_cli_ms": 9.936,
+      "median_body_bytes": 55176,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    },
+    "search_ja": {
+      "runs": [
+        {
+          "cli_elapsed_ms": 9.466,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4388
+        },
+        {
+          "cli_elapsed_ms": 10.143,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 4213
+        },
+        {
+          "cli_elapsed_ms": 10.29,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3993
+        },
+        {
+          "cli_elapsed_ms": 8.833,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3803
+        },
+        {
+          "cli_elapsed_ms": 8.786,
+          "requests": 13,
+          "range_requests": 13,
+          "body_bytes": 55176,
+          "data_section_bytes": 0,
+          "sqlite_section_bytes": 49152,
+          "cache_hits": 0,
+          "cache_misses": 5,
+          "coalesced_requests": 0,
+          "coalesced_ranges": 0,
+          "retries": 0,
+          "failed_attempts": 0,
+          "source_elapsed_us": 3870
+        }
+      ],
+      "median_cli_ms": 9.466,
+      "median_body_bytes": 55176,
+      "cache_hit_rate": 0.0,
+      "failure_rate": 0.0
+    }
+  },
+  "expected_refusals": {
+    "weak_tag": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "missing_tag": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "long_tag": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "ignored_range": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "changed_tag": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "changed_length": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "precondition_failed": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "changed_encoding": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "wrong_range": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "truncated": {
+      "exit_code": 5,
+      "origin_requests": 3
+    },
+    "redirect": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "no_loopback_opt_in": {
+      "exit_code": 5,
+      "origin_requests": 0
+    },
+    "transfer_budget": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "request_budget": {
+      "exit_code": 5,
+      "origin_requests": 1
+    },
+    "changed_after_partial_read": {
+      "exit_code": 5,
+      "origin_requests": 9
+    },
+    "changed_after_search_ja": {
+      "exit_code": 5,
+      "origin_requests": 9
+    }
+  },
+  "additional_checks": {
+    "stream_file": {
+      "requests": 9,
+      "range_requests": 9,
+      "body_bytes": 6051,
+      "data_section_bytes": 31,
+      "sqlite_section_bytes": 0,
+      "cache_hits": 0,
+      "cache_misses": 5,
+      "coalesced_requests": 0,
+      "coalesced_ranges": 0,
+      "retries": 0,
+      "failed_attempts": 0,
+      "source_elapsed_us": 2213
+    },
+    "verify_full": {
+      "requests": 31,
+      "range_requests": 31,
+      "body_bytes": 8443870,
+      "data_section_bytes": 8388691,
+      "sqlite_section_bytes": 49152,
+      "cache_hits": 87,
+      "cache_misses": 20,
+      "coalesced_requests": 13,
+      "coalesced_ranges": 100,
+      "retries": 0,
+      "failed_attempts": 0,
+      "source_elapsed_us": 19130
+    },
+    "no_head": {
+      "requests": 8,
+      "range_requests": 8,
+      "body_bytes": 6020,
+      "data_section_bytes": 0,
+      "sqlite_section_bytes": 0,
+      "cache_hits": 0,
+      "cache_misses": 4,
+      "coalesced_requests": 0,
+      "coalesced_ranges": 0,
+      "retries": 0,
+      "failed_attempts": 0,
+      "source_elapsed_us": 2140
+    },
+    "transient_503": {
+      "requests": 9,
+      "range_requests": 9,
+      "body_bytes": 6020,
+      "data_section_bytes": 0,
+      "sqlite_section_bytes": 0,
+      "cache_hits": 0,
+      "cache_misses": 4,
+      "coalesced_requests": 0,
+      "coalesced_ranges": 0,
+      "retries": 1,
+      "failed_attempts": 1,
+      "source_elapsed_us": 2312
+    }
+  }
+}

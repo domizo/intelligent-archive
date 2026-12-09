@@ -1,0 +1,1175 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "corpus_manifest_sha256": "ca99937203ab6b0f104cebb4714dd9127cb02c41cf2092bd8b57ddd2181f0ba9",
+  "corpus": {
+    "schema_version": 1,
+    "seed": 182635,
+    "references": [
+      {
+        "path": "636373.png",
+        "sha256": "888c1c6715e8a4ccd423d6fde027457e85507ea45d2d92adf47233368d99692b",
+        "family": "mountains"
+      },
+      {
+        "path": "936867.png",
+        "sha256": "adff03396cc43164ef3658cf1713e4f40c10aa2ecab487d38827fa361a3b6201",
+        "family": "mountains"
+      },
+      {
+        "path": "770677.png",
+        "sha256": "d23e851408b2eef1cf463da5d2dd636b2a3ac1846741c1a7d63d6e3589532a25",
+        "family": "mountains"
+      },
+      {
+        "path": "545090.png",
+        "sha256": "4c508b9973e81056c4e8c298ec9498f94bfef1aeb7d663f5a59deb679f38e8f8",
+        "family": "skyline"
+      },
+      {
+        "path": "878510.png",
+        "sha256": "625aad3a98983243f498758038971b5279f026f408e7d3c1b97c1343d5d51c86",
+        "family": "skyline"
+      },
+      {
+        "path": "307218.png",
+        "sha256": "b896eaa5fdb46a7b42d8262db7f18f9d33d5a832dec05ae518e02ec5361792ce",
+        "family": "skyline"
+      },
+      {
+        "path": "248784.png",
+        "sha256": "fb97f0f87fe6801ea38ef9b50b0bf4b3d85e1984e14ad704ae77456dd2343b61",
+        "family": "orchard"
+      },
+      {
+        "path": "683751.png",
+        "sha256": "69b6c53a3766ee8177ecb875ae2e4dc2e9736e69ce8792b2e6a8247b4d619cc6",
+        "family": "orchard"
+      },
+      {
+        "path": "770283.png",
+        "sha256": "26c46c1796b2c9b90120345cdc6ca131fbfa54011c1b625814d6bd5f50b42411",
+        "family": "orchard"
+      },
+      {
+        "path": "408453.png",
+        "sha256": "f672841d00be79aed99a415eb60fd063e065692d5c537ec545c99769f17c6053",
+        "family": "sailboat"
+      },
+      {
+        "path": "946064.png",
+        "sha256": "7bb33682eb75a316d2f068d057b494e2f8dc3de98bca64ac9046b1eb1043eef4",
+        "family": "sailboat"
+      },
+      {
+        "path": "825837.png",
+        "sha256": "b7300c7a948db760c151cd797671d9df64cef89c181d60a46897504673e9e77c",
+        "family": "sailboat"
+      },
+      {
+        "path": "536440.png",
+        "sha256": "f77e56c9ab810b5a91166c46eaf4f9c3d99748632cd83498d3d0ed1fdf08e784",
+        "family": "flower"
+      },
+      {
+        "path": "827367.png",
+        "sha256": "cf6b30e7f2f5ad5099ab21808e6c684597c10c0fe3409e84d241277b21823d13",
+        "family": "flower"
+      },
+      {
+        "path": "863774.png",
+        "sha256": "c3216cabe8ad5ef1c2bd15143f702efb21d5f365ec3203d10a84bad189c9d3d8",
+        "family": "flower"
+      }
+    ],
+    "queries": [
+      {
+        "path": "257287.png",
+        "sha256": "f6bb0029d874b36efaef41535d9c2a1584649887072477cda110db0645bec435",
+        "family": "mountains",
+        "variation": "geometry"
+      },
+      {
+        "path": "444190.png",
+        "sha256": "20040d05c8af85038ce73aa17419e303bc3230c157e3bc04191fd5a9913eaa4f",
+        "family": "mountains",
+        "variation": "brightness"
+      },
+      {
+        "path": "242806.png",
+        "sha256": "55c8d466de79fa2bb2e7adef1180806fc37d222b058d01d866fbf8efba00aa50",
+        "family": "mountains",
+        "variation": "occlusion"
+      },
+      {
+        "path": "541369.png",
+        "sha256": "ded1c32973ad926df8122c8e4cdf825625b7984bd255150004b3e0d2458f658e",
+        "family": "skyline",
+        "variation": "geometry"
+      },
+      {
+        "path": "816791.png",
+        "sha256": "9b72fc1067d0253caaea7b5717acbc991fba08d8c458ad703ff7fe83ee86ad2e",
+        "family": "skyline",
+        "variation": "brightness"
+      },
+      {
+        "path": "145877.png",
+        "sha256": "9c381c184e16b33ca8d86f2dc4ad6d279d7dffaaf5987f02eda2b0933280cae2",
+        "family": "skyline",
+        "variation": "occlusion"
+      },
+      {
+        "path": "770400.png",
+        "sha256": "8ade81e376955c21f8ca2d75c02b3bb7edcdadde7048f891c359378cc20a30d6",
+        "family": "orchard",
+        "variation": "geometry"
+      },
+      {
+        "path": "939044.png",
+        "sha256": "ede0ea9d15a9d88aaeaa22ad54e5e5e0eed9fee2ccf343693a1fb0fd442553ec",
+        "family": "orchard",
+        "variation": "brightness"
+      },
+      {
+        "path": "568733.png",
+        "sha256": "e1cf1ffa147295162eb3de58a55bda08b7b0b89bb7b684511a9b8ee766696ee8",
+        "family": "orchard",
+        "variation": "occlusion"
+      },
+      {
+        "path": "653162.png",
+        "sha256": "e3f551b10823914a1e2a0650acd57afebe94398a268a0498ba46720383369583",
+        "family": "sailboat",
+        "variation": "geometry"
+      },
+      {
+        "path": "770229.png",
+        "sha256": "f89cabde6edf83d7d8222773ba7df146dda51174857e3354d214d04c164dfb4a",
+        "family": "sailboat",
+        "variation": "brightness"
+      },
+      {
+        "path": "189514.png",
+        "sha256": "c1209fe6127473957cc465857d5ba0e70e8c3393b4e94065b2c4e468e1b356cc",
+        "family": "sailboat",
+        "variation": "occlusion"
+      },
+      {
+        "path": "998037.png",
+        "sha256": "bc72bf984f69321716839066c69607854ad97da08d502dbaa09b9ce7fb73ff80",
+        "family": "flower",
+        "variation": "geometry"
+      },
+      {
+        "path": "807947.png",
+        "sha256": "d2253461aaec6ab751e968296e85f216ac04072c34ca25e75e2e3bad1e064844",
+        "family": "flower",
+        "variation": "brightness"
+      },
+      {
+        "path": "933374.png",
+        "sha256": "010ddfef117170b264351cff516f50639d10bd6346ee54dfb2359237587621df",
+        "family": "flower",
+        "variation": "occlusion"
+      }
+    ],
+    "duplicates": [
+      {
+        "path": "938712.png",
+        "sha256": "888c1c6715e8a4ccd423d6fde027457e85507ea45d2d92adf47233368d99692b",
+        "family": "mountains",
+        "of": "636373.png"
+      }
+    ],
+    "non_images": [
+      {
+        "path": "997897.txt",
+        "sha256": "070468ba407f37a927f4ae89c1372265fb750ba2c0dde1700e4e5452632a1359"
+      }
+    ]
+  },
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "788357a5c556e1a931eda011d3ac4d33be1f5e121301c30a94184c846a8a4b6b",
+  "archive_sha256": "128a73098ca02a7931badb56bb1d88cd55a603676560f803eeb9a019b71521ea",
+  "archive_bytes": 14454,
+  "originals_verified": 17,
+  "result_ranges_verified": 16,
+  "duplicate_tie_checks": [
+    {
+      "paths": [
+        "636373.png",
+        "938712.png"
+      ],
+      "distance": 0.0
+    }
+  ],
+  "vision": {
+    "top_1": 15,
+    "top_3": 15,
+    "queries": 15,
+    "batch_wall_ms": 318.81275,
+    "query_median_ms": 6.527749999999999,
+    "query_p95_ms": 11.354625
+  },
+  "archive_order": {
+    "top_1": 3,
+    "top_3": 9,
+    "queries": 15,
+    "selected_paths": [
+      "248784.png",
+      "307218.png",
+      "408453.png",
+      "536440.png",
+      "545090.png"
+    ],
+    "selection_ms": 0.005625
+  },
+  "probe": {
+    "coverage": {
+      "candidates": 16,
+      "indexed": 16,
+      "invalid": 0,
+      "limited": 0,
+      "original_bytes_read": 14973
+    },
+    "index_ms": 201.89950000000002,
+    "model": {
+      "elements": 768,
+      "id": "apple-vision-feature-print",
+      "preprocessing": "imageio-thumbnail-512-orientation;vision-scale-fit",
+      "revision": 2
+    },
+    "queries": [
+      {
+        "query": "257287.png",
+        "query_ms": 6.441708,
+        "results": [
+          {
+            "distance": 0.1094326451420784,
+            "file_id": 9,
+            "locator": {
+              "end": 1056,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770677.png",
+            "source_digest": "5f0f07eee8869738a7c5ca203ab52448276beb95689d98bd26732ebcbcbc6518"
+          },
+          {
+            "distance": 0.11584028601646423,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.11584028601646423,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.12991070747375488,
+            "file_id": 14,
+            "locator": {
+              "end": 1049,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "936867.png",
+            "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+          },
+          {
+            "distance": 0.8106632828712463,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          }
+        ]
+      },
+      {
+        "query": "444190.png",
+        "query_ms": 11.354625,
+        "results": [
+          {
+            "distance": 0.14802761375904083,
+            "file_id": 9,
+            "locator": {
+              "end": 1056,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770677.png",
+            "source_digest": "5f0f07eee8869738a7c5ca203ab52448276beb95689d98bd26732ebcbcbc6518"
+          },
+          {
+            "distance": 0.17834658920764923,
+            "file_id": 14,
+            "locator": {
+              "end": 1049,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "936867.png",
+            "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+          },
+          {
+            "distance": 0.18269270658493042,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.18269270658493042,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.8122551441192627,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          }
+        ]
+      },
+      {
+        "query": "242806.png",
+        "query_ms": 7.114167,
+        "results": [
+          {
+            "distance": 0.39050471782684326,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.39050471782684326,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.42712950706481934,
+            "file_id": 14,
+            "locator": {
+              "end": 1049,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "936867.png",
+            "source_digest": "51f0c10000a1fef9c44e767a6cabd602c6bbfe3a9ea5851c595d646a6054141b"
+          },
+          {
+            "distance": 0.4321517050266266,
+            "file_id": 9,
+            "locator": {
+              "end": 1056,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770677.png",
+            "source_digest": "5f0f07eee8869738a7c5ca203ab52448276beb95689d98bd26732ebcbcbc6518"
+          },
+          {
+            "distance": 0.7483790516853333,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          }
+        ]
+      },
+      {
+        "query": "541369.png",
+        "query_ms": 8.474959,
+        "results": [
+          {
+            "distance": 0.1111493781208992,
+            "file_id": 13,
+            "locator": {
+              "end": 686,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "878510.png",
+            "source_digest": "4775e137b3abf757a36ea8f137dc1e955e5bc2611f45b233da0fe2944908e498"
+          },
+          {
+            "distance": 0.11339772492647171,
+            "file_id": 2,
+            "locator": {
+              "end": 683,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "307218.png",
+            "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+          },
+          {
+            "distance": 0.1844988912343979,
+            "file_id": 5,
+            "locator": {
+              "end": 631,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "545090.png",
+            "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+          },
+          {
+            "distance": 0.9353448748588562,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.9478630423545837,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          }
+        ]
+      },
+      {
+        "query": "816791.png",
+        "query_ms": 6.345333,
+        "results": [
+          {
+            "distance": 0.12545150518417358,
+            "file_id": 2,
+            "locator": {
+              "end": 683,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "307218.png",
+            "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+          },
+          {
+            "distance": 0.15106721222400665,
+            "file_id": 13,
+            "locator": {
+              "end": 686,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "878510.png",
+            "source_digest": "4775e137b3abf757a36ea8f137dc1e955e5bc2611f45b233da0fe2944908e498"
+          },
+          {
+            "distance": 0.18204806745052338,
+            "file_id": 5,
+            "locator": {
+              "end": 631,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "545090.png",
+            "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+          },
+          {
+            "distance": 0.9441970586776733,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.9583827257156372,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          }
+        ]
+      },
+      {
+        "query": "145877.png",
+        "query_ms": 7.5864590000000005,
+        "results": [
+          {
+            "distance": 0.24387840926647186,
+            "file_id": 13,
+            "locator": {
+              "end": 686,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "878510.png",
+            "source_digest": "4775e137b3abf757a36ea8f137dc1e955e5bc2611f45b233da0fe2944908e498"
+          },
+          {
+            "distance": 0.27160006761550903,
+            "file_id": 2,
+            "locator": {
+              "end": 683,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "307218.png",
+            "source_digest": "cd1d96328b25f2be87535c7df3fb9d0cb1813796cf7729f667e9686e8998373c"
+          },
+          {
+            "distance": 0.32202258706092834,
+            "file_id": 5,
+            "locator": {
+              "end": 631,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "545090.png",
+            "source_digest": "d7ced60d34b2127c49da1c575617e11ba59c524b11360121058d8794d5113623"
+          },
+          {
+            "distance": 0.9097288250923157,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.9217838048934937,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          }
+        ]
+      },
+      {
+        "query": "770400.png",
+        "query_ms": 6.527749999999999,
+        "results": [
+          {
+            "distance": 0.15675657987594604,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.17424915730953217,
+            "file_id": 1,
+            "locator": {
+              "end": 1095,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "248784.png",
+            "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+          },
+          {
+            "distance": 0.2298048436641693,
+            "file_id": 8,
+            "locator": {
+              "end": 1070,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770283.png",
+            "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+          },
+          {
+            "distance": 0.7933865785598755,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.8342328667640686,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          }
+        ]
+      },
+      {
+        "query": "939044.png",
+        "query_ms": 7.600875,
+        "results": [
+          {
+            "distance": 0.14097115397453308,
+            "file_id": 8,
+            "locator": {
+              "end": 1070,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770283.png",
+            "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+          },
+          {
+            "distance": 0.1617279201745987,
+            "file_id": 1,
+            "locator": {
+              "end": 1095,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "248784.png",
+            "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+          },
+          {
+            "distance": 0.28635695576667786,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.8174219131469727,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.8544915318489075,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          }
+        ]
+      },
+      {
+        "query": "568733.png",
+        "query_ms": 5.949959000000001,
+        "results": [
+          {
+            "distance": 0.2646169662475586,
+            "file_id": 1,
+            "locator": {
+              "end": 1095,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "248784.png",
+            "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+          },
+          {
+            "distance": 0.26778897643089294,
+            "file_id": 8,
+            "locator": {
+              "end": 1070,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770283.png",
+            "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+          },
+          {
+            "distance": 0.3520452082157135,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.8405245542526245,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.8752303719520569,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          }
+        ]
+      },
+      {
+        "query": "653162.png",
+        "query_ms": 6.288,
+        "results": [
+          {
+            "distance": 0.12619829177856445,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          },
+          {
+            "distance": 0.1631353497505188,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.16663959622383118,
+            "file_id": 10,
+            "locator": {
+              "end": 822,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "825837.png",
+            "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+          },
+          {
+            "distance": 0.7888501882553101,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.7888501882553101,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          }
+        ]
+      },
+      {
+        "query": "770229.png",
+        "query_ms": 7.833292,
+        "results": [
+          {
+            "distance": 0.12726204097270966,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          },
+          {
+            "distance": 0.13460403680801392,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.13653947412967682,
+            "file_id": 10,
+            "locator": {
+              "end": 822,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "825837.png",
+            "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+          },
+          {
+            "distance": 0.7986420392990112,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.7986420392990112,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          }
+        ]
+      },
+      {
+        "query": "189514.png",
+        "query_ms": 6.480375,
+        "results": [
+          {
+            "distance": 0.22489778697490692,
+            "file_id": 3,
+            "locator": {
+              "end": 825,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "408453.png",
+            "source_digest": "cbb268176859b3f62a8311f8f939e89395361ac59e3280a60f05b94fcdc79bc5"
+          },
+          {
+            "distance": 0.2399340718984604,
+            "file_id": 10,
+            "locator": {
+              "end": 822,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "825837.png",
+            "source_digest": "1c85e076f657a8b11ddbae437a4a497d87328f2c3c40c7f35ed9de82bd93e94b"
+          },
+          {
+            "distance": 0.24918954074382782,
+            "file_id": 16,
+            "locator": {
+              "end": 804,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "946064.png",
+            "source_digest": "5152f5e17518204be5ac5041124ce091b784890594f2ba8c0c812093177a75d8"
+          },
+          {
+            "distance": 0.799470067024231,
+            "file_id": 6,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "636373.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          },
+          {
+            "distance": 0.799470067024231,
+            "file_id": 15,
+            "locator": {
+              "end": 1045,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "938712.png",
+            "source_digest": "1aeb85124ca4aa06fa2346bd2aaf6b5a64845164b9eab30c273cdcd8610d4e07"
+          }
+        ]
+      },
+      {
+        "query": "998037.png",
+        "query_ms": 7.783417,
+        "results": [
+          {
+            "distance": 0.15349653363227844,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          },
+          {
+            "distance": 0.16575606167316437,
+            "file_id": 4,
+            "locator": {
+              "end": 1023,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "536440.png",
+            "source_digest": "453b8ca54c80f2a3f4c07ca7eb0922c06fb15bdb3391a30f8349a187ee158613"
+          },
+          {
+            "distance": 0.2173755019903183,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.8343720436096191,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.8404234051704407,
+            "file_id": 8,
+            "locator": {
+              "end": 1070,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770283.png",
+            "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+          }
+        ]
+      },
+      {
+        "query": "807947.png",
+        "query_ms": 5.816167,
+        "results": [
+          {
+            "distance": 0.21146540343761444,
+            "file_id": 4,
+            "locator": {
+              "end": 1023,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "536440.png",
+            "source_digest": "453b8ca54c80f2a3f4c07ca7eb0922c06fb15bdb3391a30f8349a187ee158613"
+          },
+          {
+            "distance": 0.22613118588924408,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.2335141897201538,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          },
+          {
+            "distance": 0.8186342716217041,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.8441454172134399,
+            "file_id": 8,
+            "locator": {
+              "end": 1070,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "770283.png",
+            "source_digest": "b1c79a0e8500c96e8f191315021ea56adf9b067a42dafc8cbdd48e44d00d07be"
+          }
+        ]
+      },
+      {
+        "query": "933374.png",
+        "query_ms": 6.002209,
+        "results": [
+          {
+            "distance": 0.24013566970825195,
+            "file_id": 4,
+            "locator": {
+              "end": 1023,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "536440.png",
+            "source_digest": "453b8ca54c80f2a3f4c07ca7eb0922c06fb15bdb3391a30f8349a187ee158613"
+          },
+          {
+            "distance": 0.2467147260904312,
+            "file_id": 11,
+            "locator": {
+              "end": 1068,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "827367.png",
+            "source_digest": "05e5354aa98638786536317585736f72cae9a35076fee684df2a52e29c681780"
+          },
+          {
+            "distance": 0.25346314907073975,
+            "file_id": 12,
+            "locator": {
+              "end": 1038,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "863774.png",
+            "source_digest": "58f522d44e89c54c2f43c2f5dd7883e39216b16b725d1eaac996b61098171921"
+          },
+          {
+            "distance": 0.7957060933113098,
+            "file_id": 7,
+            "locator": {
+              "end": 1033,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "683751.png",
+            "source_digest": "0972f6482d5ed6ad80a26f5ac9604227220d0cb95ac7ceb3bafaf8efcbcc3341"
+          },
+          {
+            "distance": 0.8156053423881531,
+            "file_id": 1,
+            "locator": {
+              "end": 1095,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "path": "248784.png",
+            "source_digest": "bd4827bce0a26e2c0dfd686b1c6a35cce04bd7bebe2f68c81fb4adda6419c30f"
+          }
+        ]
+      }
+    ],
+    "schema_version": 1
+  },
+  "negative_checks": {
+    "invalid_image_query_exit": 3,
+    "truncated_image_query_exit": 3,
+    "truncated_archive_exit": 3,
+    "too_many_queries_exit": 7,
+    "malformed_and_oversized_image_coverage": {
+      "candidates": 3,
+      "indexed": 1,
+      "invalid": 1,
+      "limited": 1,
+      "original_bytes_read": 1066
+    }
+  }
+}

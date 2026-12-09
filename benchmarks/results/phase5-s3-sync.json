@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "macOS loopback S3 emulator",
+  "environment": {
+    "macos": "26.6.2 arm64",
+    "rust": "1.100.1",
+    "python": "3.10.11",
+    "moto": "5.2.7",
+    "boto3": "1.44.19",
+    "botocore": "1.44.19",
+    "blake3": "1.0.10",
+    "flask": "3.1.3",
+    "werkzeug": "3.1.9"
+  },
+  "transfer": {
+    "full_updated_basic_bytes": 3181437,
+    "new_object_upload_bytes": 37311,
+    "existing_object_validation_download_bytes": 3145838,
+    "parent_manifest_download_bytes": 1676,
+    "payload_bytes_excluding_head_and_http_framing": 3184825,
+    "upload_saving_pct": 98.82722807335176,
+    "payload_delta_vs_full_archive_bytes": 3388
+  },
+  "integration": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94",
+    "previous_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+    "first_push": {
+      "schema_version": 1,
+      "manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "previous_manifest": null,
+      "revision": 1,
+      "archive_bytes": 3148654,
+      "objects_written": 45,
+      "objects_reused": 0,
+      "bytes_written": 3150330,
+      "reuse_validation_bytes": 0,
+      "parent_manifest_bytes": 0,
+      "commit_reconciled": false
+    },
+    "incremental_push": {
+      "schema_version": 1,
+      "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+      "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "revision": 2,
+      "archive_bytes": 3181437,
+      "objects_written": 4,
+      "objects_reused": 42,
+      "bytes_written": 37311,
+      "reuse_validation_bytes": 3145838,
+      "parent_manifest_bytes": 1676,
+      "commit_reconciled": false
+    },
+    "first_push_ms": 495.507959,
+    "incremental_push_ms": 498.585292,
+    "etag_is_distinct_from_manifest": true,
+    "prior_basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+    "current_basic_sha256": "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803",
+    "snapshot_generation_basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+    "faults": {
+      "stale_expected_manifest": "Conflict",
+      "initial_head_exists": "Conflict",
+      "uncommitted_manifest": "StoreError",
+      "bounded_object_download": "StoreError",
+      "missing_object": "StoreError",
+      "corrupt_object": "StoreError",
+      "reuse_of_corrupt_object": "StoreError",
+      "corrupt_manifest": "StoreError",
+      "existing_output": "StoreError"
+    },
+    "concurrent_writers": {
+      "captured_same_etag": true,
+      "ordered_http_commit_attempts": 2,
+      "winner_manifest": "146048ab57af0d60df0a252046e1700adacc9f0756e3018057231966e8759dee",
+      "winner_basic_sha256": "239c5723e21d6d82f13cb6466263eea8536fb3d4060641d2785f6c62166b29bb",
+      "loser_manifest": "4e76a37444a8060a57cc199f0d11374ad1d7ae1aa1e4f029469fd6caf2248d7a",
+      "loser_error": "Conflict",
+      "staged_loser_pull_error": "StoreError"
+    },
+    "interruption": {
+      "commit_not_applied_error": "CommitUncertain",
+      "old_head_preserved": true,
+      "orphaned_objects_before_retry": 4,
+      "retry": {
+        "schema_version": 1,
+        "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+        "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+        "revision": 2,
+        "archive_bytes": 3181437,
+        "objects_written": 0,
+        "objects_reused": 46,
+        "bytes_written": 0,
+        "reuse_validation_bytes": 3183149,
+        "parent_manifest_bytes": 1676,
+        "commit_reconciled": false
+      },
+      "successful_commit_without_acknowledgement": {
+        "schema_version": 1,
+        "manifest": "e6bfa549458f0e1ad6c0f6dc54cc2f89e5b2221a2c5046cbfe2ed4c88a2703c7",
+        "previous_manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+        "revision": 3,
+        "archive_bytes": 3165004,
+        "objects_written": 3,
+        "objects_reused": 42,
+        "bytes_written": 20842,
+        "reuse_validation_bytes": 3145838,
+        "parent_manifest_bytes": 1712,
+        "commit_reconciled": true
+      }
+    },
+    "http_put_status_counts": {
+      "200": 209,
+      "412": 2
+    },
+    "endpoint_rejections": {
+      "external": "StoreError",
+      "credentials": "StoreError",
+      "proxy_path": "StoreError"
+    }
+  },
+  "wire_disconnect": {
+    "before": {
+      "dropped_http_response": true,
+      "put_forwarded": false,
+      "exact_restoration": true,
+      "successful_receipt": {
+        "schema_version": 1,
+        "manifest": "2803fa03ac09cfbc2dfc310fc5727d05eecb1794a85ab56663486362fdc6081b",
+        "previous_manifest": null,
+        "revision": 1,
+        "archive_bytes": 417,
+        "objects_written": 0,
+        "objects_reused": 4,
+        "bytes_written": 0,
+        "reuse_validation_bytes": 617,
+        "parent_manifest_bytes": 0,
+        "commit_reconciled": false
+      }
+    },
+    "after": {
+      "dropped_http_response": true,
+      "put_forwarded": true,
+      "exact_restoration": true,
+      "successful_receipt": {
+        "schema_version": 1,
+        "manifest": "2803fa03ac09cfbc2dfc310fc5727d05eecb1794a85ab56663486362fdc6081b",
+        "previous_manifest": null,
+        "revision": 1,
+        "archive_bytes": 417,
+        "objects_written": 4,
+        "objects_reused": 0,
+        "bytes_written": 617,
+        "reuse_validation_bytes": 0,
+        "parent_manifest_bytes": 0,
+        "commit_reconciled": true
+      }
+    }
+  },
+  "cli_smoke": {
+    "cli_exact_restore": true,
+    "cli_conflict_exit": 7,
+    "misleading_equal_sha256_rejected_by_full_byte_comparison": true
+  },
+  "emulator_conditional_put_probe": {
+    "if_none_match_initial": 200,
+    "if_none_match_conflict": 412,
+    "if_match_wrong": 412,
+    "if_match_current": 200,
+    "if_match_stale": 412,
+    "etag_changed": true,
+    "get_sha256_matches_body": false,
+    "head_sha256_matches_body": false,
+    "incorrect_sha256": {
+      "status": 200,
+      "error_code": null,
+      "head_echoed_supplied_value": false,
+      "stored_bytes_match_body": true
+    },
+    "parallel_conditional_put_trials": [
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ],
+      [
+        200,
+        412
+      ]
+    ]
+  },
+  "emulator_checksum_probe": {
+    "valid": {
+      "put_status": 200,
+      "put_sha256_matches_supplied": true,
+      "head_sha256_matches_supplied": true,
+      "get_returns_sent_body": true,
+      "stored_body_matches_advertised_sha256": true
+    },
+    "forged": {
+      "put_status": 200,
+      "put_sha256_matches_supplied": true,
+      "head_sha256_matches_supplied": true,
+      "get_returns_sent_body": true,
+      "stored_body_matches_advertised_sha256": false
+    }
+  },
+  "regression": {
+    "rust_workspace_tests": {
+      "passed": 61,
+      "failed": 0,
+      "ignored": 1
+    },
+    "fmt_clippy_release": "passed",
+    "python_dependency_consistency": "passed"
+  },
+  "source_sha256": {
+    "experiments/s3_sync.py": "167cec2bf81365f457acdf994813181cdc9201841126319dadfc5dcf2385d51d",
+    "experiments/s3_sync_backend.py": "cba62ddb58be78065f8a0c72618f79e084f8e151027f92125ef5cd182db5e58f",
+    "tests/phase5/s3_sync.py": "2c9069d517fa92e3bf6e6c6505f2ac7adf5b14116d2df3536b2c700429ece770",
+    "tests/phase5/delta_sync.py": "ff29e6a6f294722c1d0234d21fb239b30c3b176b591642fc1e4944158998bac0",
+    "tests/phase5/compaction.py": "fb84aa301b9193c498b6e2f8fd43b51077f86f7f5eec4b962f437c0baec04c3c",
+    "spec/delta-sync-local.md": "1e4f796715970097875af596b784c79dd2a7630c64273275f19ccf02fdf29779",
+    "crates/aiarc-core/src/sync.rs": "5e1f41d02817c49b186e6aa5598d64645ca1e11cf712e7fa4034eb52424b4bdb",
+    "crates/aiarc-core/src/sync_store.rs": "4dfb57e2f909be4c22ac14227e98c3e5354408244c8ecebaae3b8a5895cbfd8d",
+    "docs/adr/0031-loopback-s3-sync.md": "aae0c0abae5254f42f8ae28b5da3666b1fa8e5aa3beb1b9d5b54845f26fd884e",
+    "Cargo.lock": "b8f4a24a51a94e719c0e0ba6a07f5c6d0524a4cb790e7ceba63e43f1fd2fdc3a"
+  }
+}

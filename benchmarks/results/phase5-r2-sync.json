@@ -1,0 +1,148 @@
+{
+  "first_push": {
+    "schema_version": 1,
+    "manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+    "previous_manifest": null,
+    "revision": 1,
+    "archive_bytes": 3148654,
+    "objects_written": 45,
+    "objects_reused": 0,
+    "bytes_written": 3150330,
+    "reuse_validation_bytes": 0,
+    "parent_manifest_bytes": 0,
+    "commit_reconciled": false
+  },
+  "incremental_push": {
+    "schema_version": 1,
+    "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+    "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+    "revision": 2,
+    "archive_bytes": 3181437,
+    "objects_written": 4,
+    "objects_reused": 42,
+    "bytes_written": 37311,
+    "reuse_validation_bytes": 3145838,
+    "parent_manifest_bytes": 1676,
+    "commit_reconciled": false
+  },
+  "first_push_ms": 15448.414917,
+  "incremental_push_ms": 14350.923417,
+  "etag_is_distinct_from_manifest": true,
+  "prior_basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+  "current_basic_sha256": "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803",
+  "faults": {
+    "stale_expected_manifest": "Conflict",
+    "initial_head_exists": "Conflict",
+    "uncommitted_manifest": "StoreError",
+    "bounded_object_download": "StoreError",
+    "missing_object": "StoreError",
+    "corrupt_object": "StoreError",
+    "reuse_of_corrupt_object": "StoreError",
+    "corrupt_manifest": "StoreError",
+    "existing_output": "StoreError"
+  },
+  "schema_version": 1,
+  "service": "Cloudflare R2",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cli_sha256": "9bf12a5149b5058dcab2865018b0a4874fcead4509d020ff896e479afaab2a94",
+  "previous_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+  "snapshot_generation_basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+  "concurrent_writers": {
+    "captured_same_etag": true,
+    "ordered_http_commit_attempts": 2,
+    "winner_manifest": "146048ab57af0d60df0a252046e1700adacc9f0756e3018057231966e8759dee",
+    "winner_basic_sha256": "239c5723e21d6d82f13cb6466263eea8536fb3d4060641d2785f6c62166b29bb",
+    "loser_manifest": "4e76a37444a8060a57cc199f0d11374ad1d7ae1aa1e4f029469fd6caf2248d7a",
+    "loser_error": "Conflict",
+    "staged_loser_pull_error": "StoreError"
+  },
+  "interruption": {
+    "mechanism": "injected before conditional request and after successful R2 response",
+    "commit_not_applied_error": "CommitUncertain",
+    "old_head_preserved": true,
+    "orphaned_objects_before_retry": 4,
+    "retry": {
+      "schema_version": 1,
+      "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+      "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "revision": 2,
+      "archive_bytes": 3181437,
+      "objects_written": 0,
+      "objects_reused": 46,
+      "bytes_written": 0,
+      "reuse_validation_bytes": 3183149,
+      "parent_manifest_bytes": 1676,
+      "commit_reconciled": false
+    },
+    "successful_commit_without_acknowledgement": {
+      "schema_version": 1,
+      "manifest": "e6bfa549458f0e1ad6c0f6dc54cc2f89e5b2221a2c5046cbfe2ed4c88a2703c7",
+      "previous_manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+      "revision": 3,
+      "archive_bytes": 3165004,
+      "objects_written": 3,
+      "objects_reused": 42,
+      "bytes_written": 20842,
+      "reuse_validation_bytes": 3145838,
+      "parent_manifest_bytes": 1712,
+      "commit_reconciled": true
+    }
+  },
+  "immutable_object": {
+    "replacement_http_status": 412,
+    "original_bytes_preserved": true
+  },
+  "crc64nvme": {
+    "valid_checksum_http_status": 200,
+    "incorrect_checksum_http_status": 400,
+    "incorrect_checksum_error_code": "BadDigest",
+    "validated": true,
+    "checksum_mode_head_http_status": 200,
+    "checksum_mode_head_matches": true,
+    "default_head_checksum_matches": false
+  },
+  "http_put_status_counts": {
+    "200": 211,
+    "400": 1,
+    "412": 3
+  },
+  "environment": {
+    "run_date_jst": "2026-12-09",
+    "storage_class": "Standard",
+    "bucket_location": "APAC",
+    "python": "3.10.11",
+    "boto3": "1.44.19",
+    "botocore": "1.44.19",
+    "rust": "1.100.1",
+    "input": "synthetic"
+  },
+  "object_cleanup": {
+    "schema_version": 1,
+    "objects_deleted": 203,
+    "bucket_empty": true,
+    "multipart_uploads": 0
+  },
+  "core_regression": {
+    "fmt": true,
+    "clippy": true,
+    "tests_passed": 61,
+    "tests_failed": 0,
+    "tests_ignored": 1,
+    "release_build": true
+  },
+  "loopback_regression_passed": true,
+  "remote_cleanup": {
+    "objects_deleted": 203,
+    "bucket_absent_in_dashboard": true,
+    "temporary_token_absent_in_dashboard": true,
+    "token_check_http_status": 401,
+    "token_check_error": "Unauthorized",
+    "local_credentials_deleted": true,
+    "subscription": {
+      "product": "R2 Paid",
+      "cancellation_submitted": true,
+      "dashboard_status": "expires",
+      "final_invoice_verified": false
+    }
+  }
+}

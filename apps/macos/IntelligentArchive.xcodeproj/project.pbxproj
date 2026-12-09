@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		FC4A695F02A8A53A129DCB9A = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "App";
+			sourceTree = "<group>";
+		};
+		F1FBB2B43DCA281D0138F4FC = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "Preview";
+			sourceTree = "<group>";
+		};
+		20F9B91FC58DF0B324F87ED1 = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "Thumbnail";
+			sourceTree = "<group>";
+		};
+		50D0D8DD11A959484CB838E0 = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			exceptions = (BB69D622361C4E75B98B6430);
+			path = "Shared";
+			sourceTree = "<group>";
+		};
+		BB69D622361C4E75B98B6430 = {
+			isa = "PBXFileSystemSynchronizedBuildFileExceptionSet";
+			membershipExceptions = (ArchiveMedia.swift, ArchiveMediaSelection.swift, ArchivePDFDocument.swift, ArchiveTextPreviewView.swift);
+			target = F26A4B0D2539D8FDA79F47D8;
+		};
+		8851142DA56FD885CE668A16 = {
+			isa = "PBXFileSystemSynchronizedRootGroup";
+			path = "Config";
+			sourceTree = "<group>";
+		};
+		E6FC57C251E9E1BEC1D3C0D2 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "Intelligent Archive.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		5646E4D5E106323E68BADDEF = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = "ArchiveQuickLook.appex";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		F107BD3F3D26186D5B65178A = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = "ArchiveThumbnail.appex";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		FBDC4F23F93125BBEEAE800C = {
+			isa = "PBXGroup";
+			children = (E6FC57C251E9E1BEC1D3C0D2, 5646E4D5E106323E68BADDEF, F107BD3F3D26186D5B65178A);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = "PBXGroup";
+			children = (FC4A695F02A8A53A129DCB9A, 50D0D8DD11A959484CB838E0, F1FBB2B43DCA281D0138F4FC, 20F9B91FC58DF0B324F87ED1, 8851142DA56FD885CE668A16, FBDC4F23F93125BBEEAE800C);
+			sourceTree = "<group>";
+		};
+		6B6E7057EFF35306C7C335F1 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 7D1043473D55BFA90E8530D3;
+			remoteInfo = "Intelligent Archive";
+		};
+		A6E929EF0C00F895A2EAAD2D = {
+			isa = "PBXTargetDependency";
+			target = 7D1043473D55BFA90E8530D3;
+			targetProxy = 6B6E7057EFF35306C7C335F1;
+		};
+		4AF9E57D5248268A4A458704 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 1AA787FE0CFB373575FC2C0F;
+			remoteInfo = "ArchiveQuickLook";
+		};
+		28071850B6981B27EA2BF69C = {
+			isa = "PBXTargetDependency";
+			target = 1AA787FE0CFB373575FC2C0F;
+			targetProxy = 4AF9E57D5248268A4A458704;
+		};
+		078001CD8124A118D26207CF = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = F26A4B0D2539D8FDA79F47D8;
+			remoteInfo = "ArchiveThumbnail";
+		};
+		DE8916FEC1F57A4D2BD32BAB = {
+			isa = "PBXTargetDependency";
+			target = F26A4B0D2539D8FDA79F47D8;
+			targetProxy = 078001CD8124A118D26207CF;
+		};
+		4F6A0712DBB336CEDE229C54 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 94A0426E8D3203DA5468CCF0;
+			remoteInfo = "Rust Core";
+		};
+		9416473BB73196B98F9D9179 = {
+			isa = "PBXTargetDependency";
+			target = 94A0426E8D3203DA5468CCF0;
+			targetProxy = 4F6A0712DBB336CEDE229C54;
+		};
+		E104AE6AC8BFD5A357C91376 = {
+			isa = "PBXBuildFile";
+			fileRef = 5646E4D5E106323E68BADDEF;
+			settings = {
+				ATTRIBUTES = ("RemoveHeadersOnCopy");
+			};
+		};
+		28AA814789A7E111060496F2 = {
+			isa = "PBXBuildFile";
+			fileRef = F107BD3F3D26186D5B65178A;
+			settings = {
+				ATTRIBUTES = ("RemoveHeadersOnCopy");
+			};
+		};
+		CFFF27C96089B93150F3553B = {
+			isa = "PBXCopyFilesBuildPhase";
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (E104AE6AC8BFD5A357C91376, 28AA814789A7E111060496F2);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEF1C565297DBD1CEBCDE431 = {
+			isa = "PBXShellScriptBuildPhase";
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			outputPaths = ("$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release/libaiarc_ffi.a");
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = "/bin/sh";
+			shellScript = "\"$SRCROOT/../../script/build_macos_core.sh\"\n";
+		};
+		971ED9D05B25DB6C4D7680D4 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		78AE8C6BEB2A40A6D824CCEE = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		364863F9F2E558B0F50473FC = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFB357E35BDF32B1406A439B = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD63AE59DA2252F12BA29502 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94F6392275EDAEA76D9EF7C7 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44B84AAF1FD25C4AEA2F986E = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D0FAD0406558AB2A75D9397 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8333465F848D2623F21A5507 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89E1FD6268CC0F221A2BE178 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ARCHS = "arm64";
+				SDKROOT = "macosx";
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = "NO";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			};
+			name = "Debug";
+		};
+		E6DE6C99132752C914FEF632 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ARCHS = "arm64";
+				SDKROOT = "macosx";
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				CODE_SIGN_STYLE = "Manual";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = "NO";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			};
+			name = "Release";
+		};
+		A411248851BA55258DE27FCE = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		E9B2E96ABC5F6856F2BE79CF = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "Intelligent Archive";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive";
+				INFOPLIST_FILE = "Config/App.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/App.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+			};
+			name = "Debug";
+		};
+		5A8C91857F674E16E2724F47 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "Intelligent Archive";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive";
+				INFOPLIST_FILE = "Config/App.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/App.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+			};
+			name = "Release";
+		};
+		33FC403865EFED97DDC74CB5 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (E9B2E96ABC5F6856F2BE79CF, 5A8C91857F674E16E2724F47);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		5367F3A9C95906DB2FBCEAD9 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "ArchiveQuickLook";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive.preview";
+				INFOPLIST_FILE = "Config/Preview.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/Extension.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+			};
+			name = "Debug";
+		};
+		5CF8570F237DBEBBB2C8CD4D = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "ArchiveQuickLook";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive.preview";
+				INFOPLIST_FILE = "Config/Preview.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/Extension.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+			};
+			name = "Release";
+		};
+		5950E31C32EED208727D0119 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (5367F3A9C95906DB2FBCEAD9, 5CF8570F237DBEBBB2C8CD4D);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		5452920D9F30142E7637AAA8 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "ArchiveThumbnail";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive.thumbnail";
+				INFOPLIST_FILE = "Config/Thumbnail.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/Extension.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+			};
+			name = "Debug";
+		};
+		054C538CC05E0285B84FB97A = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_NAME = "ArchiveThumbnail";
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.domizo.intelligentarchive.thumbnail";
+				INFOPLIST_FILE = "Config/Thumbnail.plist";
+				CODE_SIGN_ENTITLEMENTS = "Config/Extension.entitlements";
+				SWIFT_OBJC_BRIDGING_HEADER = "../../crates/aiarc-ffi/include/aiarc.h";
+				LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(BUILD_DIR)/rust-target/aarch64-apple-darwin/release");
+				OTHER_LDFLAGS = ("$(inherited)", "-laiarc_ffi", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration");
+				DEAD_CODE_STRIPPING = "YES";
+				GENERATE_INFOPLIST_FILE = "NO";
+				ENABLE_HARDENED_RUNTIME = "YES";
+				SKIP_INSTALL = "YES";
+				APPLICATION_EXTENSION_API_ONLY = "YES";
+			};
+			name = "Release";
+		};
+		C63BFA3F3C346D81650A3B7A = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (5452920D9F30142E7637AAA8, 054C538CC05E0285B84FB97A);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		5A485B880CD57FB1A6A04211 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ENABLE_USER_SCRIPT_SANDBOXING = "NO";
+			};
+			name = "Debug";
+		};
+		1BD3EC2284E1D1EAACF8A62F = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ENABLE_USER_SCRIPT_SANDBOXING = "NO";
+			};
+			name = "Release";
+		};
+		DA7F22E7501387916B2DB09D = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (5A485B880CD57FB1A6A04211, 1BD3EC2284E1D1EAACF8A62F);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		7D1043473D55BFA90E8530D3 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 33FC403865EFED97DDC74CB5;
+			buildPhases = (971ED9D05B25DB6C4D7680D4, 78AE8C6BEB2A40A6D824CCEE, 364863F9F2E558B0F50473FC, CFFF27C96089B93150F3553B);
+			buildRules = ();
+			dependencies = (9416473BB73196B98F9D9179, 28071850B6981B27EA2BF69C, DE8916FEC1F57A4D2BD32BAB);
+			fileSystemSynchronizedGroups = (FC4A695F02A8A53A129DCB9A, 50D0D8DD11A959484CB838E0);
+			name = "Intelligent Archive";
+			productName = "Intelligent Archive";
+			productReference = E6FC57C251E9E1BEC1D3C0D2;
+			productType = "com.apple.product-type.application";
+		};
+		1AA787FE0CFB373575FC2C0F = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 5950E31C32EED208727D0119;
+			buildPhases = (EFB357E35BDF32B1406A439B, AD63AE59DA2252F12BA29502, 94F6392275EDAEA76D9EF7C7);
+			buildRules = ();
+			dependencies = (9416473BB73196B98F9D9179);
+			fileSystemSynchronizedGroups = (F1FBB2B43DCA281D0138F4FC, 50D0D8DD11A959484CB838E0);
+			name = "ArchiveQuickLook";
+			productName = "ArchiveQuickLook";
+			productReference = 5646E4D5E106323E68BADDEF;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F26A4B0D2539D8FDA79F47D8 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = C63BFA3F3C346D81650A3B7A;
+			buildPhases = (44B84AAF1FD25C4AEA2F986E, 9D0FAD0406558AB2A75D9397, 8333465F848D2623F21A5507);
+			buildRules = ();
+			dependencies = (9416473BB73196B98F9D9179);
+			fileSystemSynchronizedGroups = (20F9B91FC58DF0B324F87ED1, 50D0D8DD11A959484CB838E0);
+			name = "ArchiveThumbnail";
+			productName = "ArchiveThumbnail";
+			productReference = F107BD3F3D26186D5B65178A;
+			productType = "com.apple.product-type.app-extension";
+		};
+		94A0426E8D3203DA5468CCF0 = {
+			isa = "PBXAggregateTarget";
+			buildConfigurationList = DA7F22E7501387916B2DB09D;
+			buildPhases = (AEF1C565297DBD1CEBCDE431);
+			dependencies = ();
+			name = "Rust Core";
+			productName = "Rust Core";
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastUpgradeCheck = "2700";
+			};
+			buildConfigurationList = A411248851BA55258DE27FCE;
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = ("ja", "en", "Base");
+			mainGroup = B28B7AF69320201D1CF206EB;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FBDC4F23F93125BBEEAE800C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (7D1043473D55BFA90E8530D3, 1AA787FE0CFB373575FC2C0F, F26A4B0D2539D8FDA79F47D8, 94A0426E8D3203DA5468CCF0);
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "archive_sha256": "cecdc489879e0eba3083276048ba21e9fca0c2e320ed0d0907aaca07444beaad",
+  "archive_bytes": 556290,
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "549be4cd48aa4e842839764e390c3d9fdaee46c4b968c63783d25834dea89b51",
+  "corpus_manifest_sha256": "c569491fec36603922161381a6cc44c28d3507c14432fba12a7f428c934b9b81",
+  "corpus": {
+    "schema_version": 1,
+    "voice": "Samantha",
+    "words_per_minute": 150,
+    "sample_rate": 16000,
+    "files": [
+      {
+        "path": "147208.wav",
+        "sha256": "5afc595c83dd38d39a0a458ed6c03d4c61e715ebb0030e0d5cd1c305c1200370",
+        "duration_ms": 11256,
+        "sample_frames": 180082,
+        "utterances": [
+          {
+            "start_ms": 1000,
+            "end_ms": 4237,
+            "start_sample": 16000,
+            "end_sample": 67779,
+            "text": "The volcano sent clouds of smoke high into the sky.",
+            "query": "volcano"
+          },
+          {
+            "start_ms": 7236,
+            "end_ms": 10256,
+            "start_sample": 115779,
+            "end_sample": 164082,
+            "text": "We pointed the telescope at the moon after sunset.",
+            "query": "telescope"
+          }
+        ]
+      },
+      {
+        "path": "381624.wav",
+        "sha256": "e3c4c316abc83127d66057c4058a9ff6e0deb27dc4e82415dfe60e12761e7eb9",
+        "duration_ms": 11681,
+        "sample_frames": 186882,
+        "utterances": [
+          {
+            "start_ms": 1000,
+            "end_ms": 4166,
+            "start_sample": 16000,
+            "end_sample": 66644,
+            "text": "She rode her bicycle through the park before breakfast.",
+            "query": "bicycle"
+          },
+          {
+            "start_ms": 7165,
+            "end_ms": 10681,
+            "start_sample": 114644,
+            "end_sample": 170882,
+            "text": "The violin player began a quiet song during the concert.",
+            "query": "violin"
+          }
+        ]
+      },
+      {
+        "path": "796503.wav",
+        "sha256": "291f7ebbcd5db685dcb19e6fa18f0fd70e4fc19754fd5c190008f52da0977fe6",
+        "duration_ms": 10681,
+        "sample_frames": 170892,
+        "utterances": [
+          {
+            "start_ms": 1000,
+            "end_ms": 3979,
+            "start_sample": 16000,
+            "end_sample": 63658,
+            "text": "A dolphin swam beside the boat in the open ocean.",
+            "query": "dolphin"
+          },
+          {
+            "start_ms": 6978,
+            "end_ms": 9681,
+            "start_sample": 111658,
+            "end_sample": 154892,
+            "text": "The lighthouse guided the sailors back to the harbor.",
+            "query": "lighthouse"
+          }
+        ]
+      }
+    ],
+    "non_audio": [
+      {
+        "path": "916732.txt",
+        "sha256": "2753876e198cc33a0b8ca1299173e4405f7742f7eec7e6d3c7ff9ff13f7453f0"
+      }
+    ]
+  },
+  "originals_verified": 4,
+  "result_ranges_verified": [
+    "147208.wav",
+    "381624.wav",
+    "796503.wav"
+  ],
+  "search": {
+    "queries": 6,
+    "top_1": 5,
+    "top_3": 5,
+    "queries_with_hits": 5,
+    "top_1_center_in_interval": 5,
+    "batch_wall_ms": 1577.268667,
+    "query_median_ms": 0.015458000234502833,
+    "query_p95_ms": 0.0983339996309951
+  },
+  "transcript_quality": {
+    "reference_words": 57,
+    "edit_count": 3,
+    "word_error_rate": 0.05263157894736842,
+    "files": [
+      {
+        "path": "147208.wav",
+        "reference_words": 19,
+        "transcript_words": 19,
+        "edit_count": 0
+      },
+      {
+        "path": "381624.wav",
+        "reference_words": 19,
+        "transcript_words": 19,
+        "edit_count": 1
+      },
+      {
+        "path": "796503.wav",
+        "reference_words": 19,
+        "transcript_words": 18,
+        "edit_count": 2
+      }
+    ]
+  },
+  "probe": {
+    "schema_version": 1,
+    "model": {
+      "provider": "faster-whisper",
+      "runtime_version": "1.1.1",
+      "ctranslate2_version": "4.6.0",
+      "model_sha256": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1",
+      "assets_sha256": {
+        "config.json": "a73a28cdfe1c43ccc7202fa333d1f89c202477271407ae9a7f19afa52039cac8",
+        "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+        "model.bin": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1",
+        "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+      },
+      "language": "en",
+      "compute_type": "int8",
+      "voice_activity": {
+        "provider": "silero-v5",
+        "assets_sha256": {
+          "silero_encoder_v5.onnx": "0e9fc8f56407693d283f99045fb95c2b90fdca3433ce5f83e2c121fb4e615075",
+          "silero_decoder_v5.onnx": "8c20344f509846a07ccd85827e8857017fae67fabd58689bec1af79e1d488307"
+        },
+        "min_silence_ms": 2000,
+        "speech_padding_ms": 400
+      }
+    },
+    "coverage": {
+      "candidates": 3,
+      "indexed": 3,
+      "invalid": 0,
+      "limited": 0,
+      "untranscribed": 0,
+      "original_bytes_read": 1075844,
+      "segments": 6
+    },
+    "index_ms": 1516.6292089998024,
+    "segments": [
+      {
+        "file_id": 1,
+        "path": "147208.wav",
+        "source_digest": "27e4c518387822c7ee980d33f947f299b63ae0596b9d3ba245164f249355a3ca",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 360208
+        },
+        "start_ms": 624,
+        "end_ms": 4624,
+        "text": "The volcano sent clouds of smoke high into the sky."
+      },
+      {
+        "file_id": 1,
+        "path": "147208.wav",
+        "source_digest": "27e4c518387822c7ee980d33f947f299b63ae0596b9d3ba245164f249355a3ca",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 360208
+        },
+        "start_ms": 6864,
+        "end_ms": 10864,
+        "text": "We pointed the telescope at the moon after sunset."
+      },
+      {
+        "file_id": 2,
+        "path": "381624.wav",
+        "source_digest": "05f21e51956b304bf6d330dd89c153ab85975dbe28da80fe5ab13a6f7f6958ce",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 373808
+        },
+        "start_ms": 656,
+        "end_ms": 4560,
+        "text": "She wrote her bicycle through the park before breakfast."
+      },
+      {
+        "file_id": 2,
+        "path": "381624.wav",
+        "source_digest": "05f21e51956b304bf6d330dd89c153ab85975dbe28da80fe5ab13a6f7f6958ce",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 373808
+        },
+        "start_ms": 6768,
+        "end_ms": 10768,
+        "text": "The violin player began a quiet song during the concert."
+      },
+      {
+        "file_id": 3,
+        "path": "796503.wav",
+        "source_digest": "7f1bd75ba14a18ca2f125722541fce78e74aa14ed17e24f9edbf039c17a2edf7",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 341828
+        },
+        "start_ms": 624,
+        "end_ms": 4368,
+        "text": "Adolphin swam beside the boat in the open ocean."
+      },
+      {
+        "file_id": 3,
+        "path": "796503.wav",
+        "source_digest": "7f1bd75ba14a18ca2f125722541fce78e74aa14ed17e24f9edbf039c17a2edf7",
+        "locator": {
+          "type": "byte_range",
+          "start": 0,
+          "end": 341828
+        },
+        "start_ms": 6608,
+        "end_ms": 9608,
+        "text": "The lighthouse guided the sailors back to the harbor."
+      }
+    ],
+    "queries": [
+      {
+        "query": "volcano",
+        "route": "fts5_unicode61",
+        "query_ms": 0.0983339996309951,
+        "results": [
+          {
+            "file_id": 1,
+            "path": "147208.wav",
+            "source_digest": "27e4c518387822c7ee980d33f947f299b63ae0596b9d3ba245164f249355a3ca",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 360208
+            },
+            "start_ms": 624,
+            "end_ms": 4624,
+            "text": "The volcano sent clouds of smoke high into the sky.",
+            "score": -1.2623948236975409
+          }
+        ]
+      },
+      {
+        "query": "telescope",
+        "route": "fts5_unicode61",
+        "query_ms": 0.0200829999812413,
+        "results": [
+          {
+            "file_id": 1,
+            "path": "147208.wav",
+            "source_digest": "27e4c518387822c7ee980d33f947f299b63ae0596b9d3ba245164f249355a3ca",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 360208
+            },
+            "start_ms": 6864,
+            "end_ms": 10864,
+            "text": "We pointed the telescope at the moon after sunset.",
+            "score": -1.318547476481451
+          }
+        ]
+      },
+      {
+        "query": "bicycle",
+        "route": "fts5_unicode61",
+        "query_ms": 0.016291000065393746,
+        "results": [
+          {
+            "file_id": 2,
+            "path": "381624.wav",
+            "source_digest": "05f21e51956b304bf6d330dd89c153ab85975dbe28da80fe5ab13a6f7f6958ce",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 373808
+            },
+            "start_ms": 656,
+            "end_ms": 4560,
+            "text": "She wrote her bicycle through the park before breakfast.",
+            "score": -1.318547476481451
+          }
+        ]
+      },
+      {
+        "query": "violin",
+        "route": "fts5_unicode61",
+        "query_ms": 0.01462500040361192,
+        "results": [
+          {
+            "file_id": 2,
+            "path": "381624.wav",
+            "source_digest": "05f21e51956b304bf6d330dd89c153ab85975dbe28da80fe5ab13a6f7f6958ce",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 373808
+            },
+            "start_ms": 6768,
+            "end_ms": 10768,
+            "text": "The violin player began a quiet song during the concert.",
+            "score": -1.2623948236975409
+          }
+        ]
+      },
+      {
+        "query": "dolphin",
+        "route": "fts5_unicode61",
+        "query_ms": 0.011083000572398305,
+        "results": []
+      },
+      {
+        "query": "lighthouse",
+        "route": "fts5_unicode61",
+        "query_ms": 0.01383400012855418,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "796503.wav",
+            "source_digest": "7f1bd75ba14a18ca2f125722541fce78e74aa14ed17e24f9edbf039c17a2edf7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 341828
+            },
+            "start_ms": 6608,
+            "end_ms": 9608,
+            "text": "The lighthouse guided the sailors back to the harbor.",
+            "score": -1.318547476481451
+          }
+        ]
+      },
+      {
+        "query": "unfindableqqqxz",
+        "route": "fts5_unicode61",
+        "query_ms": 0.01091599915525876,
+        "results": []
+      },
+      {
+        "query": "\"volcano\" OR unfindableqqqxz",
+        "route": "fts5_unicode61",
+        "query_ms": 0.014000001101521775,
+        "results": []
+      }
+    ]
+  },
+  "negative_checks": {
+    "exit_codes": {
+      "invalid_archive": 1,
+      "truncated_archive": 1,
+      "blank_query": 1,
+      "syntax_only_query": 1,
+      "overlong_query": 1,
+      "too_many_queries": 2,
+      "missing_model": 1,
+      "missing_tokenizer": 1
+    },
+    "malformed_and_oversized_audio_coverage": {
+      "candidates": 5,
+      "indexed": 1,
+      "invalid": 1,
+      "limited": 2,
+      "untranscribed": 1,
+      "original_bytes_read": 2376303,
+      "segments": 2
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-09",
+  "platform": "macOS 26.6.2 arm64, Apple M3 Max",
+  "codex": "0.174.0-alpha.17",
+  "llama_cpp": "1.1.1 build 12977 (1579b0254)",
+  "model": "gpt-oss-20b-MXFP4.gguf",
+  "cli_sha256": "66f0b7a07ea13ce5b15453b30407a795001aec9a7678eb87b3c82df0fc4e1fb6",
+  "launcher_sha256": "0759ae56c72683c7adab51daecaa8bd40cb3efb4e37a39802abe9b8a8a020254",
+  "end_to_end": [
+    {
+      "fixture": "basic-0.1.aiarc",
+      "fixture_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+      "fixture_matches_fixed_vector": true,
+      "archive_argument_has_space_japanese_emoji": false,
+      "search_mode": "metadata",
+      "search_scope": {
+        "extension": null,
+        "max_size": null,
+        "min_size": null,
+        "prefix": null
+      },
+      "search_original_bytes": 0,
+      "tool_calls": [
+        {
+          "tool": "list_archives",
+          "status": "completed"
+        },
+        {
+          "tool": "search",
+          "status": "completed"
+        },
+        {
+          "tool": "read_text",
+          "status": "completed"
+        }
+      ],
+      "answer": {
+        "value": "hello\n",
+        "path": "docs/a.txt",
+        "start": 0,
+        "end": 6
+      },
+      "source_blake3": "8e4c7c1b99dbfd50e7a95185fead5ee1448fa904a2fdd778eaf5f2dbfd629a99",
+      "independent_cli_byte_match": true
+    },
+    {
+      "fixture": "dictionary-0.1.aiarc",
+      "fixture_sha256": "4d92a5cbb68d99a853617655f5345a8d622d32f49eb5465b9591989776058edc",
+      "fixture_matches_fixed_vector": true,
+      "archive_argument_has_space_japanese_emoji": true,
+      "search_mode": "literal",
+      "search_scope": {
+        "extension": "txt",
+        "max_size": null,
+        "min_size": null,
+        "prefix": null
+      },
+      "search_original_bytes": 51,
+      "tool_calls": [
+        {
+          "tool": "list_archives",
+          "status": "completed"
+        },
+        {
+          "tool": "search",
+          "status": "completed"
+        },
+        {
+          "tool": "search",
+          "status": "completed"
+        },
+        {
+          "tool": "read_range",
+          "status": "completed"
+        }
+      ],
+      "answer": {
+        "value": "independent",
+        "path": "plain.txt",
+        "start": 9,
+        "end": 20
+      },
+      "source_blake3": "350230379f89dbd192c3f5611775b030f237ff61e6dd626dffca1a21e94de5cf",
+      "independent_cli_byte_match": true
+    }
+  ],
+  "plain_terminal_output_verified": true,
+  "normal_exit_temporary_workspace_removed": true,
+  "interruptions": [
+    {
+      "signal": "SIGINT",
+      "stage": "codex_and_llama_running",
+      "exit_code": 130,
+      "child_count": 2,
+      "children_stopped": true,
+      "relay_port_closed": true,
+      "temporary_workspace_removed": true
+    },
+    {
+      "signal": "SIGTERM",
+      "stage": "llama_startup",
+      "exit_code": 130,
+      "child_count": 1,
+      "children_stopped": true,
+      "relay_port_closed": true,
+      "temporary_workspace_removed": true
+    }
+  ],
+  "regression": {
+    "adapter_tests_passed": 5,
+    "workspace_default_passed": 79,
+    "workspace_all_features_passed": 81,
+    "workspace_ignored_per_configuration": 1,
+    "mcp_denials": 27,
+    "fmt_clippy_release_exit_codes": {
+      "fmt": 0,
+      "clippy": 0,
+      "release": 0
+    },
+    "previous_diagnostic": {
+      "unadapted_archive_tool_skipped": true,
+      "namespace_only_harmony_error": true,
+      "original_range_verified": true,
+      "autonomous_original_text_verified": true
+    }
+  }
+}

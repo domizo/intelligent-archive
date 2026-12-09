@@ -1,0 +1,738 @@
+{
+  "started_utc": "2026-12-07T17:34:39.958122+00:00",
+  "host": "macOS-26.6.2-arm64-arm-64bit",
+  "architecture": "arm64",
+  "filesystem": "APFS",
+  "seed": 77331,
+  "measurement_sha256": "33481edbd62a3bb00e4531041c1dac65886eefac77804d1ad224e5c9a11ed213",
+  "cache": "OS cache retained, one warm-up excluded per dataset and method",
+  "python": "3.10.11",
+  "binaries": {
+    "before": {
+      "name": "aiarc-before",
+      "sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df"
+    },
+    "after": {
+      "name": "aiarc-after",
+      "sha256": "86d1cddd84f42cfb796aefca5fbed5e23c1353ca84cce7145320898e1aa857ac"
+    },
+    "zip": {
+      "name": "unzip",
+      "sha256": "ac11fac62707aecdaa68513e82cad1d9a96d4c1206318d07fae680dd2a5a1e16"
+    }
+  },
+  "repeats": 6,
+  "datasets": {
+    "B01": {
+      "files": 256,
+      "dirs": 1,
+      "logical": 73376,
+      "blake3": "59563ab785b56664bf97ba9cc45efafb2674a284aa4be3367ceef3dfbd2b3050",
+      "aiarc_bytes": 46121,
+      "aiarc_sha256": "844eb899e6de48cf89cf0dd7dbe4024cb82d130e54ed91ef210e0be981f4537c",
+      "zip_bytes": 41274,
+      "zip_sha256": "5ca95236fd0f0b221a2c433f21e10077f9e537b3a4a80762627f00f67d553582"
+    },
+    "combined": {
+      "files": 270,
+      "dirs": 11,
+      "logical": 13633010,
+      "blake3": "2939e71a881de31d110ce6d57e8cc46cc05d727fdc193f9ba307a99cc6d021ab",
+      "aiarc_bytes": 4171600,
+      "aiarc_sha256": "6d4f7301d17d95968c534d143fef5401aa9cfcd0738db4d216403f6c65836c95",
+      "zip_bytes": 8789177,
+      "zip_sha256": "4d5faae28f8fa36604eebef9641b76bb82fbc8818654ae3a2ba62966bf90abd9"
+    },
+    "B02": {
+      "files": 2,
+      "dirs": 2,
+      "logical": 3735582,
+      "blake3": "c576a239d6d902111263fe94a5609d770faec2616edf8ed3b6297757dbc3709e",
+      "aiarc_bytes": 453388,
+      "aiarc_sha256": "2beae956212b946b9cb2df3b941d4fd24a6948c2339d5298d7ca10090e894c5d",
+      "zip_bytes": 876302,
+      "zip_sha256": "7b2dc0a08393a69ccd7f53ad46c2bbc04ab5659023a0fdb07c84f794230d6094"
+    }
+  },
+  "samples": [
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 1,
+      "archive_bytes": 46121,
+      "wall_s": 1.386845625,
+      "cpu_s": 0.07034399999999999,
+      "peak_rss_bytes": 3112960
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 1,
+      "archive_bytes": 46121,
+      "wall_s": 0.046241958,
+      "cpu_s": 0.032025,
+      "peak_rss_bytes": 3014656
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 1,
+      "archive_bytes": 41274,
+      "wall_s": 0.074544292,
+      "cpu_s": 0.060537999999999995,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 2,
+      "archive_bytes": 46121,
+      "wall_s": 0.061475417,
+      "cpu_s": 0.034039,
+      "peak_rss_bytes": 3031040
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 2,
+      "archive_bytes": 41274,
+      "wall_s": 0.067285875,
+      "cpu_s": 0.058366999999999995,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 2,
+      "archive_bytes": 46121,
+      "wall_s": 1.263324,
+      "cpu_s": 0.06784799999999999,
+      "peak_rss_bytes": 3112960
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 3,
+      "archive_bytes": 41274,
+      "wall_s": 0.065601458,
+      "cpu_s": 0.056859999999999994,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 3,
+      "archive_bytes": 46121,
+      "wall_s": 1.181190292,
+      "cpu_s": 0.071968,
+      "peak_rss_bytes": 3129344
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 3,
+      "archive_bytes": 46121,
+      "wall_s": 0.072949042,
+      "cpu_s": 0.036228,
+      "peak_rss_bytes": 2998272
+    },
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 4,
+      "archive_bytes": 46121,
+      "wall_s": 1.319660542,
+      "cpu_s": 0.07747,
+      "peak_rss_bytes": 3211264
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 4,
+      "archive_bytes": 46121,
+      "wall_s": 0.050491,
+      "cpu_s": 0.034234,
+      "peak_rss_bytes": 2998272
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 4,
+      "archive_bytes": 41274,
+      "wall_s": 0.058518209,
+      "cpu_s": 0.056658,
+      "peak_rss_bytes": 2801664
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 5,
+      "archive_bytes": 46121,
+      "wall_s": 0.047104375,
+      "cpu_s": 0.029848,
+      "peak_rss_bytes": 3031040
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 5,
+      "archive_bytes": 41274,
+      "wall_s": 0.068843375,
+      "cpu_s": 0.060252,
+      "peak_rss_bytes": 2834432
+    },
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 5,
+      "archive_bytes": 46121,
+      "wall_s": 1.209526666,
+      "cpu_s": 0.114836,
+      "peak_rss_bytes": 3129344
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "trial": 6,
+      "archive_bytes": 41274,
+      "wall_s": 0.075586375,
+      "cpu_s": 0.060835999999999994,
+      "peak_rss_bytes": 2801664
+    },
+    {
+      "dataset": "B01",
+      "method": "before",
+      "trial": 6,
+      "archive_bytes": 46121,
+      "wall_s": 1.337010542,
+      "cpu_s": 0.15237599999999998,
+      "peak_rss_bytes": 3112960
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "trial": 6,
+      "archive_bytes": 46121,
+      "wall_s": 0.048955417,
+      "cpu_s": 0.03306,
+      "peak_rss_bytes": 2998272
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 1,
+      "archive_bytes": 4171600,
+      "wall_s": 1.425669875,
+      "cpu_s": 0.13311299999999998,
+      "peak_rss_bytes": 11599872
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 1,
+      "archive_bytes": 4171600,
+      "wall_s": 0.072312625,
+      "cpu_s": 0.05316099999999999,
+      "peak_rss_bytes": 11354112
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 1,
+      "archive_bytes": 8789177,
+      "wall_s": 0.119741292,
+      "cpu_s": 0.118004,
+      "peak_rss_bytes": 2932736
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 2,
+      "archive_bytes": 4171600,
+      "wall_s": 0.070809417,
+      "cpu_s": 0.050037,
+      "peak_rss_bytes": 11370496
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 2,
+      "archive_bytes": 8789177,
+      "wall_s": 0.12155,
+      "cpu_s": 0.11868599999999999,
+      "peak_rss_bytes": 2932736
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 2,
+      "archive_bytes": 4171600,
+      "wall_s": 1.448320625,
+      "cpu_s": 0.152217,
+      "peak_rss_bytes": 11452416
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 3,
+      "archive_bytes": 8789177,
+      "wall_s": 0.119161875,
+      "cpu_s": 0.11727199999999999,
+      "peak_rss_bytes": 2932736
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 3,
+      "archive_bytes": 4171600,
+      "wall_s": 1.483935958,
+      "cpu_s": 0.16241099999999997,
+      "peak_rss_bytes": 11485184
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 3,
+      "archive_bytes": 4171600,
+      "wall_s": 0.072863334,
+      "cpu_s": 0.054297,
+      "peak_rss_bytes": 11354112
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 4,
+      "archive_bytes": 4171600,
+      "wall_s": 1.432709875,
+      "cpu_s": 0.15368400000000002,
+      "peak_rss_bytes": 11501568
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 4,
+      "archive_bytes": 4171600,
+      "wall_s": 0.075219792,
+      "cpu_s": 0.05462399999999999,
+      "peak_rss_bytes": 11419648
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 4,
+      "archive_bytes": 8789177,
+      "wall_s": 0.118772958,
+      "cpu_s": 0.11706699999999999,
+      "peak_rss_bytes": 2932736
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 5,
+      "archive_bytes": 4171600,
+      "wall_s": 0.070483084,
+      "cpu_s": 0.050149,
+      "peak_rss_bytes": 11337728
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 5,
+      "archive_bytes": 8789177,
+      "wall_s": 0.118456542,
+      "cpu_s": 0.11685599999999999,
+      "peak_rss_bytes": 2932736
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 5,
+      "archive_bytes": 4171600,
+      "wall_s": 1.3748285,
+      "cpu_s": 0.12012099999999999,
+      "peak_rss_bytes": 11517952
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "trial": 6,
+      "archive_bytes": 8789177,
+      "wall_s": 0.122315625,
+      "cpu_s": 0.11612,
+      "peak_rss_bytes": 2981888
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "trial": 6,
+      "archive_bytes": 4171600,
+      "wall_s": 1.436442083,
+      "cpu_s": 0.150169,
+      "peak_rss_bytes": 11485184
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "trial": 6,
+      "archive_bytes": 4171600,
+      "wall_s": 0.067513958,
+      "cpu_s": 0.051107,
+      "peak_rss_bytes": 11354112
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 1,
+      "archive_bytes": 453388,
+      "wall_s": 0.05782175,
+      "cpu_s": 0.007747,
+      "peak_rss_bytes": 5160960
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 1,
+      "archive_bytes": 453388,
+      "wall_s": 0.034746375,
+      "cpu_s": 0.00769,
+      "peak_rss_bytes": 5177344
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 1,
+      "archive_bytes": 876302,
+      "wall_s": 0.021883291,
+      "cpu_s": 0.020531999999999998,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 2,
+      "archive_bytes": 453388,
+      "wall_s": 0.042258042,
+      "cpu_s": 0.007627999999999999,
+      "peak_rss_bytes": 5177344
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 2,
+      "archive_bytes": 876302,
+      "wall_s": 0.022574708,
+      "cpu_s": 0.021043,
+      "peak_rss_bytes": 2867200
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 2,
+      "archive_bytes": 453388,
+      "wall_s": 0.05492925,
+      "cpu_s": 0.007949999999999999,
+      "peak_rss_bytes": 5160960
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 3,
+      "archive_bytes": 876302,
+      "wall_s": 0.021747042,
+      "cpu_s": 0.020239,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 3,
+      "archive_bytes": 453388,
+      "wall_s": 0.05158625,
+      "cpu_s": 0.007797999999999999,
+      "peak_rss_bytes": 5160960
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 3,
+      "archive_bytes": 453388,
+      "wall_s": 0.019371667,
+      "cpu_s": 0.008142,
+      "peak_rss_bytes": 5177344
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 4,
+      "archive_bytes": 453388,
+      "wall_s": 0.054995917,
+      "cpu_s": 0.008898,
+      "peak_rss_bytes": 5242880
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 4,
+      "archive_bytes": 453388,
+      "wall_s": 0.021276542,
+      "cpu_s": 0.008506,
+      "peak_rss_bytes": 5177344
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 4,
+      "archive_bytes": 876302,
+      "wall_s": 0.022367083,
+      "cpu_s": 0.020838,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 5,
+      "archive_bytes": 453388,
+      "wall_s": 0.02504125,
+      "cpu_s": 0.007917,
+      "peak_rss_bytes": 5177344
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 5,
+      "archive_bytes": 876302,
+      "wall_s": 0.0222075,
+      "cpu_s": 0.020749,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 5,
+      "archive_bytes": 453388,
+      "wall_s": 0.031931125,
+      "cpu_s": 0.007790999999999999,
+      "peak_rss_bytes": 5160960
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "trial": 6,
+      "archive_bytes": 876302,
+      "wall_s": 0.021917541,
+      "cpu_s": 0.020436,
+      "peak_rss_bytes": 2850816
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "trial": 6,
+      "archive_bytes": 453388,
+      "wall_s": 0.033353166,
+      "cpu_s": 0.007790999999999999,
+      "peak_rss_bytes": 5160960
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "trial": 6,
+      "archive_bytes": 453388,
+      "wall_s": 0.019907958,
+      "cpu_s": 0.007845999999999999,
+      "peak_rss_bytes": 5177344
+    }
+  ],
+  "verification": "All paths, sizes and BLAKE3 after each run; mode and mtime also checked for AIARC",
+  "timing": "benchmarks.run.command; fresh destination for every run; method order rotates",
+  "summary": [
+    {
+      "dataset": "B01",
+      "method": "before",
+      "runs": 6,
+      "archive_bytes": 46121,
+      "wall_s": {
+        "median": 1.291492271,
+        "min": 1.181190292,
+        "max": 1.386845625
+      },
+      "cpu_s": {
+        "median": 0.07471900000000001,
+        "min": 0.06784799999999999,
+        "max": 0.15237599999999998
+      },
+      "peak_rss_bytes": {
+        "median": 3121152.0,
+        "min": 3112960,
+        "max": 3211264
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "after",
+      "runs": 6,
+      "archive_bytes": 46121,
+      "wall_s": {
+        "median": 0.049723208500000005,
+        "min": 0.046241958,
+        "max": 0.072949042
+      },
+      "cpu_s": {
+        "median": 0.033549499999999996,
+        "min": 0.029848,
+        "max": 0.036228
+      },
+      "peak_rss_bytes": {
+        "median": 3006464.0,
+        "min": 2998272,
+        "max": 3031040
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "zip",
+      "runs": 6,
+      "archive_bytes": 41274,
+      "wall_s": {
+        "median": 0.06806462499999999,
+        "min": 0.058518209,
+        "max": 0.075586375
+      },
+      "cpu_s": {
+        "median": 0.0593095,
+        "min": 0.056658,
+        "max": 0.060835999999999994
+      },
+      "peak_rss_bytes": {
+        "median": 2842624.0,
+        "min": 2801664,
+        "max": 2850816
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "before",
+      "runs": 6,
+      "archive_bytes": 4171600,
+      "wall_s": {
+        "median": 1.434575979,
+        "min": 1.3748285,
+        "max": 1.483935958
+      },
+      "cpu_s": {
+        "median": 0.151193,
+        "min": 0.12012099999999999,
+        "max": 0.16241099999999997
+      },
+      "peak_rss_bytes": {
+        "median": 11493376.0,
+        "min": 11452416,
+        "max": 11599872
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "after",
+      "runs": 6,
+      "archive_bytes": 4171600,
+      "wall_s": {
+        "median": 0.071561021,
+        "min": 0.067513958,
+        "max": 0.075219792
+      },
+      "cpu_s": {
+        "median": 0.052134,
+        "min": 0.050037,
+        "max": 0.05462399999999999
+      },
+      "peak_rss_bytes": {
+        "median": 11354112.0,
+        "min": 11337728,
+        "max": 11419648
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "zip",
+      "runs": 6,
+      "archive_bytes": 8789177,
+      "wall_s": {
+        "median": 0.1194515835,
+        "min": 0.118456542,
+        "max": 0.122315625
+      },
+      "cpu_s": {
+        "median": 0.11716949999999998,
+        "min": 0.11612,
+        "max": 0.11868599999999999
+      },
+      "peak_rss_bytes": {
+        "median": 2932736.0,
+        "min": 2932736,
+        "max": 2981888
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "before",
+      "runs": 6,
+      "archive_bytes": 453388,
+      "wall_s": {
+        "median": 0.05325775,
+        "min": 0.031931125,
+        "max": 0.05782175
+      },
+      "cpu_s": {
+        "median": 0.007794499999999999,
+        "min": 0.007747,
+        "max": 0.008898
+      },
+      "peak_rss_bytes": {
+        "median": 5160960.0,
+        "min": 5160960,
+        "max": 5242880
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "after",
+      "runs": 6,
+      "archive_bytes": 453388,
+      "wall_s": {
+        "median": 0.023158895999999998,
+        "min": 0.019371667,
+        "max": 0.042258042
+      },
+      "cpu_s": {
+        "median": 0.0078815,
+        "min": 0.007627999999999999,
+        "max": 0.008506
+      },
+      "peak_rss_bytes": {
+        "median": 5177344.0,
+        "min": 5177344,
+        "max": 5177344
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "zip",
+      "runs": 6,
+      "archive_bytes": 876302,
+      "wall_s": {
+        "median": 0.022062520500000002,
+        "min": 0.021747042,
+        "max": 0.022574708
+      },
+      "cpu_s": {
+        "median": 0.0206405,
+        "min": 0.020239,
+        "max": 0.021043
+      },
+      "peak_rss_bytes": {
+        "median": 2850816.0,
+        "min": 2850816,
+        "max": 2867200
+      }
+    }
+  ]
+}

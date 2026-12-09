@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "macos": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.11.11",
+    "aiarc_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+    "adapter_sha256": "a85aa53df3b139b82abf22f96a3dae0d6c0597220f1e445d32407ad6010e89da",
+    "sha256": {
+      "zip_source": "d4ff2d2979ec221c6cc096a8ae64f3542d159ab9ac82f2ea82d2e1247934601e",
+      "basic_import": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874",
+      "zip_export": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2",
+      "basic_roundtrip": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+    },
+    "archive_bytes": {
+      "zip_source": 780,
+      "basic_import": 983,
+      "zip_export": 990
+    },
+    "original_sha256": {
+      "raw.bin": "2198c3219e43e23ac010dd9e8d6e66678d187c479acb92bf59e0ab23e76af09b",
+      "empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "資料/設計 メモ/原本.txt": "a45c5245260373623ea8f6700f85ab0a49f53372cd41e3b9fffcb488488663ea",
+      "資料/readme.txt": "1186bf9d83cc3638285ac8614420c8955d44648787d9f10b75b2ccd4c94db3d7",
+      "資料/notes.txt": "d9d4326f0f0f989ce5390b3f4d9bd379a7c232a094fed76b7974d0f330b8793d"
+    },
+    "verified_directories": [
+      "空のフォルダー",
+      "資料",
+      "資料/設計 メモ"
+    ],
+    "external_zip_readers": {
+      "source": {
+        "methods": [
+          0,
+          8
+        ],
+        "unzip_checked": true
+      },
+      "export": {
+        "methods": [
+          8
+        ],
+        "unzip_checked": true
+      }
+    },
+    "conversion": {
+      "import": {
+        "schema_version": 1,
+        "operation": "import",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      },
+      "export": {
+        "schema_version": 1,
+        "operation": "export",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      },
+      "reimport": {
+        "schema_version": 1,
+        "operation": "import",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      }
+    },
+    "wall_ms": {
+      "import": 55.440875,
+      "export": 55.641334,
+      "reimport": 53.593041
+    },
+    "rejected_zip": {
+      "parent_path": 1,
+      "absolute_path": 1,
+      "backslash": 1,
+      "windows_drive": 1,
+      "duplicate": 1,
+      "case_collision": 1,
+      "unicode_collision": 1,
+      "parent_file": 1,
+      "directory_payload": 1,
+      "symlink": 1,
+      "fifo": 1,
+      "unsupported_method": 1,
+      "crc": 1,
+      "truncated": 1,
+      "encrypted": 1,
+      "local_name_mismatch": 1,
+      "nul_filename": 1,
+      "logical_size_cap": 1,
+      "understated_deflate": 1
+    },
+    "external_zip_producer": {
+      "tested": true,
+      "producer": "bsdtar",
+      "zip_sha256": "8321b204a5e743945d8354921783dc7fbd23d5764814f89014433c0a306b1e20"
+    },
+    "data_descriptors": {
+      "signed": true,
+      "unsigned": true
+    },
+    "legacy_filenames": {
+      "cp437": {
+        "name": "é.txt",
+        "default_exit": 1
+      },
+      "cp932": {
+        "name": "表.txt",
+        "default_exit": 1
+      },
+      "utf-8": {
+        "name": "波.txt",
+        "default_exit": 1
+      }
+    },
+    "damaged_aiarc_export_exit": 1,
+    "output_guards": {
+      "import": {
+        "existing": 1,
+        "dangling_symlink": 1,
+        "concurrent_exits": [
+          0,
+          1
+        ],
+        "winner_sha256": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+      },
+      "export": {
+        "existing": 1,
+        "dangling_symlink": 1,
+        "concurrent_exits": [
+          0,
+          1
+        ],
+        "winner_sha256": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2"
+      }
+    },
+    "inputs_unchanged": true
+  },
+  "linux": {
+    "schema_version": 1,
+    "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "aiarc_sha256": "c96aaef70422e9c838ebe16dcdebca61e8994590f0970bfd9d7ca0d53d620bae",
+    "adapter_sha256": "a85aa53df3b139b82abf22f96a3dae0d6c0597220f1e445d32407ad6010e89da",
+    "sha256": {
+      "zip_source": "d4ff2d2979ec221c6cc096a8ae64f3542d159ab9ac82f2ea82d2e1247934601e",
+      "basic_import": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874",
+      "zip_export": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2",
+      "basic_roundtrip": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+    },
+    "archive_bytes": {
+      "zip_source": 780,
+      "basic_import": 983,
+      "zip_export": 990
+    },
+    "original_sha256": {
+      "raw.bin": "2198c3219e43e23ac010dd9e8d6e66678d187c479acb92bf59e0ab23e76af09b",
+      "empty.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "資料/設計 メモ/原本.txt": "a45c5245260373623ea8f6700f85ab0a49f53372cd41e3b9fffcb488488663ea",
+      "資料/readme.txt": "1186bf9d83cc3638285ac8614420c8955d44648787d9f10b75b2ccd4c94db3d7",
+      "資料/notes.txt": "d9d4326f0f0f989ce5390b3f4d9bd379a7c232a094fed76b7974d0f330b8793d"
+    },
+    "verified_directories": [
+      "空のフォルダー",
+      "資料",
+      "資料/設計 メモ"
+    ],
+    "external_zip_readers": {
+      "source": {
+        "methods": [
+          0,
+          8
+        ],
+        "unzip_checked": true
+      },
+      "export": {
+        "methods": [
+          8
+        ],
+        "unzip_checked": true
+      }
+    },
+    "conversion": {
+      "import": {
+        "schema_version": 1,
+        "operation": "import",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      },
+      "export": {
+        "schema_version": 1,
+        "operation": "export",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      },
+      "reimport": {
+        "schema_version": 1,
+        "operation": "import",
+        "entries": 8,
+        "files": 5,
+        "original_bytes": 2484
+      }
+    },
+    "wall_ms": {
+      "import": 281.573708,
+      "export": 269.263917,
+      "reimport": 278.886292
+    },
+    "rejected_zip": {
+      "parent_path": 1,
+      "absolute_path": 1,
+      "backslash": 1,
+      "windows_drive": 1,
+      "duplicate": 1,
+      "case_collision": 1,
+      "unicode_collision": 1,
+      "parent_file": 1,
+      "directory_payload": 1,
+      "symlink": 1,
+      "fifo": 1,
+      "unsupported_method": 1,
+      "crc": 1,
+      "truncated": 1,
+      "encrypted": 1,
+      "local_name_mismatch": 1,
+      "nul_filename": 1,
+      "logical_size_cap": 1,
+      "understated_deflate": 1
+    },
+    "external_zip_producer": {
+      "tested": false
+    },
+    "data_descriptors": {
+      "signed": true,
+      "unsigned": true
+    },
+    "legacy_filenames": {
+      "cp437": {
+        "name": "é.txt",
+        "default_exit": 1
+      },
+      "cp932": {
+        "name": "表.txt",
+        "default_exit": 1
+      },
+      "utf-8": {
+        "name": "波.txt",
+        "default_exit": 1
+      }
+    },
+    "damaged_aiarc_export_exit": 1,
+    "output_guards": {
+      "import": {
+        "existing": 1,
+        "dangling_symlink": 1,
+        "concurrent_exits": [
+          0,
+          1
+        ],
+        "winner_sha256": "ccafa8fc7be03c53b58cc5de307232b874d5fffbdbbb59a8e663fbdab85d4874"
+      },
+      "export": {
+        "existing": 1,
+        "dangling_symlink": 1,
+        "concurrent_exits": [
+          0,
+          1
+        ],
+        "winner_sha256": "47e6d6662e8a6a0f39fa209b748f4e8119183a908c84f9ac7d108b6cfd7589a2"
+      }
+    },
+    "inputs_unchanged": true
+  },
+  "cross_platform_exchange": {
+    "adapter_sha256": "a85aa53df3b139b82abf22f96a3dae0d6c0597220f1e445d32407ad6010e89da",
+    "inputs": {
+      "mac-source.aiarc": {
+        "bytes": 66277,
+        "sha256": "e83248932674cb1e1b96c259a20a9407efd23712a2e9a99e2edfe161978169d9"
+      },
+      "mac-source.zip": {
+        "bytes": 66108,
+        "sha256": "530391320ff31e30f4232009eecb6828984df02543721549f6aa56b201baa9d3"
+      }
+    },
+    "linux_aiarc_sha256": "c96aaef70422e9c838ebe16dcdebca61e8994590f0970bfd9d7ca0d53d620bae",
+    "linux_verified_directories": 2,
+    "linux_verified_files": 3,
+    "mac_aiarc_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+    "mac_verified_directories": 2,
+    "mac_verified_files": 3,
+    "outputs": {
+      "linux-export.zip": {
+        "bytes": 66128,
+        "sha256": "c1a8c6f6800a75c8168ba8bac6a53aac6724950bc4bce9f0e4d22dac3e4e998f"
+      },
+      "linux-import.aiarc": {
+        "bytes": 66277,
+        "sha256": "32c38ee5072a79ad737174c9e4f7b8139d0d1c136d1bc4b8c9d32cdd33a557e9"
+      }
+    }
+  },
+  "macos_additional_cases": {
+    "schema_version": 1,
+    "adapter_sha256": "a85aa53df3b139b82abf22f96a3dae0d6c0597220f1e445d32407ad6010e89da",
+    "empty_exchange": true,
+    "dictionary_basic_export_files": 4,
+    "zip64_rejection_exit": 1,
+    "symlink_parent_rejection_exit": 1,
+    "renamed_parent_rejected_with_no_output": true,
+    "native_legacy_producer": {
+      "tested": true,
+      "tool": "zip",
+      "utf8_flag": false,
+      "default_exit": 1,
+      "explicit_utf8_original_matched": true
+    }
+  }
+}

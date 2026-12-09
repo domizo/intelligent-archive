@@ -1,0 +1,880 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "corpus_manifest_sha256": "ec334f2065cd000e600435779c5428d545e7699c92a92eb05ad99b6253bf1d99",
+  "corpus": {
+    "schema_version": 1,
+    "documents": [
+      {
+        "path": "1052.psd",
+        "sha256": "1baefd0c5fa61a7ac6bd5bdba855d8c137722262acaac8526f17d83c7c843a46",
+        "width": 40,
+        "height": 32,
+        "layers": [
+          {
+            "index": 0,
+            "name": "Lamp Glow 照明",
+            "names": [
+              "Foreground 合成",
+              "Lamp Glow 照明"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              10,
+              8,
+              30,
+              25
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Paper Grain 紙目",
+            "names": [
+              "Foreground 合成",
+              "Paper Grain 紙目"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              2,
+              2,
+              16,
+              21
+            ]
+          },
+          {
+            "index": 2,
+            "name": "Secret Draft 非公開",
+            "names": [
+              "Secret Draft 非公開"
+            ],
+            "visible": false,
+            "locally_visible": false,
+            "kind": "pixel",
+            "bounds": [
+              5,
+              5,
+              35,
+              29
+            ]
+          },
+          {
+            "index": 3,
+            "name": "Base Slate 台紙",
+            "names": [
+              "Base Slate 台紙"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              0,
+              0,
+              40,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "path": "1274.psd",
+        "sha256": "280301b9303bf94aac7a14ef9604b4bd09c4c0f8f42db9844d8c701321a158b4",
+        "width": 40,
+        "height": 32,
+        "layers": [
+          {
+            "index": 0,
+            "name": "River Contour 河川",
+            "names": [
+              "River Contour 河川"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              16,
+              0,
+              23,
+              32
+            ]
+          },
+          {
+            "index": 1,
+            "name": "注釈マーカー",
+            "names": [
+              "Archive Notes メモ",
+              "旧メモ",
+              "注釈マーカー"
+            ],
+            "visible": false,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              2,
+              20,
+              9,
+              29
+            ]
+          },
+          {
+            "index": 2,
+            "name": "Paper Grain 紙目",
+            "names": [
+              "Paper Grain 紙目"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              0,
+              0,
+              40,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "path": "1635.psd",
+        "sha256": "81d0d73d7eb2d3313c7172b38fdaf2813fb83eac2a5baa64cc162a8af3d51371",
+        "width": 40,
+        "height": 32,
+        "layers": [
+          {
+            "index": 0,
+            "name": "Cloud Outline 雲形",
+            "names": [
+              "Cloud Outline 雲形"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              13,
+              2,
+              35,
+              13
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Grid Overlay 配置",
+            "names": [
+              "Grid Overlay 配置"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              1,
+              3,
+              10,
+              17
+            ]
+          },
+          {
+            "index": 2,
+            "name": "潮騒波形",
+            "names": [
+              "潮騒波形"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              0,
+              19,
+              40,
+              32
+            ]
+          },
+          {
+            "index": 3,
+            "name": "砂丘🌙",
+            "names": [
+              "砂丘🌙"
+            ],
+            "visible": true,
+            "locally_visible": true,
+            "kind": "pixel",
+            "bounds": [
+              0,
+              0,
+              40,
+              32
+            ]
+          }
+        ]
+      }
+    ],
+    "non_psd": [
+      {
+        "path": "1832.txt",
+        "sha256": "c0d09755d8fb3f0c2baf7dc107e1235e21e03511ee4757dcdd7d064cbfb8cb6b"
+      }
+    ],
+    "queries": [
+      {
+        "query": "Lamp Glow",
+        "language": "en",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1052.psd",
+            "names": [
+              "Foreground 合成",
+              "Lamp Glow 照明"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "Paper Grain",
+        "language": "en",
+        "control": "duplicate",
+        "matches": [
+          {
+            "path": "1052.psd",
+            "names": [
+              "Foreground 合成",
+              "Paper Grain 紙目"
+            ]
+          },
+          {
+            "path": "1274.psd",
+            "names": [
+              "Paper Grain 紙目"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "Cloud Outline",
+        "language": "en",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "Cloud Outline 雲形"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "潮騒波形",
+        "language": "ja",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "潮騒波形"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "潮騒波",
+        "language": "ja",
+        "control": "substring",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "潮騒波形"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "潮騒",
+        "language": "ja",
+        "control": "substring",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "潮騒波形"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "河川",
+        "language": "ja",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1274.psd",
+            "names": [
+              "River Contour 河川"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "雲形",
+        "language": "ja",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "Cloud Outline 雲形"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "Grid Overlay 配置",
+        "language": "mixed",
+        "control": "visible",
+        "matches": [
+          {
+            "path": "1635.psd",
+            "names": [
+              "Grid Overlay 配置"
+            ]
+          }
+        ]
+      },
+      {
+        "query": "Secret Draft",
+        "language": "en",
+        "control": "hidden",
+        "matches": []
+      },
+      {
+        "query": "注釈マーカー",
+        "language": "ja",
+        "control": "hidden-ancestor",
+        "matches": []
+      },
+      {
+        "query": "control marker",
+        "language": "en",
+        "control": "non-psd",
+        "matches": []
+      },
+      {
+        "query": "quasar",
+        "language": "en",
+        "control": "absent",
+        "matches": []
+      }
+    ]
+  },
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "15a95ace6b0ba007c0db0e9047e941756566507c4f18c75d81c0000695d0453f",
+  "archive_sha256": "e58a107ca77c9b36e5ac07ecc89f11d1c6bd06c6de0e75f4eaf924fdd4945053",
+  "archive_bytes": 2499,
+  "originals_verified": 4,
+  "result_ranges_verified": 3,
+  "result_hits_verified": 10,
+  "layer_search": {
+    "positive": 9,
+    "negative": 4,
+    "top_1": 9,
+    "top_3": 9,
+    "correct_empty": 4,
+    "per_language": {
+      "en": {
+        "positive": 3,
+        "negative": 3,
+        "top_1": 3,
+        "top_3": 3,
+        "correct_empty": 3
+      },
+      "ja": {
+        "positive": 5,
+        "negative": 1,
+        "top_1": 5,
+        "top_3": 5,
+        "correct_empty": 1
+      },
+      "mixed": {
+        "positive": 1,
+        "negative": 0,
+        "top_1": 1,
+        "top_3": 1,
+        "correct_empty": 0
+      }
+    },
+    "batch_wall_ms": 499.110333,
+    "query_median_ms": 0.016791997040854767,
+    "query_p95_ms": 0.09787499948288314
+  },
+  "archive_order": {
+    "positive": 9,
+    "negative": 4,
+    "top_1": 1,
+    "top_3": 2,
+    "correct_empty": 0,
+    "per_language": {
+      "en": {
+        "positive": 3,
+        "negative": 3,
+        "top_1": 1,
+        "top_3": 2,
+        "correct_empty": 0
+      },
+      "ja": {
+        "positive": 5,
+        "negative": 1,
+        "top_1": 0,
+        "top_3": 0,
+        "correct_empty": 0
+      },
+      "mixed": {
+        "positive": 1,
+        "negative": 0,
+        "top_1": 0,
+        "top_3": 0,
+        "correct_empty": 0
+      }
+    },
+    "selected_layers": [
+      {
+        "path": "1052.psd",
+        "names": [
+          "Foreground 合成",
+          "Lamp Glow 照明"
+        ]
+      },
+      {
+        "path": "1052.psd",
+        "names": [
+          "Foreground 合成",
+          "Paper Grain 紙目"
+        ]
+      },
+      {
+        "path": "1052.psd",
+        "names": [
+          "Base Slate 台紙"
+        ]
+      },
+      {
+        "path": "1274.psd",
+        "names": [
+          "River Contour 河川"
+        ]
+      },
+      {
+        "path": "1274.psd",
+        "names": [
+          "Paper Grain 紙目"
+        ]
+      }
+    ]
+  },
+  "probe": {
+    "schema_version": 1,
+    "backend": {
+      "id": "psd-tools",
+      "version": "1.27.0",
+      "sqlite": "3.47.1"
+    },
+    "coverage": {
+      "candidates": 3,
+      "indexed": 3,
+      "invalid": 0,
+      "limited": 0,
+      "visible_layers": 9,
+      "hidden_layers": 2,
+      "original_bytes_read": 39396
+    },
+    "index_ms": 445.42808400001377,
+    "queries": [
+      {
+        "query": "Lamp Glow",
+        "query_ms": 0.09787499948288314,
+        "results": [
+          {
+            "file_id": 1,
+            "path": "1052.psd",
+            "source_digest": "3bf22f02d6911055d0c74c71e430bf3fd1a906fcf6776554baf6b83369c7ac35",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 15182
+            },
+            "layer": {
+              "name": "Lamp Glow 照明",
+              "path": [
+                "Foreground 合成",
+                "Lamp Glow 照明"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                10,
+                8,
+                30,
+                25
+              ],
+              "index": 0
+            },
+            "score": -3.300430116197911
+          }
+        ]
+      },
+      {
+        "query": "Paper Grain",
+        "query_ms": 0.029208000341895968,
+        "results": [
+          {
+            "file_id": 1,
+            "path": "1052.psd",
+            "source_digest": "3bf22f02d6911055d0c74c71e430bf3fd1a906fcf6776554baf6b83369c7ac35",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 15182
+            },
+            "layer": {
+              "name": "Paper Grain 紙目",
+              "path": [
+                "Foreground 合成",
+                "Paper Grain 紙目"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                2,
+                2,
+                16,
+                21
+              ],
+              "index": 1
+            },
+            "score": -2.0903325708712144
+          },
+          {
+            "file_id": 2,
+            "path": "1274.psd",
+            "source_digest": "f0e6db32ee6ceb225f3f42042e6c80d842887351857b0f491476ef11a0e63596",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 11102
+            },
+            "layer": {
+              "name": "Paper Grain 紙目",
+              "path": [
+                "Paper Grain 紙目"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                0,
+                0,
+                40,
+                32
+              ],
+              "index": 2
+            },
+            "score": -2.0903325708712144
+          }
+        ]
+      },
+      {
+        "query": "Cloud Outline",
+        "query_ms": 0.020958003005944192,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "Cloud Outline 雲形",
+              "path": [
+                "Cloud Outline 雲形"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                13,
+                2,
+                35,
+                13
+              ],
+              "index": 0
+            },
+            "score": -3.300430116197911
+          }
+        ]
+      },
+      {
+        "query": "潮騒波形",
+        "query_ms": 0.022499996703118086,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "潮騒波形",
+              "path": [
+                "潮騒波形"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                0,
+                19,
+                40,
+                32
+              ],
+              "index": 2
+            },
+            "score": -1.9322138338500428
+          }
+        ]
+      },
+      {
+        "query": "潮騒波",
+        "query_ms": 0.018500002624932677,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "潮騒波形",
+              "path": [
+                "潮騒波形"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                0,
+                19,
+                40,
+                32
+              ],
+              "index": 2
+            },
+            "score": -1.9322138338500428
+          }
+        ]
+      },
+      {
+        "query": "潮騒",
+        "query_ms": 0.016791997040854767,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "潮騒波形",
+              "path": [
+                "潮騒波形"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                0,
+                19,
+                40,
+                32
+              ],
+              "index": 2
+            },
+            "score": -1.9322138338500428
+          }
+        ]
+      },
+      {
+        "query": "河川",
+        "query_ms": 0.016250000044237822,
+        "results": [
+          {
+            "file_id": 2,
+            "path": "1274.psd",
+            "source_digest": "f0e6db32ee6ceb225f3f42042e6c80d842887351857b0f491476ef11a0e63596",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 11102
+            },
+            "layer": {
+              "name": "River Contour 河川",
+              "path": [
+                "River Contour 河川"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                16,
+                0,
+                23,
+                32
+              ],
+              "index": 0
+            },
+            "score": -1.6502150580989554
+          }
+        ]
+      },
+      {
+        "query": "雲形",
+        "query_ms": 0.016582998796366155,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "Cloud Outline 雲形",
+              "path": [
+                "Cloud Outline 雲形"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                13,
+                2,
+                35,
+                13
+              ],
+              "index": 0
+            },
+            "score": -1.6502150580989554
+          }
+        ]
+      },
+      {
+        "query": "Grid Overlay 配置",
+        "query_ms": 0.021915999241173267,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "1635.psd",
+            "source_digest": "a380ed8fda09115d5f42742720de49432057acc9134a5e4f5b0120c0221a175d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 13112
+            },
+            "layer": {
+              "name": "Grid Overlay 配置",
+              "path": [
+                "Grid Overlay 配置"
+              ],
+              "kind": "pixel",
+              "bounds": [
+                1,
+                3,
+                10,
+                17
+              ],
+              "index": 1
+            },
+            "score": -4.9506451742968665
+          }
+        ]
+      },
+      {
+        "query": "Secret Draft",
+        "query_ms": 0.012958000297658145,
+        "results": []
+      },
+      {
+        "query": "注釈マーカー",
+        "query_ms": 0.012291999155422673,
+        "results": []
+      },
+      {
+        "query": "control marker",
+        "query_ms": 0.011834003089461476,
+        "results": []
+      },
+      {
+        "query": "quasar",
+        "query_ms": 0.01049999991664663,
+        "results": []
+      }
+    ]
+  },
+  "negative_checks": {
+    "exit_codes": {
+      "truncated_archive": 1,
+      "blank_query": 1,
+      "punctuation_query": 1,
+      "too_many_queries": 2,
+      "query_utf8_limit": 1,
+      "query_component_limit": 1
+    },
+    "fts_operator_treated_literally": true,
+    "malformed_and_oversized_psd_coverage": {
+      "candidates": 6,
+      "indexed": 1,
+      "invalid": 3,
+      "limited": 2,
+      "visible_layers": 3,
+      "hidden_layers": 1,
+      "original_bytes_read": 60753
+    }
+  },
+  "performance": {
+    "description": "Five runs in separate processes on the final environment, 13 queries per run",
+    "samples": [
+      {
+        "batch_wall_ms": 499.110333,
+        "index_ms": 445.42808400001377,
+        "query_median_ms": 0.016791997040854767,
+        "query_p95_ms": 0.09787499948288314
+      },
+      {
+        "batch_wall_ms": 127.68275,
+        "index_ms": 78.4549159980088,
+        "query_median_ms": 0.016665999282849953,
+        "query_p95_ms": 0.09449999924981967
+      },
+      {
+        "batch_wall_ms": 127.123458,
+        "index_ms": 77.17987499927403,
+        "query_median_ms": 0.01654199877521023,
+        "query_p95_ms": 0.09737500295159407
+      },
+      {
+        "batch_wall_ms": 142.147542,
+        "index_ms": 88.95595800277079,
+        "query_median_ms": 0.017459002265240997,
+        "query_p95_ms": 0.1003340003080666
+      },
+      {
+        "batch_wall_ms": 137.581042,
+        "index_ms": 85.16179200159968,
+        "query_median_ms": 0.01766700006555766,
+        "query_p95_ms": 0.10879199908231385
+      }
+    ],
+    "batch_wall_ms_median_of_runs": 137.581042,
+    "index_ms_median_of_runs": 85.16179200159968,
+    "query_median_ms_median_of_runs": 0.016791997040854767,
+    "query_p95_ms_median_of_runs": 0.09787499948288314
+  }
+}

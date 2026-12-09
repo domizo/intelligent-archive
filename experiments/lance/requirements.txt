@@ -1,0 +1,2 @@
+pylance==15.0.0
+pyarrow==26.0.1

@@ -1,0 +1,68 @@
+{
+  "platform": "Darwin",
+  "release": "25.6.0",
+  "machine": "arm64",
+  "cli_sha256": "420f52f501c4d9f2e5aef7ef6db3e03d0d33227e0517249baf09b8cd908a61d7",
+  "legacy_sha256": "c4fbe2b402fec66b919da7a8c3feb3933c0a1a7904a1c5678cc098ada12ba21a",
+  "training_library": "python-zstandard 0.25.0",
+  "training_zstd": "1.5.7",
+  "passed": [
+    "independent 0.1 vector, four files, three codecs, range/full and old CLI exit 4",
+    "Basic 0.1 and legacy optional type 0x400 stay readable with identical JSON",
+    "10 malformed headers, sections, dictionaries and frames rejected",
+    "no-gain pack is byte-identical, invalid inputs and existing outputs are preserved",
+    "Snapshot 0.2 rejects dictionary codec on both create and update",
+    "0.3 encrypted reads, byte-for-byte decrypted archive and detached signature",
+    "B01 and MIXED restored byte-for-byte in both ordinary and dictionary profiles"
+  ],
+  "measurements": {
+    "B01": {
+      "files": 256,
+      "logical_bytes": 73376,
+      "basic": {
+        "archive_bytes": 46121,
+        "data_bytes": 15894,
+        "metadata_bytes": 29931,
+        "dictionary_bytes": 0,
+        "raw_chunks": 24,
+        "plain_zstd_chunks": 232,
+        "dictionary_chunks": 0,
+        "sha256": "844eb899e6de48cf89cf0dd7dbe4024cb82d130e54ed91ef210e0be981f4537c"
+      },
+      "dictionary": {
+        "archive_bytes": 42236,
+        "data_bytes": 7852,
+        "metadata_bytes": 29928,
+        "dictionary_bytes": 4096,
+        "raw_chunks": 0,
+        "plain_zstd_chunks": 0,
+        "dictionary_chunks": 256,
+        "sha256": "23c7bbe224767a737157cc832e33369fda0e227b33ea951f34ee2301dc8cdbd9"
+      }
+    },
+    "MIXED": {
+      "files": 2270,
+      "logical_bytes": 1380185,
+      "basic": {
+        "archive_bytes": 1214235,
+        "data_bytes": 938937,
+        "metadata_bytes": 275002,
+        "dictionary_bytes": 0,
+        "raw_chunks": 448,
+        "plain_zstd_chunks": 1792,
+        "dictionary_chunks": 0,
+        "sha256": "a2fcfe9c7e3c13432b8bc12af461200227fec6a3c8ccb8d760fd3278076aefd4"
+      },
+      "dictionary": {
+        "archive_bytes": 682672,
+        "data_bytes": 405421,
+        "metadata_bytes": 272795,
+        "dictionary_bytes": 4096,
+        "raw_chunks": 448,
+        "plain_zstd_chunks": 0,
+        "dictionary_chunks": 1792,
+        "sha256": "468a66aa8def79d509b92c14deb8893230efd3a42b268b6fe2cc895ac68288e8"
+      }
+    }
+  }
+}

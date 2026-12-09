@@ -1,0 +1,1358 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "corpus_manifest_sha256": "1737f7e1d1e40bba099efbaa50d63abda2d98936d4988f781ace6765333ca8b0",
+  "corpus": {
+    "schema_version": 1,
+    "seed": 724081,
+    "references": [
+      {
+        "path": "368269.obj",
+        "sha256": "6121cfa5f1fbe3460213f2f7c12f85aef8bb378dcf1666a59d848f95a68dcb2f",
+        "family": "box"
+      },
+      {
+        "path": "273749.obj",
+        "sha256": "e82250ae324e8619e99240b305456e16bda817d43ab3708a11f8da922a585b4e",
+        "family": "box"
+      },
+      {
+        "path": "975061.obj",
+        "sha256": "cd042bac7c448cbb989de76cd7c5f513f3e097322270d0d9633a4f96cb19104d",
+        "family": "box"
+      },
+      {
+        "path": "194842.obj",
+        "sha256": "fbc1a055e1a35b8c18508d43ac4e1169a8a3ea5726b21e113838af0d79ce8235",
+        "family": "sphere"
+      },
+      {
+        "path": "763727.obj",
+        "sha256": "784e5d886a62504003c6ad7369b98ff836548ae3032ecbe94953b58d76b6b060",
+        "family": "sphere"
+      },
+      {
+        "path": "567719.obj",
+        "sha256": "4b1296612fed8f2d08eedb84cdb1ccaff775acc7492760386b944804ba1286c1",
+        "family": "sphere"
+      },
+      {
+        "path": "260316.obj",
+        "sha256": "0de50691caf50d7d4f37a6711992813db96bb5054d6dcf9254ebe687f074f3bd",
+        "family": "cone"
+      },
+      {
+        "path": "739597.obj",
+        "sha256": "0250c926025c7bf29f263725522ab738c7d05fa5a053c7230a18f5803f778c47",
+        "family": "cone"
+      },
+      {
+        "path": "674429.obj",
+        "sha256": "6ae58edca5d03057fdc2ab9d6c6236f7a6dbd9a7cbd90f5a3fd4ceebb1df15d7",
+        "family": "cone"
+      },
+      {
+        "path": "448320.obj",
+        "sha256": "928170b1d19ad22034594171a7abe9b573e645f052cf9b000be52803b240b63d",
+        "family": "cylinder"
+      },
+      {
+        "path": "139840.obj",
+        "sha256": "9b289ac885bf90addc1babaad0d98453b67a3307df5a513bbdfb3946741111f2",
+        "family": "cylinder"
+      },
+      {
+        "path": "759537.obj",
+        "sha256": "055a999243c2aafd94e94d18b66b0e86d83b390d4fc85a09b0f646902d51ccd4",
+        "family": "cylinder"
+      },
+      {
+        "path": "636779.obj",
+        "sha256": "6a315e9fed348cf54f371e4b0af45360a825418c987336e76399fdf748600d54",
+        "family": "torus"
+      },
+      {
+        "path": "621051.obj",
+        "sha256": "f55cbc534052d01961e52cb9a0d93639254a6c782d5eb1747743d4f2ba8eec79",
+        "family": "torus"
+      },
+      {
+        "path": "679309.obj",
+        "sha256": "bf2d9693e908272bbd3f9b0faa3bf3b3b4f490521bb1b46bdefe403efb0b690f",
+        "family": "torus"
+      }
+    ],
+    "queries": [
+      {
+        "path": "893929.obj",
+        "sha256": "a783974f5d48b8add379d7db7ec00ce17b3e97bc274465cf6236a93df6166f8d",
+        "family": "box",
+        "transform": {
+          "scale": 1.067,
+          "translation": [
+            1.86,
+            4.923,
+            -1.383
+          ],
+          "rotation_xyz_degrees": [
+            44,
+            95,
+            155
+          ]
+        }
+      },
+      {
+        "path": "498428.obj",
+        "sha256": "89145dbb00d1df503832d5a78337583bd1b1120d9c285c67c8372f73b53041be",
+        "family": "box",
+        "transform": {
+          "scale": 0.939,
+          "translation": [
+            -1.395,
+            -3.459,
+            0.831
+          ],
+          "rotation_xyz_degrees": [
+            100,
+            25,
+            46
+          ]
+        }
+      },
+      {
+        "path": "138572.obj",
+        "sha256": "375186678051e6beb6e5deab32db5351f744d94f9c9dbbf8cabaa58ffb55b990",
+        "family": "box",
+        "transform": {
+          "scale": 1.671,
+          "translation": [
+            2.61,
+            -1.51,
+            -4.438
+          ],
+          "rotation_xyz_degrees": [
+            40,
+            145,
+            85
+          ]
+        }
+      },
+      {
+        "path": "932712.obj",
+        "sha256": "b58ff0cf1ae5eae95ec89f03423b43dea9396e41c3d3a5514f60462d52826910",
+        "family": "sphere",
+        "transform": {
+          "scale": 2.363,
+          "translation": [
+            -2.641,
+            0.902,
+            -1.42
+          ],
+          "rotation_xyz_degrees": [
+            38,
+            120,
+            112
+          ]
+        }
+      },
+      {
+        "path": "452939.obj",
+        "sha256": "27d68d661c7767fb70a9921c6a9e4f26ce047dcb4f1b8d44e5655a5f742a1b01",
+        "family": "sphere",
+        "transform": {
+          "scale": 1.794,
+          "translation": [
+            1.833,
+            -4.905,
+            -4.839
+          ],
+          "rotation_xyz_degrees": [
+            116,
+            135,
+            149
+          ]
+        }
+      },
+      {
+        "path": "304781.obj",
+        "sha256": "8e078b1e546e496e439fc172959d66512e566160d209659797317bf94a91e9d3",
+        "family": "sphere",
+        "transform": {
+          "scale": 1.27,
+          "translation": [
+            -4.932,
+            2.829,
+            -1.461
+          ],
+          "rotation_xyz_degrees": [
+            143,
+            84,
+            74
+          ]
+        }
+      },
+      {
+        "path": "128947.obj",
+        "sha256": "ebbbbe850620edda282da78207a810f0aa4479c252899a2cd3c0441cdefeb51e",
+        "family": "cone",
+        "transform": {
+          "scale": 1.89,
+          "translation": [
+            2.302,
+            -3.447,
+            -3.479
+          ],
+          "rotation_xyz_degrees": [
+            123,
+            27,
+            149
+          ]
+        }
+      },
+      {
+        "path": "336069.obj",
+        "sha256": "9d668680f4a5c0a67e9e84694036e49d88b4bd33309b5901dd48babbc81475e0",
+        "family": "cone",
+        "transform": {
+          "scale": 2.096,
+          "translation": [
+            3.34,
+            2.731,
+            3.551
+          ],
+          "rotation_xyz_degrees": [
+            145,
+            30,
+            71
+          ]
+        }
+      },
+      {
+        "path": "971393.obj",
+        "sha256": "030961e23c3d47895a421b3340a8532c170b97002b57deb7f5020ce2a5e45a43",
+        "family": "cone",
+        "transform": {
+          "scale": 1.967,
+          "translation": [
+            -4.902,
+            0.403,
+            -0.374
+          ],
+          "rotation_xyz_degrees": [
+            71,
+            51,
+            83
+          ]
+        }
+      },
+      {
+        "path": "569102.obj",
+        "sha256": "95e5274298836d96c2df9e0cff8656c841dc1f7f4921c48164d8062e0cc24943",
+        "family": "cylinder",
+        "transform": {
+          "scale": 0.512,
+          "translation": [
+            3.736,
+            -3.537,
+            2.546
+          ],
+          "rotation_xyz_degrees": [
+            114,
+            114,
+            79
+          ]
+        }
+      },
+      {
+        "path": "327468.obj",
+        "sha256": "3f2ab90bdade2cba9e717af85fa6112006b95dc7eed4384c5d60d0c0d67a28e2",
+        "family": "cylinder",
+        "transform": {
+          "scale": 0.484,
+          "translation": [
+            1.808,
+            0.222,
+            3.435
+          ],
+          "rotation_xyz_degrees": [
+            83,
+            96,
+            111
+          ]
+        }
+      },
+      {
+        "path": "723308.obj",
+        "sha256": "fbab35a26b71d59b339265adafd97ac0404558b709f157603ccba6276334b9bd",
+        "family": "cylinder",
+        "transform": {
+          "scale": 2.06,
+          "translation": [
+            4.46,
+            -0.199,
+            -0.793
+          ],
+          "rotation_xyz_degrees": [
+            85,
+            117,
+            84
+          ]
+        }
+      },
+      {
+        "path": "441494.obj",
+        "sha256": "0fa871b40ef2d822c5fef7f9ab7c64b04ba44e9f6a77afe6d686c6a59779349f",
+        "family": "torus",
+        "transform": {
+          "scale": 2.124,
+          "translation": [
+            -0.359,
+            -2.736,
+            -1.333
+          ],
+          "rotation_xyz_degrees": [
+            85,
+            139,
+            84
+          ]
+        }
+      },
+      {
+        "path": "766203.obj",
+        "sha256": "e5f8098aa482117a5fde6f2f5c53f3e0a35558f31b459c3bfe9c6b0ac324aab5",
+        "family": "torus",
+        "transform": {
+          "scale": 2.196,
+          "translation": [
+            1.897,
+            -1.273,
+            -1.699
+          ],
+          "rotation_xyz_degrees": [
+            109,
+            81,
+            136
+          ]
+        }
+      },
+      {
+        "path": "354842.obj",
+        "sha256": "81b75aa971dfaf2535592605f38ec3847fdf1bd8a57e4187358fe49ae85eb2f0",
+        "family": "torus",
+        "transform": {
+          "scale": 2.347,
+          "translation": [
+            -1.525,
+            -4.388,
+            3.31
+          ],
+          "rotation_xyz_degrees": [
+            65,
+            39,
+            78
+          ]
+        }
+      }
+    ],
+    "non_mesh": [
+      {
+        "path": "913370.txt",
+        "sha256": "826b42cbc1de0f2cddd2f1f06e5c40994a9bb1a8f970da575e0b48c4c0fdf7f5"
+      }
+    ]
+  },
+  "cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+  "probe_sha256": "326770e92109706807ded694fc9bb7775b2bb3f1c022005d2b2819545e84e01a",
+  "archive_sha256": "6f5c04cd522b7d732501db0c61766e4cdf9489c2ac179f10e7f50644fd2e341c",
+  "archive_bytes": 19336,
+  "originals_verified": 16,
+  "result_ranges_verified": 15,
+  "shape_search": {
+    "top_1": 15,
+    "top_3": 15,
+    "queries": 15,
+    "batch_wall_ms": 620.089709,
+    "query_median_ms": 0.006208003469510004,
+    "query_p95_ms": 0.02633300027810037
+  },
+  "archive_order": {
+    "top_1": 3,
+    "top_3": 9,
+    "queries": 15,
+    "selected_paths": [
+      "139840.obj",
+      "194842.obj",
+      "260316.obj",
+      "273749.obj",
+      "368269.obj"
+    ],
+    "selection_ms": 0.003
+  },
+  "rigid_scale_check": {
+    "transformed_reference_distance": 3.664805636968681e-14,
+    "different_geometry_distance": 0.15546545895757402,
+    "query_transform": {
+      "rotation_z_degrees": 90,
+      "uniform_scale": 3,
+      "translation": [
+        11,
+        17,
+        -7
+      ]
+    }
+  },
+  "probe": {
+    "schema_version": 1,
+    "backend": {
+      "id": "blender",
+      "version": "4.4.3"
+    },
+    "descriptor": {
+      "id": "surface-distance-distribution",
+      "dimension": 41,
+      "samples": 4096,
+      "metric": "l2"
+    },
+    "coverage": {
+      "candidates": 15,
+      "indexed": 15,
+      "invalid": 0,
+      "limited": 0,
+      "original_bytes_read": 71638
+    },
+    "index_ms": 582.0940410012554,
+    "worker_ms": 562.7595840014692,
+    "index_scope": "archive and query geometry preparation and sampling in one Blender process",
+    "queries": [
+      {
+        "query": "893929.obj",
+        "query_ms": 0.02633300027810037,
+        "results": [
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.09567600248268733
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.13272076143031855
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.14668178105903554
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.23577562852458658
+          },
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.25284921897557155
+          }
+        ]
+      },
+      {
+        "query": "498428.obj",
+        "query_ms": 0.008082999556791037,
+        "results": [
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.0873574573791926
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.12623128311470705
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.17007466041301705
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.21268399496691665
+          },
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.25347800827310235
+          }
+        ]
+      },
+      {
+        "query": "138572.obj",
+        "query_ms": 0.006666999979643151,
+        "results": [
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.10807698056272286
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.1384633079485155
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.1807091944779759
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.21015748591276387
+          },
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.21050202323001282
+          }
+        ]
+      },
+      {
+        "query": "932712.obj",
+        "query_ms": 0.006208003469510004,
+        "results": [
+          {
+            "file_id": 7,
+            "path": "567719.obj",
+            "source_digest": "82139c6e6c28a024bf6b769ef1a198a785ccb540ccd95f09d97748d5af4ebdca",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 6654
+            },
+            "distance": 0.06742761876020735
+          },
+          {
+            "file_id": 2,
+            "path": "194842.obj",
+            "source_digest": "9164a1d2fa06b1b7ad359466945bd936ced5c118fccbe35b1e51a88683d4159d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3530
+            },
+            "distance": 0.07147047767591694
+          },
+          {
+            "file_id": 14,
+            "path": "763727.obj",
+            "source_digest": "5990527bc9f1f922b7ba46353cad72f07a3a887247d50fd200e1c2dd5c0f39e5",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4925
+            },
+            "distance": 0.07634869991685568
+          },
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.3514401586301941
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.3584832826967236
+          }
+        ]
+      },
+      {
+        "query": "452939.obj",
+        "query_ms": 0.005916001100558788,
+        "results": [
+          {
+            "file_id": 7,
+            "path": "567719.obj",
+            "source_digest": "82139c6e6c28a024bf6b769ef1a198a785ccb540ccd95f09d97748d5af4ebdca",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 6654
+            },
+            "distance": 0.06627011129870461
+          },
+          {
+            "file_id": 2,
+            "path": "194842.obj",
+            "source_digest": "9164a1d2fa06b1b7ad359466945bd936ced5c118fccbe35b1e51a88683d4159d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3530
+            },
+            "distance": 0.06788909755237207
+          },
+          {
+            "file_id": 14,
+            "path": "763727.obj",
+            "source_digest": "5990527bc9f1f922b7ba46353cad72f07a3a887247d50fd200e1c2dd5c0f39e5",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4925
+            },
+            "distance": 0.07272504429547472
+          },
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.3503007428238174
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.3584146873257493
+          }
+        ]
+      },
+      {
+        "query": "304781.obj",
+        "query_ms": 0.005750000127591193,
+        "results": [
+          {
+            "file_id": 2,
+            "path": "194842.obj",
+            "source_digest": "9164a1d2fa06b1b7ad359466945bd936ced5c118fccbe35b1e51a88683d4159d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3530
+            },
+            "distance": 0.049017375509297245
+          },
+          {
+            "file_id": 7,
+            "path": "567719.obj",
+            "source_digest": "82139c6e6c28a024bf6b769ef1a198a785ccb540ccd95f09d97748d5af4ebdca",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 6654
+            },
+            "distance": 0.049405743930349036
+          },
+          {
+            "file_id": 14,
+            "path": "763727.obj",
+            "source_digest": "5990527bc9f1f922b7ba46353cad72f07a3a887247d50fd200e1c2dd5c0f39e5",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4925
+            },
+            "distance": 0.057368449310098
+          },
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.34304301878572685
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.35208571398300575
+          }
+        ]
+      },
+      {
+        "query": "128947.obj",
+        "query_ms": 0.006375001248670742,
+        "results": [
+          {
+            "file_id": 10,
+            "path": "674429.obj",
+            "source_digest": "057a9561a55b80c0a4f2c170f7802069db8c65e09d66a2ffd66e97c2793e7ad0",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3178
+            },
+            "distance": 0.04633489960391373
+          },
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.07438476043403425
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.13822395696153925
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.26431178739099725
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.26655105013272035
+          }
+        ]
+      },
+      {
+        "query": "336069.obj",
+        "query_ms": 0.005707999662263319,
+        "results": [
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.09462330162280737
+          },
+          {
+            "file_id": 10,
+            "path": "674429.obj",
+            "source_digest": "057a9561a55b80c0a4f2c170f7802069db8c65e09d66a2ffd66e97c2793e7ad0",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3178
+            },
+            "distance": 0.11163760376204634
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.14077016983256196
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.23336122701724238
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.23598650935956073
+          }
+        ]
+      },
+      {
+        "query": "971393.obj",
+        "query_ms": 0.005707999662263319,
+        "results": [
+          {
+            "file_id": 10,
+            "path": "674429.obj",
+            "source_digest": "057a9561a55b80c0a4f2c170f7802069db8c65e09d66a2ffd66e97c2793e7ad0",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3178
+            },
+            "distance": 0.071524760369616
+          },
+          {
+            "file_id": 3,
+            "path": "260316.obj",
+            "source_digest": "1e19a7c8f2da84571605a6268551c88bb060ed5b1a6154d632e4993b947236f7",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 850
+            },
+            "distance": 0.10469164883838811
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.17865496175097198
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.26353665847218
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.2730334781379045
+          }
+        ]
+      },
+      {
+        "query": "569102.obj",
+        "query_ms": 0.006583999493159354,
+        "results": [
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.08236898243543296
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.08715049821120073
+          },
+          {
+            "file_id": 1,
+            "path": "139840.obj",
+            "source_digest": "de80ce213038bd448f111525f60c6409a2970b3e709b7ff360bfad42581e38a4",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 2812
+            },
+            "distance": 0.09857188818801293
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.29276268782210985
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.33197804646024576
+          }
+        ]
+      },
+      {
+        "query": "327468.obj",
+        "query_ms": 0.007165999704739079,
+        "results": [
+          {
+            "file_id": 1,
+            "path": "139840.obj",
+            "source_digest": "de80ce213038bd448f111525f60c6409a2970b3e709b7ff360bfad42581e38a4",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 2812
+            },
+            "distance": 0.05689295108613498
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.08854367097267495
+          },
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.1166970357121682
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.28424903722227984
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.32063149101015986
+          }
+        ]
+      },
+      {
+        "query": "723308.obj",
+        "query_ms": 0.005542002327274531,
+        "results": [
+          {
+            "file_id": 6,
+            "path": "448320.obj",
+            "source_digest": "3b2dbbb4eb0eb22f678b163d55630977d4457607749b1b35a7874465bbefe369",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1653
+            },
+            "distance": 0.048299520029449886
+          },
+          {
+            "file_id": 13,
+            "path": "759537.obj",
+            "source_digest": "15d86c9b324c45737dad36463ee26e5029dd15c643e5404dcc0dc9047efe52b1",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 4221
+            },
+            "distance": 0.07669357624302398
+          },
+          {
+            "file_id": 1,
+            "path": "139840.obj",
+            "source_digest": "de80ce213038bd448f111525f60c6409a2970b3e709b7ff360bfad42581e38a4",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 2812
+            },
+            "distance": 0.11520736099522917
+          },
+          {
+            "file_id": 5,
+            "path": "368269.obj",
+            "source_digest": "a6c87eb3fb5d6268357fce24fd71044e869db7728ea0100d34e4436d9acd0096",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 388
+            },
+            "distance": 0.289508894098553
+          },
+          {
+            "file_id": 16,
+            "path": "975061.obj",
+            "source_digest": "714c8cb34055c6b8f906237e49b55caabcc5dfd140d98bb971e01e0385749a1a",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 3181
+            },
+            "distance": 0.32341901607877177
+          }
+        ]
+      },
+      {
+        "query": "441494.obj",
+        "query_ms": 0.00583300061407499,
+        "results": [
+          {
+            "file_id": 11,
+            "path": "679309.obj",
+            "source_digest": "815bd8f29843e4a2408f25e519a2fc8485f1bd702034ffcab76a21ddf8be2f57",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 14939
+            },
+            "distance": 0.08593606413517127
+          },
+          {
+            "file_id": 9,
+            "path": "636779.obj",
+            "source_digest": "7d2e7d9cbf2a5e60a0d851e456febf96cd1f3402402683f0a488862fdda6c52e",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 9783
+            },
+            "distance": 0.10811961620161152
+          },
+          {
+            "file_id": 8,
+            "path": "621051.obj",
+            "source_digest": "b56936be2eafa5135652c0d5cea6ab7f328c363bca41cea15797b03a9e895a6d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 12222
+            },
+            "distance": 0.11641117759380805
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.5000535825149988
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.5323676878359774
+          }
+        ]
+      },
+      {
+        "query": "766203.obj",
+        "query_ms": 0.0072920011007227,
+        "results": [
+          {
+            "file_id": 11,
+            "path": "679309.obj",
+            "source_digest": "815bd8f29843e4a2408f25e519a2fc8485f1bd702034ffcab76a21ddf8be2f57",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 14939
+            },
+            "distance": 0.04683359500425978
+          },
+          {
+            "file_id": 8,
+            "path": "621051.obj",
+            "source_digest": "b56936be2eafa5135652c0d5cea6ab7f328c363bca41cea15797b03a9e895a6d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 12222
+            },
+            "distance": 0.06460147211488261
+          },
+          {
+            "file_id": 9,
+            "path": "636779.obj",
+            "source_digest": "7d2e7d9cbf2a5e60a0d851e456febf96cd1f3402402683f0a488862fdda6c52e",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 9783
+            },
+            "distance": 0.11891150029432218
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.470659775443359
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.48808576863123426
+          }
+        ]
+      },
+      {
+        "query": "354842.obj",
+        "query_ms": 0.005540998245123774,
+        "results": [
+          {
+            "file_id": 8,
+            "path": "621051.obj",
+            "source_digest": "b56936be2eafa5135652c0d5cea6ab7f328c363bca41cea15797b03a9e895a6d",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 12222
+            },
+            "distance": 0.1483111473910631
+          },
+          {
+            "file_id": 11,
+            "path": "679309.obj",
+            "source_digest": "815bd8f29843e4a2408f25e519a2fc8485f1bd702034ffcab76a21ddf8be2f57",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 14939
+            },
+            "distance": 0.19069932297367753
+          },
+          {
+            "file_id": 9,
+            "path": "636779.obj",
+            "source_digest": "7d2e7d9cbf2a5e60a0d851e456febf96cd1f3402402683f0a488862fdda6c52e",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 9783
+            },
+            "distance": 0.19162719633270242
+          },
+          {
+            "file_id": 4,
+            "path": "273749.obj",
+            "source_digest": "f273802b93ed4e053e3207cbab0af6732bee439147bb72b7b6fd6748bb694ffd",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1417
+            },
+            "distance": 0.44346477135568707
+          },
+          {
+            "file_id": 12,
+            "path": "739597.obj",
+            "source_digest": "87467110f65192b86c9d9fc608e427daab617e4129214e378cee03b792de3b73",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 1885
+            },
+            "distance": 0.4627720764502997
+          }
+        ]
+      }
+    ]
+  },
+  "negative_checks": {
+    "invalid_query_exit": 1,
+    "material_directive_query_exit": 1,
+    "truncated_archive_exit": 1,
+    "too_many_queries_exit": 2,
+    "symlink_query_exit": 1,
+    "malformed_and_oversized_mesh_coverage": {
+      "candidates": 4,
+      "indexed": 1,
+      "invalid": 2,
+      "limited": 1,
+      "original_bytes_read": 5632
+    }
+  }
+}

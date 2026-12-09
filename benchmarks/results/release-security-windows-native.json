@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "status": "validated",
+  "return_sha256": "34540160124faa23c7871fe30505fad5b37a9f72d8d774d293afedaa1914b7a8",
+  "kit_sha256": "21d3800aa12e9585b1af2e7adc0d19239aa5df1811993e733286d97e3e04a8f2",
+  "macos_cli_sha256": "c40ed6aa4836ba2c5f63d0ab85815db7a3cd32d72a881730bd6e46d0afc6add8",
+  "windows_receipt_sha256": "db087917c38999e1ca72e1a97f1f6d2b83a296ee678b0b90b724bb664a568e67",
+  "artifacts_sha256": {
+    "receipt.json": "db087917c38999e1ca72e1a97f1f6d2b83a296ee678b0b90b724bb664a568e67",
+    "run.log": "e09e941a5af8c96ef018fb9396212441e78d9eed99583c0f89aa4b6669ea67af"
+  },
+  "windows_native_receipt": {
+    "schema_version": 1,
+    "job": "windows-release-security-native",
+    "status": "passed",
+    "checks": [
+      "baseline-access",
+      "active-sharing",
+      "concurrent-search",
+      "handle-release",
+      "preflight-query-limit",
+      "preflight-filter-policy",
+      "read-only-artifacts"
+    ],
+    "manifest_sha256": "48a57c64e3ab133e8d25d1133cd29aaf834724a1bf6c9d9944b1bdf04f310774",
+    "binaries": {
+      "aiarc.exe": "cb675d6dbdd45d48800d1ed8db819c89adc556c75f2bf83bc2164f6a4ad26056"
+    },
+    "fixtures": {
+      "macos.sealed.aiarc": "39d895a8fef9360f7c9661738fb60d21efeb20addcaf6316f5f6257992a8c8f8",
+      "macos-reference.json": "deb5ab329180759996c309a995cc6111c0e53e2c88feeb8a2230af305890ac0f"
+    },
+    "environment": {
+      "system": "Windows",
+      "machine": "AMD64",
+      "bits": 64,
+      "version": "10.0.22631",
+      "python": "3.13.17",
+      "process_machine": "0x0000",
+      "native_machine": "0x8664",
+      "wine": false,
+      "filesystem": "NTFS",
+      "drive_type": 3,
+      "expected_address_local": true
+    },
+    "sharing": {
+      "baseline": {
+        "read": 0,
+        "write": 0,
+        "delete": 0
+      },
+      "active": {
+        "read": 0,
+        "write": 32,
+        "delete": 32
+      },
+      "concurrent_match": true,
+      "holder_match": true,
+      "released": {
+        "read": 0,
+        "write": 0,
+        "delete": 0
+      },
+      "preexisting": {
+        "write": 5,
+        "delete": 5
+      }
+    },
+    "queries": {
+      "english": {
+        "schema_version": 1,
+        "mode": "fulltext",
+        "route": [
+          "fts5_unicode61"
+        ],
+        "index_status": "ready",
+        "vector_status": "missing",
+        "coverage": {
+          "known": true,
+          "total_files": 3,
+          "selected": 3,
+          "indexed": 3,
+          "unsupported": 0,
+          "failed": 0,
+          "limited": 0,
+          "excluded": 0,
+          "segments": 119,
+          "vector_rows": 0
+        },
+        "results": [
+          {
+            "file_id": 2,
+            "path": "docs/galaxy.md",
+            "source_digest": "ac379f00707d60cfcca2af9022775978e1d7aa1a23ea14fbdefeb08d6054f3ca",
+            "segment_id": "seg-2-0",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 52
+            },
+            "extractor": {
+              "id": "markdown",
+              "version": "1"
+            },
+            "model": null,
+            "is_derived": true,
+            "truncated": false,
+            "text": "# Deep sky\nThe telescope detected a distant galaxy.\n"
+          }
+        ],
+        "scope": {
+          "prefix": null,
+          "extension": null,
+          "min_size": null,
+          "max_size": null
+        },
+        "missing": [],
+        "truncated": false,
+        "top_k": 10,
+        "evidence_bytes": 351,
+        "estimated_tokens": 117,
+        "token_estimate_method": "heuristic: ceil(serialized evidence UTF-8 bytes / 3), no model tokenizer"
+      },
+      "japanese": {
+        "schema_version": 1,
+        "mode": "fulltext",
+        "route": [
+          "fts5_trigram"
+        ],
+        "index_status": "ready",
+        "vector_status": "missing",
+        "coverage": {
+          "known": true,
+          "total_files": 3,
+          "selected": 3,
+          "indexed": 3,
+          "unsupported": 0,
+          "failed": 0,
+          "limited": 0,
+          "excluded": 0,
+          "segments": 119,
+          "vector_rows": 0
+        },
+        "results": [
+          {
+            "file_id": 4,
+            "path": "docs/銀河観測.json",
+            "source_digest": "cba95deaf6555e20941059d7615de43b1f3282bea2c48039da0fb0abce345b4d",
+            "segment_id": "seg-4-0",
+            "locator": {
+              "type": "byte_range",
+              "start": 0,
+              "end": 62
+            },
+            "extractor": {
+              "id": "json-text",
+              "version": "1"
+            },
+            "model": null,
+            "is_derived": true,
+            "truncated": false,
+            "text": "{\"記録\":\"春の銀河観測で望遠鏡を調整した。\"}\n"
+          }
+        ],
+        "scope": {
+          "prefix": null,
+          "extension": null,
+          "min_size": null,
+          "max_size": null
+        },
+        "missing": [],
+        "truncated": false,
+        "top_k": 10,
+        "evidence_bytes": 373,
+        "estimated_tokens": 125,
+        "token_estimate_method": "heuristic: ceil(serialized evidence UTF-8 bytes / 3), no model tokenizer"
+      }
+    },
+    "preflight": {
+      "query-limit": {
+        "exit_code": 6,
+        "stdout_bytes": 0,
+        "stdin_open": true,
+        "diagnostic": {
+          "error": {
+            "code": 6,
+            "message": "resource limit: query bytes or top_k"
+          },
+          "schema_version": 1
+        }
+      },
+      "filter-policy": {
+        "exit_code": 7,
+        "stdout_bytes": 0,
+        "stdin_open": true,
+        "diagnostic": {
+          "error": {
+            "code": 7,
+            "message": "safety policy: invalid search filter"
+          },
+          "schema_version": 1
+        }
+      }
+    },
+    "inputs_unchanged": true,
+    "finished_utc": "2026-12-08T16:14:50.413457+00:00"
+  },
+  "macos_reference_replay": {
+    "matches_macos_search": 2,
+    "locators_match_original_bytes": 2,
+    "invalid_requests_rejected_while_stdin_open": 2
+  },
+  "local_regression": {
+    "fmt_exit_code": 0,
+    "clippy_exit_code": 0,
+    "test_exit_code": 0,
+    "release_build_exit_code": 0,
+    "core_test_passed": 61,
+    "core_test_failed": 0,
+    "core_test_ignored": 1
+  },
+  "rdp_test_folder_redirection_removed": true
+}

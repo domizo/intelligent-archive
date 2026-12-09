@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "upstream_version": "mkdwarfs (v0.15.10 [2026-11-14])",
+  "probe_sha256": "cdb0245f4daa7b097ab2c22782b933432cb3d89133ab7f6dc6d04cf48fdae952",
+  "upstream_binary_sha256": {
+    "mkdwarfs": "649d5003f746e2670b75ff5c68106cd05f5694370f6055378c62757a85209745",
+    "dwarfsck": "ac9ab9d18210442afb4657bdabd4f35c7a72ea7e3d34aed11165d4f135ad9289"
+  },
+  "archive_sha256": "9be967ee6bab8ba6725b78460ed13a38d854100b918af355b6865e8060434926",
+  "archive_bytes": 1576425,
+  "source_manifest_sha256": "ae33937849f6a37eb4946a878815d14b157bce454df6b0e95dcc0bbcc8bb84bb",
+  "source_manifest": {
+    "schema_version": 1,
+    "timestamp": 946684800,
+    "entries": [
+      {
+        "path": "--名前のあるファイル.txt",
+        "type": "file",
+        "size": 34,
+        "sha256": "5ec7f72a379c61a1f725e35c6408896222f1bdfccaa53c6d915beca0c4f11f28"
+      },
+      {
+        "path": "00-large.bin",
+        "type": "file",
+        "size": 1573181,
+        "sha256": "184d69af2096a00fc140b94b8443fbca435026576c2147381d741e3bd8184b88"
+      },
+      {
+        "path": "duplicate.txt",
+        "type": "file",
+        "size": 82620,
+        "sha256": "6b0aac68816ecdc994f6d2e8e405bb2433c3c5d9e96d7adddb3a2c8ced4cfb96"
+      },
+      {
+        "path": "空のフォルダー",
+        "type": "directory",
+        "size": 0,
+        "sha256": null
+      },
+      {
+        "path": "資料",
+        "type": "directory",
+        "size": 0,
+        "sha256": null
+      },
+      {
+        "path": "資料/設計 メモ",
+        "type": "directory",
+        "size": 0,
+        "sha256": null
+      },
+      {
+        "path": "資料/設計 メモ/反復.txt",
+        "type": "file",
+        "size": 82620,
+        "sha256": "6b0aac68816ecdc994f6d2e8e405bb2433c3c5d9e96d7adddb3a2c8ced4cfb96"
+      },
+      {
+        "path": "資料/設計 メモ/相互運用.txt",
+        "type": "file",
+        "size": 51,
+        "sha256": "a2ab7c1285b678831e57e6421dec164ce4c20ef1fd96c49467c46db3d67fbafc"
+      },
+      {
+        "path": "資料/設計 メモ/空.txt",
+        "type": "file",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "entries_verified": 9,
+  "files_verified": 6,
+  "block_bytes": 65536,
+  "ranges": [
+    {
+      "offset": 0,
+      "length": 29,
+      "bytes": 29,
+      "wall_ms_including_spawn": 38.503291
+    },
+    {
+      "offset": 65517,
+      "length": 57,
+      "bytes": 57,
+      "wall_ms_including_spawn": 37.797292
+    },
+    {
+      "offset": 327753,
+      "length": 17001,
+      "bytes": 17001,
+      "wall_ms_including_spawn": 37.417459
+    },
+    {
+      "offset": 1573156,
+      "length": 25,
+      "bytes": 25,
+      "wall_ms_including_spawn": 38.248084
+    },
+    {
+      "offset": 1573181,
+      "length": 0,
+      "bytes": 0,
+      "wall_ms_including_spawn": 36.860375
+    }
+  ],
+  "rejections": {
+    "empty_or_truncated_image": 1,
+    "wrong_magic": 1,
+    "symbolic_image": 1,
+    "pipe_image": 1,
+    "directory_image": 1,
+    "image_capacity": 1,
+    "missing": 1,
+    "directory": 1,
+    "absolute_path": 1,
+    "parent_path": 1,
+    "negative_offset": 1,
+    "negative_length": 1,
+    "offset_arithmetic_overflow": 1,
+    "range_past_eof": 1
+  },
+  "range_limit": {
+    "source_bytes": 16777217,
+    "maximum_allowed_bytes": 16777216,
+    "over_limit_in_bounds_exit": 1
+  },
+  "data_corruption": {
+    "damaged_stored_offset": 82761,
+    "disjoint_read_matched": true,
+    "read_exit": 1,
+    "verify_exit": 1,
+    "upstream_verify_exit": 1
+  },
+  "special_entries": {
+    "symlink": {
+      "kind": "unsupported",
+      "read_exit": 1
+    },
+    "fifo": {
+      "kind": "unsupported",
+      "read_exit": 1
+    },
+    "hardlink": {
+      "same_inode": true,
+      "verified_range_bytes": 32
+    }
+  },
+  "source_and_archive_unchanged": true
+}

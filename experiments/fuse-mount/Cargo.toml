@@ -1,0 +1,13 @@
+[workspace]
+
+[package]
+name = "aiarc-mount"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[target.'cfg(target_os = "linux")'.dependencies]
+aiarc-core = { path = "../../crates/aiarc-core", default-features = false }
+fuser = { version = "=0.18.0", default-features = false }
+rustix = { version = "1", features = ["fs", "process"] }

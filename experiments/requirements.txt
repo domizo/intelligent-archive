@@ -1,0 +1,12 @@
+# Experiment-only environment, measured on CPython 3.10.
+apsw==3.54.0.0
+blake3==1.0.10
+fastcdc==1.7.0
+zstandard==0.25.0
+# Transitive wheel versions used for the measured CPython 3.10 runs.
+click==8.5.1
+click-default-group==1.2.4
+codetiming==1.4.0
+humanize==4.16.0
+py-cpuinfo==9.0.0
+typing-extensions==4.16.0

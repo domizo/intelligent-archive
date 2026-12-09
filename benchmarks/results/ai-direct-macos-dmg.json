@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-09",
+  "test_os": "macOS 26.6.2 arm64",
+  "app_version": "0.2.0",
+  "app_build": "4",
+  "app_identifier": "dev.domizo.intelligentarchive",
+  "dmg_sha256": "f3875c64673787386634ac2bd7d4bc566201b6674a81e1c01b5d5c4ef19b1882",
+  "dmg_bytes": 7007052,
+  "app_executable_sha256": "0e12a71a027d566317c60513179b2cb0be7543a64f787fc6c3f3f312117c8489",
+  "dmg_read_only": true,
+  "process_running_from_mounted_image": true,
+  "dmg_checksum_verified": true,
+  "same_developer_id_all_six_artifacts": true,
+  "app_sandbox_verified": true,
+  "quick_look_extensions": [
+    "dev.domizo.intelligentarchive.preview",
+    "dev.domizo.intelligentarchive.thumbnail"
+  ],
+  "included_setup_matches_markdown": true,
+  "bundled_cli_sha256": "c4b6e331761e87515fd69e30f9a2aa70d66b6b7f9aec5fa0888dbed9a805c6b4",
+  "fixture_sha256_unchanged": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+  "independent_original_range": {
+    "path": "docs/a.txt",
+    "start": 0,
+    "end": 6,
+    "text": "hello\n"
+  },
+  "local_model_sha256": "65d06d31a3977d553cb3af137b5c26b5f1e9297a6aaa29ae7caa98788cde53ab",
+  "component_build_path_checks": {
+    "executables_passed": 5,
+    "local_path_matches": 0
+  },
+  "signing": {
+    "identity_type": "Developer ID Application",
+    "hardened_runtime": true,
+    "secure_timestamp": false,
+    "notarization_submitted": false,
+    "github_published": false,
+    "distributed": false
+  },
+  "native_ui": {
+    "model": "gpt-oss-20b-MXFP4.gguf",
+    "default_model_ready": true,
+    "selected_model_via_open_panel": true,
+    "selected_model_ready": true,
+    "question_language": "ja",
+    "archive_profile": "basic 0.1",
+    "answer_contains": "hello",
+    "visible_original": {
+      "path": "docs/a.txt",
+      "start": 0,
+      "end": 6
+    }
+  },
+  "regression": {
+    "default": {
+      "passed": 79,
+      "failed": 0,
+      "ignored": 1
+    },
+    "all_features": {
+      "passed": 81,
+      "failed": 0,
+      "ignored": 1
+    },
+    "bundled_cli_mcp_refusals": 27,
+    "worker_setup_cases_passed": 6
+  }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src data:; connect-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>Intelligent Archive Web Reader</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Intelligent Archive Web Reader</h1>
+      <p>選んだアーカイブをこのブラウザ内で読み取ります。</p>
+    </header>
+
+    <section class="panel archive" aria-label="アーカイブを開く">
+      <label for="archive-file">ローカルのアーカイブ</label>
+      <input type="file" id="archive-file" accept=".aiarc">
+      <p id="status" role="status">.aiarc ファイルを選んでください。</p>
+    </section>
+
+    <div id="archive-content" hidden>
+      <section class="panel overview" aria-labelledby="archive-name">
+        <h2 id="archive-name"></h2>
+        <dl id="overview"></dl>
+        <div class="actions" aria-label="整合性検証">
+          <button id="verify-structure" type="button">構造検証の結果</button>
+          <button id="verify-full" type="button">全件を検証</button>
+        </div>
+      </section>
+
+      <div class="workspace">
+        <section class="panel" aria-labelledby="entry-heading">
+          <h2 id="entry-heading">ファイル一覧</h2>
+          <div class="table-region" tabindex="0" aria-label="アーカイブの項目">
+            <table>
+              <thead>
+                <tr><th scope="col">パス</th><th scope="col">原本バイト数</th></tr>
+              </thead>
+              <tbody id="entries"></tbody>
+            </table>
+          </div>
+          <nav class="actions paging" aria-label="一覧ページの移動">
+            <button id="previous-page" type="button">前のページ</button>
+            <button id="next-page" type="button">次のページ</button>
+            <span id="page-info"></span>
+          </nav>
+        </section>
+
+        <section class="panel" aria-labelledby="range-heading">
+          <h2 id="range-heading">原本の部分読み込み</h2>
+          <p id="selected-path">一覧からファイルを選んでください。</p>
+          <form id="range-form">
+            <div class="fields">
+              <div>
+                <label for="range-offset">開始位置（0始まり）</label>
+                <input id="range-offset" type="number" min="0" max="9007199254740991" step="1" value="0" required>
+              </div>
+              <div>
+                <label for="range-length">長さ（バイト）</label>
+                <input id="range-length" type="number" min="0" max="1048576" step="1" value="0" required>
+              </div>
+            </div>
+            <button id="read-range" type="submit">指定した範囲を読む</button>
+          </form>
+          <div id="range-result" hidden>
+            <p id="range-size"></p>
+            <h3>UTF-8</h3>
+            <pre id="range-text" tabindex="0"></pre>
+            <h3>16進数</h3>
+            <pre id="range-hex" tabindex="0"></pre>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="io-heading">
+        <h2 id="io-heading">アーカイブへの読み込み</h2>
+        <p id="io-operation"></p>
+        <dl id="io-stats">
+          <div><dt>読み込み回数</dt><dd id="io-reads"></dd></div>
+          <div><dt>読み込んだバイト数</dt><dd id="io-bytes"></dd></div>
+          <div><dt>うち原本データ領域</dt><dd id="io-data-bytes"></dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

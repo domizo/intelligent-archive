@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "scope": "local filesystem transport for Basic 0.1 and Snapshot 0.2 generations",
+  "environment": {
+    "macos": "macOS 26.6.2 (25G83) arm64 / APFS",
+    "linux": "Debian 12.15 x86_64, LinuxKit 7.0.14, Docker Desktop, non-root, offline, no capabilities",
+    "rust": "1.100.1"
+  },
+  "macos": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+    "legacy_cli_sha256": "dbf5fa3dbd2a1fd3dcbf41a94fb649664f4c36957c3a01f584235c39800845f0",
+    "source_basic_sha256": [
+      "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+      "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+    ],
+    "first_push": {
+      "schema_version": 1,
+      "manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "previous_manifest": null,
+      "revision": 1,
+      "archive_bytes": 3148654,
+      "objects_written": 45,
+      "objects_reused": 0,
+      "bytes_written": 3150330
+    },
+    "incremental_push": {
+      "schema_version": 1,
+      "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+      "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "revision": 2,
+      "archive_bytes": 3181437,
+      "objects_written": 4,
+      "objects_reused": 42,
+      "bytes_written": 37311
+    },
+    "first_push_ms": 271.187666,
+    "incremental_push_ms": 50.074666,
+    "pulled": {
+      "prior_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+      "current_sha256": "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+    },
+    "source_archives_unchanged": true,
+    "rejected": {
+      "wrong_initial_condition": 7,
+      "stale_condition": 7,
+      "missing_manifest": 7,
+      "noncanonical_manifest": 7,
+      "missing_object": 5,
+      "corrupted_object": 3,
+      "symbolic_object": 7,
+      "corrupted_manifest": 3,
+      "corrupted_source": 3,
+      "existing_output": 7,
+      "existing_store": 7,
+      "symbolic_store": 7,
+      "symbolic_output": 7,
+      "malformed_manifest_valid_hash": 3
+    },
+    "races": {
+      "writer_exits": [
+        0,
+        7
+      ],
+      "reader_exits": [
+        0,
+        7
+      ],
+      "winner_manifest": "e6bfa549458f0e1ad6c0f6dc54cc2f89e5b2221a2c5046cbfe2ed4c88a2703c7",
+      "winner_basic_sha256": "239c5723e21d6d82f13cb6466263eea8536fb3d4060641d2785f6c62166b29bb"
+    },
+    "interruption": {
+      "tested": true,
+      "killed_before_commit": true,
+      "staged_objects_before_retry": 4,
+      "staged_manifest_rejected": true,
+      "uninterrupted_bytes_written": 37311,
+      "retry_bytes_written": 0,
+      "retry_verified": true
+    },
+    "snapshot_generation": {
+      "generation": 1,
+      "manifest": "e67d9e43a0f6796ad4803e0bf5b21840648fa68165e883ef6ad440519680afe6",
+      "basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb"
+    },
+    "formats": {
+      "dictionary_basic_sha256": "4d92a5cbb68d99a853617655f5345a8d622d32f49eb5465b9591989776058edc",
+      "protected_source_exit": 4
+    }
+  },
+  "linux": {
+    "schema_version": 1,
+    "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+    "cli_sha256": "81a4482e25f3eb89f7fcde9d49999a95350bf0dded189e91cf2e7b93b3aa2a07",
+    "legacy_cli_sha256": "c811277ff0664ffc0a8915ee4b192e1ea5b3179aed6aed3b8d18c08fd7ab083a",
+    "source_basic_sha256": [
+      "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+      "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+    ],
+    "first_push": {
+      "schema_version": 1,
+      "manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "previous_manifest": null,
+      "revision": 1,
+      "archive_bytes": 3148654,
+      "objects_written": 45,
+      "objects_reused": 0,
+      "bytes_written": 3150330
+    },
+    "incremental_push": {
+      "schema_version": 1,
+      "manifest": "c38d175919463673775a88adc76de86cdc489bd077f99eba94b08a50190b4c9f",
+      "previous_manifest": "1692511acaa7e740269ceadfd1595953f91ccc6d9d97377f3614d3b5d18a0168",
+      "revision": 2,
+      "archive_bytes": 3181437,
+      "objects_written": 4,
+      "objects_reused": 42,
+      "bytes_written": 37311
+    },
+    "first_push_ms": 59.879834,
+    "incremental_push_ms": 60.317459,
+    "pulled": {
+      "prior_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb",
+      "current_sha256": "a020d5f0e9152d85cb6a0b4d9df7cfa59492efa1aec37a1c67b9c1491533d803"
+    },
+    "source_archives_unchanged": true,
+    "rejected": {
+      "wrong_initial_condition": 7,
+      "stale_condition": 7,
+      "missing_manifest": 7,
+      "noncanonical_manifest": 7,
+      "missing_object": 5,
+      "corrupted_object": 3,
+      "symbolic_object": 7,
+      "corrupted_manifest": 3,
+      "corrupted_source": 3,
+      "existing_output": 7,
+      "existing_store": 7,
+      "symbolic_store": 7,
+      "symbolic_output": 7,
+      "malformed_manifest_valid_hash": 3
+    },
+    "races": {
+      "writer_exits": [
+        0,
+        7
+      ],
+      "reader_exits": [
+        0,
+        7
+      ],
+      "winner_manifest": "e6bfa549458f0e1ad6c0f6dc54cc2f89e5b2221a2c5046cbfe2ed4c88a2703c7",
+      "winner_basic_sha256": "239c5723e21d6d82f13cb6466263eea8536fb3d4060641d2785f6c62166b29bb"
+    },
+    "interruption": {
+      "tested": true,
+      "killed_before_commit": true,
+      "staged_objects_before_retry": 4,
+      "staged_manifest_rejected": true,
+      "uninterrupted_bytes_written": 37311,
+      "retry_bytes_written": 0,
+      "retry_verified": true
+    },
+    "snapshot_generation": {
+      "generation": 1,
+      "manifest": "e67d9e43a0f6796ad4803e0bf5b21840648fa68165e883ef6ad440519680afe6",
+      "basic_sha256": "b6575706057e5ba47a25aed20d45d46387e7b808c8283f11802e860cd48a3cdb"
+    },
+    "formats": {
+      "dictionary_basic_sha256": "4d92a5cbb68d99a853617655f5345a8d622d32f49eb5465b9591989776058edc",
+      "protected_source_exit": 4
+    }
+  },
+  "exchange": {
+    "schema_version": 1,
+    "macos_cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+    "macos_input": {
+      "cli_sha256": "f0e7cb9be5b4b43c9a3b0a634132d95324bfd0205205468f6fc54750b436a3fc",
+      "source": {
+        "bytes": 2099246,
+        "sha256": "5478fa7e3d375fb165c85f0a490ffec846c4f7664aa9ce71a1b1a6de8cb1ad03"
+      },
+      "initial_push": {
+        "schema_version": 1,
+        "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "previous_manifest": null,
+        "revision": 1,
+        "archive_bytes": 2099246,
+        "objects_written": 32,
+        "objects_reused": 0,
+        "bytes_written": 2100454
+      }
+    },
+    "linux_receipt": {
+      "cli_sha256": "81a4482e25f3eb89f7fcde9d49999a95350bf0dded189e91cf2e7b93b3aa2a07",
+      "workspace": "Linux",
+      "received_macos_source": {
+        "bytes": 2099246,
+        "sha256": "5478fa7e3d375fb165c85f0a490ffec846c4f7664aa9ce71a1b1a6de8cb1ad03"
+      },
+      "linux_source": {
+        "bytes": 2099253,
+        "sha256": "14448a49b0be86d843794f4b6f73cd2a65dc5dc00f789fe0e9b22ae31f899e41"
+      },
+      "received_macos_pull": {
+        "schema_version": 1,
+        "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 1,
+        "archive_bytes": 2099246
+      },
+      "linux_push": {
+        "schema_version": 1,
+        "manifest": "74ba4d333b286ea8c3944920cb60aa4e5f41f1ff7836607f51f8949dad8e2a46",
+        "previous_manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 2,
+        "archive_bytes": 2099253,
+        "objects_written": 4,
+        "objects_reused": 28,
+        "bytes_written": 3245
+      },
+      "historical_pull": {
+        "schema_version": 1,
+        "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+        "revision": 1,
+        "archive_bytes": 2099246
+      },
+      "current_pull": {
+        "schema_version": 1,
+        "manifest": "74ba4d333b286ea8c3944920cb60aa4e5f41f1ff7836607f51f8949dad8e2a46",
+        "revision": 2,
+        "archive_bytes": 2099253
+      }
+    },
+    "macos_current_pull": {
+      "schema_version": 1,
+      "manifest": "74ba4d333b286ea8c3944920cb60aa4e5f41f1ff7836607f51f8949dad8e2a46",
+      "revision": 2,
+      "archive_bytes": 2099253
+    },
+    "macos_historical_pull": {
+      "schema_version": 1,
+      "manifest": "48d9faa3a1ec5e3db65e33875f41e3bd62061e90c8d70e446cbadaf22c61241d",
+      "revision": 1,
+      "archive_bytes": 2099246
+    },
+    "same_manifest_and_delta_on_both_os": true
+  },
+  "write_accounting": "New immutable objects, including the manifest and excluding the mutable HEAD and temporary-file writes",
+  "incremental_baseline": "Full byte length of the updated Basic archive",
+  "incremental_reduction_pct": 98.82722807335176,
+  "test_results": {
+    "macos_default": {
+      "passed": 61,
+      "failed": 0,
+      "ignored": 1
+    },
+    "macos_no_default_features": {
+      "passed": 59,
+      "failed": 0,
+      "ignored": 1
+    },
+    "macos_all_features": {
+      "passed": 62,
+      "failed": 0,
+      "ignored": 1
+    },
+    "linux_default": {
+      "passed": 59,
+      "failed": 0,
+      "ignored": 1
+    }
+  },
+  "checks": {
+    "macos_fmt": "passed",
+    "macos_clippy_default": "passed",
+    "macos_clippy_all_features": "passed",
+    "macos_release_build": "passed",
+    "linux_release_build": "passed",
+    "windows_x64_cross_build": {
+      "host": "macOS arm64",
+      "toolchain": "Rust 1.100.1, LLVM-MinGW 20261202 UCRT",
+      "command": "cargo build --locked --offline --release -p aiarc-cli --target x86_64-pc-windows-gnullvm",
+      "exit_code": 0,
+      "artifact": "target/x86_64-pc-windows-gnullvm/release/aiarc.exe",
+      "file": "PE32+ executable (console) x86-64, for MS Windows",
+      "bytes": 3418112,
+      "sha256": "2a6b8dfe3a84332eb933c3f366773575738f9ea5e667efb7b960684d58dfcc9a",
+      "native_runtime_tested": false
+    },
+    "offline_cargo_audit": {
+      "dependencies": 312,
+      "vulnerabilities": 0,
+      "warnings": {}
+    }
+  },
+  "source_sha256": {
+    "crates/aiarc-core/src/lib.rs": "9423291b0df28447b42b00d220d7c7242de4ef657c146a29ea8ddaa13627dd02",
+    "crates/aiarc-core/src/sync.rs": "cf470cab90de744f24dec10f0f8a326125f4a30ea26faf89f5a2b4fc958bab1e",
+    "crates/aiarc-core/src/sync_store.rs": "26b1534c5428ac9e2b6edcd8fb503cf673f4589449d3e5bcdf139c84259f29d7",
+    "crates/aiarc-cli/src/main.rs": "22cd986930db9b5896ca7289f4fc65454d73e634bcd96929530325043a0b9ed0",
+    "crates/aiarc-cli/src/sync.rs": "8b87d0f39a2f84769680c1bfefec0ca6d3e623d00f868ccaea075014efce5f12",
+    "tests/phase5/delta_sync.py": "ff29e6a6f294722c1d0234d21fb239b30c3b176b591642fc1e4944158998bac0",
+    "tests/phase5/compaction.py": "fb84aa301b9193c498b6e2f8fd43b51077f86f7f5eec4b962f437c0baec04c3c",
+    "spec/delta-sync-local.md": "c7b9202d39eee5ba6ec796cc0ffec683a398957126e55a88154f2b4bcf4b6212",
+    "Cargo.lock": "b8f4a24a51a94e719c0e0ba6a07f5c6d0524a4cb790e7ceba63e43f1fd2fdc3a"
+  }
+}

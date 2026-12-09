@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-09",
+  "rust": "1.100.1",
+  "rmcp": "3.12.1",
+  "macos_release_cli_sha256": "66f0b7a07ea13ce5b15453b30407a795001aec9a7678eb87b3c82df0fc4e1fb6",
+  "windows_cross_cli_sha256": "d3dbf06249ff12e04dd444fa3090f107971dc9288b238fc22902eeab1a926e0d",
+  "cargo_lock_sha256": "e9ee86293bf579b4533d20652e9a61bbfb8bbee6463e6037c41a47f9ccf34d65",
+  "fuzz_lock_sha256": "3341487cfc4199f544c8b67001f030ec2d90ed3d006921d217f759d98b048c07",
+  "golden_basic_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+  "addendum_sha256": "43e93872d9b427115aa688437f0e229a5c05a7f6ccb48e9cd215ade3c8c4d6c6",
+  "macos": {
+    "baseline": {
+      "passed": 67,
+      "failed": 0,
+      "ignored": 1
+    },
+    "default": {
+      "passed": 79,
+      "failed": 0,
+      "ignored": 1
+    },
+    "all_features": {
+      "passed": 81,
+      "failed": 0,
+      "ignored": 1
+    },
+    "no_default": {
+      "passed": 77,
+      "failed": 0,
+      "ignored": 1
+    },
+    "fmt_exit": 0,
+    "clippy_default_exit": 0,
+    "clippy_all_features_exit": 0,
+    "workspace_release_exit": 0,
+    "tls_standalone": {
+      "default_cli_rejected_untrusted_certificate": true,
+      "untrusted_http_requests": 0,
+      "test_ca_validated": true,
+      "https_ranges": [
+        [
+          "bytes=0-0",
+          null
+        ],
+        [
+          "bytes=6-8",
+          "\"tls-fixture\""
+        ]
+      ],
+      "response_bytes": 4,
+      "tls_library_of_test_origin": "OpenSSL 3.5.10 1 Dec 2026"
+    },
+    "existing_protected_search": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "invalid_arguments_rejected_before_unlock": 2,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    },
+    "finder_model_regressions": "6 Finder samples, 48 Quick Look snapshots and 16 app model checks passed.",
+    "legacy_writer_faults": [
+      "file-size-limit: child 5, no published output, sentinel intact",
+      "modify-open-file: child 7, no published output, sentinel intact",
+      "interrupt: child -15, no published output, sentinel intact"
+    ],
+    "interrupt": {
+      "platform": "Darwin",
+      "signal": "SIGXFSZ",
+      "child_file_limit_bytes": 4096,
+      "partial_entries": 0,
+      "archive_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+      "retry_sidecar_bytes": 49224,
+      "existing_index_unchanged": true
+    },
+    "json_schema": {
+      "schema_dialect": "2020-12",
+      "tool_input_schemas": 11,
+      "real_results_validated": 5,
+      "schema_and_server_rejections": 5
+    },
+    "mcp_rejections": 27,
+    "mcp_properties": {
+      "seed": 20261209,
+      "range_cases": 64,
+      "mutated_cursor_cases": 64,
+      "unknown_argument_cases": 64,
+      "cross_scope_rejections": 2
+    }
+  },
+  "linux": {
+    "environment": "Debian Bookworm x86_64, local Docker, --network none",
+    "all_features": {
+      "passed": 77,
+      "failed": 0,
+      "ignored": 1
+    },
+    "mcp_rejections": 27,
+    "maximum_frame_bytes": 350809,
+    "properties": {
+      "seed": 20261209,
+      "range_cases": 64,
+      "mutated_cursor_cases": 64,
+      "unknown_argument_cases": 64,
+      "cross_scope_rejections": 2
+    },
+    "interrupt": {
+      "platform": "Linux",
+      "signal": "SIGXFSZ",
+      "child_file_limit_bytes": 4096,
+      "partial_entries": 0,
+      "archive_sha256": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+      "retry_sidecar_bytes": 49224,
+      "existing_index_unchanged": true
+    }
+  },
+  "windows": {
+    "wine": {
+      "runtime": "Wine on macOS, cross-compiled Windows x64 CLI",
+      "direct_sdk_passed": 2,
+      "direct_search_passed": 3,
+      "direct_search_refused_private_acl": 2,
+      "sidecar_bytes_published": 0
+    },
+    "native": {
+      "runtime": {
+        "os": "Windows",
+        "architecture": "native AMD64",
+        "fixed_volume": true,
+        "filesystem": "NTFS"
+      },
+      "result_zip": "docs/evidence/ai-direct-ntfs-2026-12-09.zip",
+      "result_zip_sha256": "e4f5bf9e713a7f17f6af30c96b49dc3c387b8537c6ee6082c4df4d3667a51e5e",
+      "kit_sha256": "94a776a813352d18bae46a6257471ff4fe8ac0fd566ad5b4777b27136e82592a",
+      "sha256": {
+        "aiarc.exe": "d3dbf06249ff12e04dd444fa3090f107971dc9288b238fc22902eeab1a926e0d",
+        "access.exe": "9f006396dcf7e9d31fe0c5f522132c56d5393a416e32aafe8964d6b76bca785b",
+        "direct_search.exe": "2fea8549e8d3db702da47629aef24a2ffdac119b852d2885c5a45b52e2e739d1",
+        "basic-0.1.aiarc": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+        "intelligence-1.aiarc": "b3141344a6483640adcee1d945b6e280ffdf7ff10743cfe2ba92e0c846ce311d"
+      },
+      "suites": {
+        "access": {
+          "exit_code": 0,
+          "passed": 2,
+          "required_cases_passed": true
+        },
+        "direct_search": {
+          "exit_code": 0,
+          "passed": 5,
+          "required_cases_passed": true
+        }
+      },
+      "mcp": {
+        "input_sha256": {
+          "golden.aiarc": "1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf",
+          "indexed.aiarc": "b3141344a6483640adcee1d945b6e280ffdf7ff10743cfe2ba92e0c846ce311d",
+          "writer basic.aiarc": "d06249b33e87d3a2b9c0712a87b5ebaa3e2cebba4b44454ff1a77dca490d0406"
+        },
+        "literal_matches": {
+          "署名": {
+            "path": "src/auth.py",
+            "locator": {
+              "end": 6,
+              "start": 0,
+              "type": "byte_range"
+            },
+            "digest": "477c00aa236192e92eafa66c42809e2ef0d417ca5d29443886d30ab623a7f0d5"
+          },
+          "authenticate": {
+            "path": "src/auth.py",
+            "locator": {
+              "end": 51,
+              "start": 39,
+              "type": "byte_range"
+            },
+            "digest": "477c00aa236192e92eafa66c42809e2ef0d417ca5d29443886d30ab623a7f0d5"
+          }
+        },
+        "bootstrap_io": {
+          "bytes": 0,
+          "cache_hits": 0,
+          "calls": 0,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        },
+        "warm_fulltext_io": {
+          "bytes": 0,
+          "cache_hits": 0,
+          "calls": 0,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        },
+        "maximum_frame_bytes": 3335,
+        "local_index": {
+          "status": "verified",
+          "index_bytes": 49224
+        },
+        "archive_bytes_unchanged": true,
+        "extra_outputs": 0,
+        "old_basic_matches": true
+      },
+      "return_checks": {
+        "manifest_and_local_binaries_matched": true,
+        "fixed_fixtures_matched": true,
+        "macos_reference_path_offsets_and_source_digest_matched": true
+      }
+    }
+  },
+  "fuzz": {
+    "parse_archive": {
+      "runs": 806473,
+      "seconds": 26,
+      "exit": 0
+    },
+    "parse_intelligence": {
+      "runs": 703974,
+      "seconds": 26,
+      "exit": 0
+    },
+    "direct_request": {
+      "runs": 655263,
+      "seconds": 31,
+      "exit": 0
+    }
+  },
+  "dependency_audit": {
+    "local_advisories": 1627,
+    "workspace_packages": 312,
+    "fuzz_packages": 87,
+    "matches": 0,
+    "deny_duplicate_version_warnings": 10,
+    "package_version_changes": 0
+  },
+  "feature_matrix": {
+    "basic_cli": true,
+    "intelligence_without_defaults": true,
+    "mcp_without_defaults": true,
+    "default_plus_mcp": true,
+    "mcp_implies_intelligence": true,
+    "ai_dependencies_in_basic_normal_tree": false
+  },
+  "distribution": "local verification only"
+}

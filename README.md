@@ -1,0 +1,103 @@
+# Intelligent Archive
+
+English · [Japanese](README.ja.md)
+
+Intelligent Archive puts files and directories into one lossless `.aiarc` archive. **Preview files, search with Codex or Claude, and read exact byte ranges without extracting the archive.** Search results can point back to the original file path and byte range.
+
+![A thin mint-green sheet sliding out of a layered dark-green archive case](docs/assets/readme/intelligent-archive-hero.webp)
+
+[Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide (Japanese)](docs/usage.md)
+
+> **In development.** The notarized macOS DMG candidate has passed Gatekeeper and installation checks on Apple Silicon. Public downloads are in preparation. [Development status (Japanese)](docs/status.md) · [DMG verification (Japanese)](docs/macos-app-distribution.md#%E3%83%93%E3%83%AB%E3%83%8927%E3%81%AE%E5%85%AC%E8%A8%BC%E3%81%A8gatekeeper%E6%A4%9C%E8%A8%BC)
+
+## What you can do
+
+- **Read just the bytes you need.** Listings come from metadata. A byte-range read processes the compressed chunks that overlap the requested range. You can also extract individual files.
+- **Find and preview files before extracting them.** Open an `.aiarc` in the macOS app and search by path, or press Space in Finder to browse it in Quick Look. Both display images, play and seek through videos, and show up to 64 KiB of supported plain text from existing Basic archives without writing the original files to disk. The app also lets you turn pages in supported PDFs.
+- **Trace search results back to the source.** Search by filename or scan the contents of selected files. The CLI and MCP can return the original bytes, and the macOS app shows the paths and byte ranges used in a local AI answer.
+
+## Codex and Claude access
+
+Use an existing Basic `.aiarc` as it is. The reader lists files from metadata and decompresses the chunks needed for a requested byte range. A scoped text search can scan selected files in an unindexed Basic archive. [How direct access works (Japanese)](spec/ai-access.md)
+
+Select **Connect to AI…**, the link icon in the toolbar of the macOS build with local AI. It is available from the welcome screen. For a source build on Apple Silicon, install Xcode, Rust, and Python 3, then run `./script/build_and_run.sh --build-local-ai`. Copy the resulting `target/macos/local-ai/Intelligent Archive Local AI.app` to `~/Applications/Intelligent Archive.app` and open it. This gives Codex a standard location for the bundled `aiarc` helper. [Full setup guide](docs/desktop-ai-setup.md)
+
+### Codex Desktop
+
+1. Select **Connect to AI… → Codex Desktop → Install Attachment Skill**.
+2. In a Codex Desktop chat running on **This computer**, drop in the `.aiarc` and ask Codex to search it. To select the skill explicitly, enter `$intelligent-archive`. [Attachment setup and verification](docs/desktop-ai-setup.md#read-an-attached-archive-in-codex-desktop)
+
+![The Codex Desktop tab shows the installed and bundled skill versions in Connect to AI](docs/assets/readme/macos-connect-codex-en.webp)
+
+For repeated access to one archive in a trusted local project, open it in Intelligent Archive. In the Codex tab, expand **Connect the Open Archive with MCP** and select **Copy Codex Setup**. [Codex MCP setup](docs/desktop-ai-setup.md#copy-a-setup-prompt-for-the-open-archive)
+
+### Claude Desktop
+
+1. Select **Connect to AI… → Claude Desktop → Open in Claude Desktop**. Approve **Install** in Claude.
+2. In the extension's **Archive (.aiarc)** setting, select one archive and save. Check for **Intelligent Archive** under **+ → Connectors** in the chat, then ask Claude to search. The local MCP extension reads only the selected archive. [Extension setup and verification](docs/desktop-ai-setup.md#install-the-claude-desktop-extension)
+
+![The Claude Desktop tab shows the extension version and Save Claude Extension in Connect to AI](docs/assets/readme/macos-connect-claude-en.webp)
+
+Claude's regular chat also read one small Basic test file attached directly. This route uploads the whole archive to Claude, and `.aiarc` is absent from Claude's published list of supported attachment formats. Cloud models may also receive excerpts fetched by the desktop integrations. [Claude attachment test](docs/desktop-ai-setup.md#direct-attachment-in-claude-desktop) · [Claude's published attachment formats](https://support.claude.com/en/articles/8241126-upload-files-to-claude)
+
+### Try a search and manage updates
+
+Attach the [sample Basic archive](fixtures/basic-0.1.aiarc) in Codex, or select it in the Claude extension. Ask the assistant to find `hello` under `docs/` and cite the source including its final newline. The expected answer is `docs/a.txt`, with the match at `[0, 5)` and the original six bytes at `[0, 6)`. The byte ranges start at zero and exclude the end.
+
+The integration panel compares **Installed** and **Bundled Version**. When it shows **Update Available**, choose **Update Attachment Skill** for Codex or **Update in Claude Desktop…** for Claude. After approving the update in Claude, select **Check Again** in Intelligent Archive to see the installed version. The update test preserved existing settings for both integrations. [Update instructions and results](docs/desktop-ai-setup.md#check-and-update-ai-integrations)
+
+## Quick start
+
+Install Rust and a C compiler, then run these commands from the repository root on macOS or Linux. The sample Basic archive works without an AI model or a search index. [Build prerequisites and Windows executable (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+
+```sh
+cargo build --release --locked -p aiarc-cli
+
+./target/release/aiarc list fixtures/basic-0.1.aiarc
+./target/release/aiarc read fixtures/basic-0.1.aiarc --path docs/a.txt --offset 0 --length 6
+./target/release/aiarc verify fixtures/basic-0.1.aiarc --full
+```
+
+The listing includes `docs/a.txt`. The `read` command writes six bytes to standard output, including the newline after `hello`. [Create, read, and extract your own archives (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+
+## macOS app and Finder
+
+On Apple Silicon, install Xcode and Rust, then run `./script/build_and_run.sh` to build and launch the app. Register the app and its bundled extensions with macOS to use Quick Look and the Finder compression action. [Build and registration (Japanese)](docs/phase2.md) · [Search and preview in the app (Japanese)](docs/phase2.md#%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A7%E6%A4%9C%E7%B4%A2%E3%81%A8%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC) · [Supported preview formats (Japanese)](docs/quick-look-media.md) · [Finder compression action (Japanese)](docs/phase5-finder-service.md)
+
+In build 25 or later, the default language is **English**. Press **Command–Comma (⌘,)** to open **Settings**, then use **Language** to switch between English and Japanese. Your choice is saved for future launches.
+
+![Preview Only shows Pavilion at Dawn from a Basic archive in the English macOS app](docs/assets/readme/macos-image-preview-en.webp)
+
+Select an archive in Finder and press **Space** to open Quick Look. Select an image from the list to preview it.
+
+![Finder Quick Look lists the files in Still Forms and previews Coastal Gallery in English](docs/assets/readme/macos-quick-look-en.webp)
+
+## Local AI and MCP
+
+In the macOS build with local AI enabled, open a Basic archive and select **Local AI**. The model runs on your Mac and the answer shows the original file paths and byte ranges it used. [Install the app and set up local AI](docs/macos-local-ai-setup.en.md)
+
+![Local AI answers a question about Still Forms and cites Notes/Exhibition.txt with original byte ranges](docs/assets/readme/macos-local-ai-en.webp)
+
+Other MCP clients can run the read-only server with an explicit list of allowed archives. [Manual MCP setup](docs/desktop-ai-setup.md#build-the-mcp-command-for-manual-setup) · [CLI search and indexing (Japanese)](docs/usage.md#ai%E7%94%A8%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%85%A8%E6%96%87%E6%A4%9C%E7%B4%A2mcp)
+
+## Supported platforms
+
+| Interface | What it supports |
+| --- | --- |
+| CLI | Create, list, read byte ranges, extract, and verify on macOS, Linux, and Windows. [Usage guide (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96) |
+| macOS app | Create and extract archives, search by path, and preview images, videos, text, and PDFs on Apple Silicon. Includes Finder integration and optional local AI search. [macOS guide (Japanese)](docs/phase2.md) · [Local AI guide (Japanese)](docs/macos-local-ai.md) |
+| Windows viewer | Browse archives in read-only mode and view stored previews on Windows x64. [Build and verification (Japanese)](docs/phase4-windows-viewer.md) |
+| Python SDK and Rust | Read and search archives from applications and scripts. [Python SDK (Japanese)](docs/usage.md#python-sdk) · [Rust Core architecture (Japanese)](docs/architecture.md) |
+| Web Reader | Experimental WebAssembly reader for listing, byte-range reads, and integrity checks in a browser. [Run and verify (Japanese)](docs/phase4-web-reader.md) |
+
+## Format and verification
+
+Basic stores regular files and directories. Preview adds image and text previews, and Intelligence can store derived search data. Dedicated CLI commands handle snapshots and encryption. The archive stores original file bytes and relative paths. The usage guide describes support for ACLs, extended attributes, and other metadata. [Format specification (Japanese)](spec/format-0.1.md) · [Stored data and limitations (Japanese)](docs/usage.md#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E9%A0%90%E3%81%91%E3%82%8B%E5%89%8D%E3%81%AB)
+
+On a roughly 1 GiB non-repeating synthetic dataset, listing files read **0 B of original file data**. On Apple M3 Max with APFS, a warm **64 KiB source read took 0.469 ms at p95** across 25 MCP calls. The initial read fetched 155,338 B across two chunks. [Benchmark setup and results (Japanese)](docs/ai-direct-access.md#%E6%80%A7%E8%83%BD)
+
+[Usage guide (Japanese)](docs/usage.md) · [Security and verification (Japanese)](docs/security.md) · [macOS build 27 source provenance (Japanese)](docs/source-provenance.md) · [Development specification (Japanese)](DEVELOPMENT_SPEC.md) · [Design decisions (Japanese)](docs/adr/)
+
+## License
+
+Intelligent Archive's own code is available under the MIT License. Third-party dependencies carry their own licenses, and the macOS distribution includes their notices. [MIT License](LICENSE)

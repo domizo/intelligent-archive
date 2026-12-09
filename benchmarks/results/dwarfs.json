@@ -1,0 +1,2076 @@
+{
+  "version": "mkdwarfs (v0.15.10 [2026-11-14])",
+  "binaries_sha256": {
+    "mkdwarfs": "649d5003f746e2670b75ff5c68106cd05f5694370f6055378c62757a85209745",
+    "dwarfsck": "ac9ab9d18210442afb4657bdabd4f35c7a72ea7e3d34aed11165d4f135ad9289",
+    "dwarfsextract": "f43f599839f549128ef1c889e5cc50b241e804f1bf6dc93b7677a2e98e1fc117"
+  },
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu": "arm64",
+  "seed": 77331,
+  "repeats": 5,
+  "datasets": {
+    "combined": {
+      "files": 270,
+      "dirs": 11,
+      "logical": 13633010,
+      "blake3": "2939e71a881de31d110ce6d57e8cc46cc05d727fdc193f9ba307a99cc6d021ab"
+    },
+    "B01": {
+      "files": 256,
+      "dirs": 1,
+      "logical": 73376,
+      "blake3": "59563ab785b56664bf97ba9cc45efafb2674a284aa4be3367ceef3dfbd2b3050"
+    },
+    "B02": {
+      "files": 2,
+      "dirs": 2,
+      "logical": 3735582,
+      "blake3": "c576a239d6d902111263fe94a5609d770faec2616edf8ed3b6297757dbc3709e"
+    },
+    "B03": {
+      "files": 2,
+      "dirs": 0,
+      "logical": 567967,
+      "blake3": "b2044203ec3cd10b74a8484b2807b57c950777dc3b1fcbea52e5f17eab0519d4"
+    },
+    "B04": {
+      "files": 2,
+      "dirs": 0,
+      "logical": 885910,
+      "blake3": "6503eda888d46deef285b0c728eb52c740c4161f60a04e8b701e66778c94f5fc"
+    },
+    "B05": {
+      "files": 3,
+      "dirs": 1,
+      "logical": 1030136,
+      "blake3": "7a58ed97c0f4ca243710b55ff93dfbfb773eec8b5443d1561a5a2bba7e8345c1"
+    },
+    "B06": {
+      "files": 5,
+      "dirs": 1,
+      "logical": 7340039,
+      "blake3": "6f72e46d00221996b26b90765133de1ef25c1df792c32de87db6784d7d2b4209"
+    }
+  },
+  "trials": [
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 3859035,
+      "wall_s": 2.01098525,
+      "cpu_s": 2.013891,
+      "peak_rss_bytes": 157630464
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 3859035,
+      "wall_s": 0.076352042,
+      "cpu_s": 0.068128,
+      "peak_rss_bytes": 11534336
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 3859035,
+      "wall_s": 0.062951375,
+      "cpu_s": 0.060839,
+      "peak_rss_bytes": 11534336
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 3859035,
+      "wall_s": 0.1370605,
+      "cpu_s": 0.099305,
+      "peak_rss_bytes": 19693568
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 3859035,
+      "wall_s": 1.698580042,
+      "cpu_s": 1.705986,
+      "peak_rss_bytes": 157532160
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 3859035,
+      "wall_s": 0.053591875,
+      "cpu_s": 0.051659,
+      "peak_rss_bytes": 11550720
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 3859035,
+      "wall_s": 0.055495875,
+      "cpu_s": 0.053745,
+      "peak_rss_bytes": 11517952
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 3859035,
+      "wall_s": 0.10340525,
+      "cpu_s": 0.09223799999999999,
+      "peak_rss_bytes": 19595264
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 3859035,
+      "wall_s": 2.428518583,
+      "cpu_s": 2.3556429999999997,
+      "peak_rss_bytes": 157908992
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 3859035,
+      "wall_s": 0.080764958,
+      "cpu_s": 0.065621,
+      "peak_rss_bytes": 11616256
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 3859035,
+      "wall_s": 0.07248575,
+      "cpu_s": 0.070282,
+      "peak_rss_bytes": 11534336
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 3859035,
+      "wall_s": 0.108924917,
+      "cpu_s": 0.108827,
+      "peak_rss_bytes": 19677184
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 3859035,
+      "wall_s": 2.835898292,
+      "cpu_s": 2.6792380000000002,
+      "peak_rss_bytes": 158056448
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 3859035,
+      "wall_s": 0.213075041,
+      "cpu_s": 0.14127,
+      "peak_rss_bytes": 11665408
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 3859035,
+      "wall_s": 0.131197708,
+      "cpu_s": 0.125931,
+      "peak_rss_bytes": 11517952
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 3859035,
+      "wall_s": 0.175894625,
+      "cpu_s": 0.174202,
+      "peak_rss_bytes": 19660800
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 3859035,
+      "wall_s": 1.695547708,
+      "cpu_s": 1.703944,
+      "peak_rss_bytes": 157581312
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 3859035,
+      "wall_s": 0.05299325,
+      "cpu_s": 0.051038,
+      "peak_rss_bytes": 11468800
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 3859035,
+      "wall_s": 0.054573334,
+      "cpu_s": 0.052617,
+      "peak_rss_bytes": 11534336
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 3859035,
+      "wall_s": 0.08302125,
+      "cpu_s": 0.082643,
+      "peak_rss_bytes": 19562496
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 4500,
+      "wall_s": 0.08747625,
+      "cpu_s": 0.09176599999999999,
+      "peak_rss_bytes": 14106624
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 4500,
+      "wall_s": 0.055296792,
+      "cpu_s": 0.05308,
+      "peak_rss_bytes": 7618560
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 4500,
+      "wall_s": 0.055958959,
+      "cpu_s": 0.053895,
+      "peak_rss_bytes": 7618560
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 4500,
+      "wall_s": 0.081884584,
+      "cpu_s": 0.08113,
+      "peak_rss_bytes": 9027584
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 4500,
+      "wall_s": 0.081617,
+      "cpu_s": 0.088167,
+      "peak_rss_bytes": 14106624
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 4500,
+      "wall_s": 0.051854333,
+      "cpu_s": 0.050004999999999994,
+      "peak_rss_bytes": 7700480
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 4500,
+      "wall_s": 0.051314875,
+      "cpu_s": 0.04943,
+      "peak_rss_bytes": 7618560
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 4500,
+      "wall_s": 0.094004125,
+      "cpu_s": 0.08294499999999999,
+      "peak_rss_bytes": 9027584
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 4500,
+      "wall_s": 0.080797125,
+      "cpu_s": 0.08664,
+      "peak_rss_bytes": 14073856
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 4500,
+      "wall_s": 0.050986917,
+      "cpu_s": 0.049130999999999994,
+      "peak_rss_bytes": 7651328
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 4500,
+      "wall_s": 0.050299875,
+      "cpu_s": 0.04844899999999999,
+      "peak_rss_bytes": 7651328
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 4500,
+      "wall_s": 0.084819334,
+      "cpu_s": 0.084159,
+      "peak_rss_bytes": 9076736
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 4500,
+      "wall_s": 0.097142333,
+      "cpu_s": 0.105594,
+      "peak_rss_bytes": 14090240
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 4500,
+      "wall_s": 0.063073917,
+      "cpu_s": 0.060870999999999995,
+      "peak_rss_bytes": 7651328
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 4500,
+      "wall_s": 0.067957625,
+      "cpu_s": 0.065521,
+      "peak_rss_bytes": 7733248
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 4500,
+      "wall_s": 0.127943167,
+      "cpu_s": 0.111872,
+      "peak_rss_bytes": 9043968
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 4500,
+      "wall_s": 0.107098167,
+      "cpu_s": 0.115147,
+      "peak_rss_bytes": 14090240
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 4500,
+      "wall_s": 0.062927542,
+      "cpu_s": 0.060645,
+      "peak_rss_bytes": 7667712
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 4500,
+      "wall_s": 0.058842875,
+      "cpu_s": 0.056736999999999996,
+      "peak_rss_bytes": 7585792
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 4500,
+      "wall_s": 0.089225083,
+      "cpu_s": 0.08852199999999999,
+      "peak_rss_bytes": 9142272
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 318594,
+      "wall_s": 0.368572625,
+      "cpu_s": 0.36683099999999996,
+      "peak_rss_bytes": 47841280
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 318594,
+      "wall_s": 0.086424,
+      "cpu_s": 0.08374799999999999,
+      "peak_rss_bytes": 8077312
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 318594,
+      "wall_s": 0.091414458,
+      "cpu_s": 0.088432,
+      "peak_rss_bytes": 8011776
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 318594,
+      "wall_s": 0.11016725,
+      "cpu_s": 0.107095,
+      "peak_rss_bytes": 8519680
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 318594,
+      "wall_s": 0.541290084,
+      "cpu_s": 0.538821,
+      "peak_rss_bytes": 47824896
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 318594,
+      "wall_s": 0.06657625,
+      "cpu_s": 0.064088,
+      "peak_rss_bytes": 7929856
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 318594,
+      "wall_s": 0.058060167,
+      "cpu_s": 0.056086,
+      "peak_rss_bytes": 7962624
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 318594,
+      "wall_s": 0.06228125,
+      "cpu_s": 0.060300999999999993,
+      "peak_rss_bytes": 8568832
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 318594,
+      "wall_s": 0.327702417,
+      "cpu_s": 0.325813,
+      "peak_rss_bytes": 47808512
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 318594,
+      "wall_s": 0.068658,
+      "cpu_s": 0.06623599999999999,
+      "peak_rss_bytes": 7897088
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 318594,
+      "wall_s": 0.071272334,
+      "cpu_s": 0.06897,
+      "peak_rss_bytes": 7929856
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 318594,
+      "wall_s": 0.078396834,
+      "cpu_s": 0.076301,
+      "peak_rss_bytes": 8470528
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 318594,
+      "wall_s": 0.466296167,
+      "cpu_s": 0.464734,
+      "peak_rss_bytes": 47939584
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 318594,
+      "wall_s": 0.060883375,
+      "cpu_s": 0.058686999999999996,
+      "peak_rss_bytes": 7995392
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 318594,
+      "wall_s": 0.054734042,
+      "cpu_s": 0.052821999999999994,
+      "peak_rss_bytes": 7979008
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 318594,
+      "wall_s": 0.057246875,
+      "cpu_s": 0.05510899999999999,
+      "peak_rss_bytes": 8552448
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 318594,
+      "wall_s": 0.412659875,
+      "cpu_s": 0.409586,
+      "peak_rss_bytes": 47808512
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 318594,
+      "wall_s": 0.126033417,
+      "cpu_s": 0.11555499999999999,
+      "peak_rss_bytes": 8126464
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 318594,
+      "wall_s": 0.253084916,
+      "cpu_s": 0.140981,
+      "peak_rss_bytes": 8093696
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 318594,
+      "wall_s": 0.139677041,
+      "cpu_s": 0.13262,
+      "peak_rss_bytes": 8552448
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 33437,
+      "wall_s": 1.064389792,
+      "cpu_s": 1.058441,
+      "peak_rss_bytes": 29491200
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 33437,
+      "wall_s": 0.09341475,
+      "cpu_s": 0.09002399999999999,
+      "peak_rss_bytes": 7749632
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 33437,
+      "wall_s": 0.073409292,
+      "cpu_s": 0.071001,
+      "peak_rss_bytes": 7602176
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 33437,
+      "wall_s": 0.060286625,
+      "cpu_s": 0.0583,
+      "peak_rss_bytes": 6914048
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 33437,
+      "wall_s": 0.665203666,
+      "cpu_s": 0.663941,
+      "peak_rss_bytes": 29523968
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 33437,
+      "wall_s": 0.071360375,
+      "cpu_s": 0.068806,
+      "peak_rss_bytes": 7716864
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 33437,
+      "wall_s": 0.068698333,
+      "cpu_s": 0.066381,
+      "peak_rss_bytes": 7651328
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 33437,
+      "wall_s": 0.072317916,
+      "cpu_s": 0.07006499999999999,
+      "peak_rss_bytes": 6815744
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 33437,
+      "wall_s": 0.957138125,
+      "cpu_s": 0.954487,
+      "peak_rss_bytes": 29458432
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 33437,
+      "wall_s": 0.076644625,
+      "cpu_s": 0.074143,
+      "peak_rss_bytes": 7667712
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 33437,
+      "wall_s": 0.06326875,
+      "cpu_s": 0.061225999999999996,
+      "peak_rss_bytes": 7684096
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 33437,
+      "wall_s": 0.056919958,
+      "cpu_s": 0.055216,
+      "peak_rss_bytes": 6832128
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 33437,
+      "wall_s": 0.73173725,
+      "cpu_s": 0.729442,
+      "peak_rss_bytes": 29392896
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 33437,
+      "wall_s": 0.101014458,
+      "cpu_s": 0.097991,
+      "peak_rss_bytes": 7667712
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 33437,
+      "wall_s": 0.101530541,
+      "cpu_s": 0.098419,
+      "peak_rss_bytes": 7667712
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 33437,
+      "wall_s": 0.121624917,
+      "cpu_s": 0.118788,
+      "peak_rss_bytes": 6897664
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 33437,
+      "wall_s": 0.763269334,
+      "cpu_s": 0.757003,
+      "peak_rss_bytes": 29409280
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 33437,
+      "wall_s": 0.0707265,
+      "cpu_s": 0.06848299999999999,
+      "peak_rss_bytes": 7684096
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 33437,
+      "wall_s": 0.07730375,
+      "cpu_s": 0.07483999999999999,
+      "peak_rss_bytes": 7684096
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 33437,
+      "wall_s": 0.093950416,
+      "cpu_s": 0.091536,
+      "peak_rss_bytes": 6815744
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 886691,
+      "wall_s": 0.179797417,
+      "cpu_s": 0.177405,
+      "peak_rss_bytes": 30408704
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 886691,
+      "wall_s": 0.09042575,
+      "cpu_s": 0.08684399999999999,
+      "peak_rss_bytes": 8503296
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 886691,
+      "wall_s": 0.083013958,
+      "cpu_s": 0.080172,
+      "peak_rss_bytes": 8503296
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 886691,
+      "wall_s": 0.079580291,
+      "cpu_s": 0.076968,
+      "peak_rss_bytes": 7176192
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 886691,
+      "wall_s": 0.138869459,
+      "cpu_s": 0.135466,
+      "peak_rss_bytes": 30588928
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 886691,
+      "wall_s": 0.067578542,
+      "cpu_s": 0.06518499999999999,
+      "peak_rss_bytes": 8470528
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 886691,
+      "wall_s": 0.058349833,
+      "cpu_s": 0.055972999999999995,
+      "peak_rss_bytes": 8470528
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 886691,
+      "wall_s": 0.05777325,
+      "cpu_s": 0.055735999999999994,
+      "peak_rss_bytes": 7045120
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 886691,
+      "wall_s": 0.100610167,
+      "cpu_s": 0.099036,
+      "peak_rss_bytes": 30392320
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 886691,
+      "wall_s": 0.066245958,
+      "cpu_s": 0.064131,
+      "peak_rss_bytes": 8486912
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 886691,
+      "wall_s": 0.080291459,
+      "cpu_s": 0.077885,
+      "peak_rss_bytes": 8486912
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 886691,
+      "wall_s": 0.099544583,
+      "cpu_s": 0.096774,
+      "peak_rss_bytes": 7045120
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 886691,
+      "wall_s": 0.163897833,
+      "cpu_s": 0.16177,
+      "peak_rss_bytes": 30343168
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 886691,
+      "wall_s": 0.071181375,
+      "cpu_s": 0.0688,
+      "peak_rss_bytes": 8503296
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 886691,
+      "wall_s": 0.061381333,
+      "cpu_s": 0.059321,
+      "peak_rss_bytes": 8519680
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 886691,
+      "wall_s": 0.065071875,
+      "cpu_s": 0.058253,
+      "peak_rss_bytes": 7045120
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 886691,
+      "wall_s": 0.110494375,
+      "cpu_s": 0.10857599999999999,
+      "peak_rss_bytes": 30408704
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 886691,
+      "wall_s": 0.057930166,
+      "cpu_s": 0.05572,
+      "peak_rss_bytes": 8503296
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 886691,
+      "wall_s": 0.057645042,
+      "cpu_s": 0.055597,
+      "peak_rss_bytes": 8486912
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 886691,
+      "wall_s": 0.060824666,
+      "cpu_s": 0.058677,
+      "peak_rss_bytes": 7061504
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 584836,
+      "wall_s": 0.696789208,
+      "cpu_s": 0.6914889999999999,
+      "peak_rss_bytes": 30572544
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 584836,
+      "wall_s": 0.059343,
+      "cpu_s": 0.05425,
+      "peak_rss_bytes": 8126464
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 584836,
+      "wall_s": 0.056113458,
+      "cpu_s": 0.054056999999999994,
+      "peak_rss_bytes": 8208384
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 584836,
+      "wall_s": 0.058233292,
+      "cpu_s": 0.056421,
+      "peak_rss_bytes": 7847936
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 584836,
+      "wall_s": 0.647897208,
+      "cpu_s": 0.644471,
+      "peak_rss_bytes": 30687232
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 584836,
+      "wall_s": 0.083337958,
+      "cpu_s": 0.078638,
+      "peak_rss_bytes": 8192000
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 584836,
+      "wall_s": 0.10575575,
+      "cpu_s": 0.08004599999999999,
+      "peak_rss_bytes": 8290304
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 584836,
+      "wall_s": 0.079021,
+      "cpu_s": 0.072002,
+      "peak_rss_bytes": 7880704
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 584836,
+      "wall_s": 1.072515666,
+      "cpu_s": 1.039656,
+      "peak_rss_bytes": 30720000
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 584836,
+      "wall_s": 0.070239542,
+      "cpu_s": 0.067675,
+      "peak_rss_bytes": 8192000
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 584836,
+      "wall_s": 0.056508833,
+      "cpu_s": 0.054451,
+      "peak_rss_bytes": 8159232
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 584836,
+      "wall_s": 0.055374417,
+      "cpu_s": 0.053706000000000004,
+      "peak_rss_bytes": 7815168
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 584836,
+      "wall_s": 0.645630958,
+      "cpu_s": 0.64386,
+      "peak_rss_bytes": 30670848
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 584836,
+      "wall_s": 0.083612209,
+      "cpu_s": 0.081035,
+      "peak_rss_bytes": 8208384
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 584836,
+      "wall_s": 0.111052166,
+      "cpu_s": 0.107703,
+      "peak_rss_bytes": 8241152
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 584836,
+      "wall_s": 0.1247085,
+      "cpu_s": 0.12154399999999999,
+      "peak_rss_bytes": 7897088
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 584836,
+      "wall_s": 0.766162791,
+      "cpu_s": 0.763424,
+      "peak_rss_bytes": 30572544
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 584836,
+      "wall_s": 0.084845458,
+      "cpu_s": 0.082161,
+      "peak_rss_bytes": 8208384
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 584836,
+      "wall_s": 0.086025834,
+      "cpu_s": 0.08316699999999999,
+      "peak_rss_bytes": 8110080
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 584836,
+      "wall_s": 0.084345,
+      "cpu_s": 0.081961,
+      "peak_rss_bytes": 7831552
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 0,
+      "archive_bytes": 2098169,
+      "wall_s": 0.4276475,
+      "cpu_s": 0.399766,
+      "peak_rss_bytes": 83230720
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 0,
+      "archive_bytes": 2098169,
+      "wall_s": 0.096439583,
+      "cpu_s": 0.093318,
+      "peak_rss_bytes": 9732096
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 0,
+      "archive_bytes": 2098169,
+      "wall_s": 0.069014334,
+      "cpu_s": 0.06684799999999999,
+      "peak_rss_bytes": 9732096
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 0,
+      "archive_bytes": 2098169,
+      "wall_s": 0.063489166,
+      "cpu_s": 0.061546,
+      "peak_rss_bytes": 10584064
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 1,
+      "archive_bytes": 2098169,
+      "wall_s": 0.225917791,
+      "cpu_s": 0.21655199999999997,
+      "peak_rss_bytes": 83279872
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 1,
+      "archive_bytes": 2098169,
+      "wall_s": 0.061126125,
+      "cpu_s": 0.058625,
+      "peak_rss_bytes": 9748480
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 1,
+      "archive_bytes": 2098169,
+      "wall_s": 0.070712375,
+      "cpu_s": 0.068167,
+      "peak_rss_bytes": 9748480
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 1,
+      "archive_bytes": 2098169,
+      "wall_s": 0.076998959,
+      "cpu_s": 0.074655,
+      "peak_rss_bytes": 10715136
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 2,
+      "archive_bytes": 2098169,
+      "wall_s": 0.30987925,
+      "cpu_s": 0.30765099999999995,
+      "peak_rss_bytes": 83394560
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 2,
+      "archive_bytes": 2098169,
+      "wall_s": 0.120829375,
+      "cpu_s": 0.1175,
+      "peak_rss_bytes": 9748480
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 2,
+      "archive_bytes": 2098169,
+      "wall_s": 0.098872708,
+      "cpu_s": 0.095858,
+      "peak_rss_bytes": 9748480
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 2,
+      "archive_bytes": 2098169,
+      "wall_s": 0.0950835,
+      "cpu_s": 0.084563,
+      "peak_rss_bytes": 10682368
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 3,
+      "archive_bytes": 2098169,
+      "wall_s": 0.257675458,
+      "cpu_s": 0.23565299999999997,
+      "peak_rss_bytes": 83394560
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 3,
+      "archive_bytes": 2098169,
+      "wall_s": 0.068927083,
+      "cpu_s": 0.066648,
+      "peak_rss_bytes": 9732096
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 3,
+      "archive_bytes": 2098169,
+      "wall_s": 0.072250208,
+      "cpu_s": 0.06972199999999999,
+      "peak_rss_bytes": 9748480
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 3,
+      "archive_bytes": 2098169,
+      "wall_s": 0.078383709,
+      "cpu_s": 0.075905,
+      "peak_rss_bytes": 10665984
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "trial": 4,
+      "archive_bytes": 2098169,
+      "wall_s": 0.27875875,
+      "cpu_s": 0.276281,
+      "peak_rss_bytes": 83361792
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "trial": 4,
+      "archive_bytes": 2098169,
+      "wall_s": 0.173649125,
+      "cpu_s": 0.122278,
+      "peak_rss_bytes": 9781248
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "trial": 4,
+      "archive_bytes": 2098169,
+      "wall_s": 0.123698459,
+      "cpu_s": 0.11717999999999999,
+      "peak_rss_bytes": 9715712
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "trial": 4,
+      "archive_bytes": 2098169,
+      "wall_s": 0.08924875,
+      "cpu_s": 0.078487,
+      "peak_rss_bytes": 10584064
+    }
+  ],
+  "summary": [
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 3859035,
+      "wall_s": {
+        "median": 2.01098525,
+        "min": 1.695547708,
+        "max": 2.835898292
+      },
+      "cpu_s": {
+        "median": 2.013891,
+        "min": 1.703944,
+        "max": 2.6792380000000002
+      },
+      "peak_rss_bytes": {
+        "median": 157630464,
+        "min": 157532160,
+        "max": 158056448
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 3859035,
+      "wall_s": {
+        "median": 0.076352042,
+        "min": 0.05299325,
+        "max": 0.213075041
+      },
+      "cpu_s": {
+        "median": 0.065621,
+        "min": 0.051038,
+        "max": 0.14127
+      },
+      "peak_rss_bytes": {
+        "median": 11550720,
+        "min": 11468800,
+        "max": 11665408
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 3859035,
+      "wall_s": {
+        "median": 0.062951375,
+        "min": 0.054573334,
+        "max": 0.131197708
+      },
+      "cpu_s": {
+        "median": 0.060839,
+        "min": 0.052617,
+        "max": 0.125931
+      },
+      "peak_rss_bytes": {
+        "median": 11534336,
+        "min": 11517952,
+        "max": 11534336
+      }
+    },
+    {
+      "dataset": "combined",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 3859035,
+      "wall_s": {
+        "median": 0.108924917,
+        "min": 0.08302125,
+        "max": 0.175894625
+      },
+      "cpu_s": {
+        "median": 0.099305,
+        "min": 0.082643,
+        "max": 0.174202
+      },
+      "peak_rss_bytes": {
+        "median": 19660800,
+        "min": 19562496,
+        "max": 19693568
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 4500,
+      "wall_s": {
+        "median": 0.08747625,
+        "min": 0.080797125,
+        "max": 0.107098167
+      },
+      "cpu_s": {
+        "median": 0.09176599999999999,
+        "min": 0.08664,
+        "max": 0.115147
+      },
+      "peak_rss_bytes": {
+        "median": 14090240,
+        "min": 14073856,
+        "max": 14106624
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 4500,
+      "wall_s": {
+        "median": 0.055296792,
+        "min": 0.050986917,
+        "max": 0.063073917
+      },
+      "cpu_s": {
+        "median": 0.05308,
+        "min": 0.049130999999999994,
+        "max": 0.060870999999999995
+      },
+      "peak_rss_bytes": {
+        "median": 7651328,
+        "min": 7618560,
+        "max": 7700480
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 4500,
+      "wall_s": {
+        "median": 0.055958959,
+        "min": 0.050299875,
+        "max": 0.067957625
+      },
+      "cpu_s": {
+        "median": 0.053895,
+        "min": 0.04844899999999999,
+        "max": 0.065521
+      },
+      "peak_rss_bytes": {
+        "median": 7618560,
+        "min": 7585792,
+        "max": 7733248
+      }
+    },
+    {
+      "dataset": "B01",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 4500,
+      "wall_s": {
+        "median": 0.089225083,
+        "min": 0.081884584,
+        "max": 0.127943167
+      },
+      "cpu_s": {
+        "median": 0.084159,
+        "min": 0.08113,
+        "max": 0.111872
+      },
+      "peak_rss_bytes": {
+        "median": 9043968,
+        "min": 9027584,
+        "max": 9142272
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 318594,
+      "wall_s": {
+        "median": 0.412659875,
+        "min": 0.327702417,
+        "max": 0.541290084
+      },
+      "cpu_s": {
+        "median": 0.409586,
+        "min": 0.325813,
+        "max": 0.538821
+      },
+      "peak_rss_bytes": {
+        "median": 47824896,
+        "min": 47808512,
+        "max": 47939584
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 318594,
+      "wall_s": {
+        "median": 0.068658,
+        "min": 0.060883375,
+        "max": 0.126033417
+      },
+      "cpu_s": {
+        "median": 0.06623599999999999,
+        "min": 0.058686999999999996,
+        "max": 0.11555499999999999
+      },
+      "peak_rss_bytes": {
+        "median": 7995392,
+        "min": 7897088,
+        "max": 8126464
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 318594,
+      "wall_s": {
+        "median": 0.071272334,
+        "min": 0.054734042,
+        "max": 0.253084916
+      },
+      "cpu_s": {
+        "median": 0.06897,
+        "min": 0.052821999999999994,
+        "max": 0.140981
+      },
+      "peak_rss_bytes": {
+        "median": 7979008,
+        "min": 7929856,
+        "max": 8093696
+      }
+    },
+    {
+      "dataset": "B02",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 318594,
+      "wall_s": {
+        "median": 0.078396834,
+        "min": 0.057246875,
+        "max": 0.139677041
+      },
+      "cpu_s": {
+        "median": 0.076301,
+        "min": 0.05510899999999999,
+        "max": 0.13262
+      },
+      "peak_rss_bytes": {
+        "median": 8552448,
+        "min": 8470528,
+        "max": 8568832
+      }
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 33437,
+      "wall_s": {
+        "median": 0.763269334,
+        "min": 0.665203666,
+        "max": 1.064389792
+      },
+      "cpu_s": {
+        "median": 0.757003,
+        "min": 0.663941,
+        "max": 1.058441
+      },
+      "peak_rss_bytes": {
+        "median": 29458432,
+        "min": 29392896,
+        "max": 29523968
+      }
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 33437,
+      "wall_s": {
+        "median": 0.076644625,
+        "min": 0.0707265,
+        "max": 0.101014458
+      },
+      "cpu_s": {
+        "median": 0.074143,
+        "min": 0.06848299999999999,
+        "max": 0.097991
+      },
+      "peak_rss_bytes": {
+        "median": 7684096,
+        "min": 7667712,
+        "max": 7749632
+      }
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 33437,
+      "wall_s": {
+        "median": 0.073409292,
+        "min": 0.06326875,
+        "max": 0.101530541
+      },
+      "cpu_s": {
+        "median": 0.071001,
+        "min": 0.061225999999999996,
+        "max": 0.098419
+      },
+      "peak_rss_bytes": {
+        "median": 7667712,
+        "min": 7602176,
+        "max": 7684096
+      }
+    },
+    {
+      "dataset": "B03",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 33437,
+      "wall_s": {
+        "median": 0.072317916,
+        "min": 0.056919958,
+        "max": 0.121624917
+      },
+      "cpu_s": {
+        "median": 0.07006499999999999,
+        "min": 0.055216,
+        "max": 0.118788
+      },
+      "peak_rss_bytes": {
+        "median": 6832128,
+        "min": 6815744,
+        "max": 6914048
+      }
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 886691,
+      "wall_s": {
+        "median": 0.138869459,
+        "min": 0.100610167,
+        "max": 0.179797417
+      },
+      "cpu_s": {
+        "median": 0.135466,
+        "min": 0.099036,
+        "max": 0.177405
+      },
+      "peak_rss_bytes": {
+        "median": 30408704,
+        "min": 30343168,
+        "max": 30588928
+      }
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 886691,
+      "wall_s": {
+        "median": 0.067578542,
+        "min": 0.057930166,
+        "max": 0.09042575
+      },
+      "cpu_s": {
+        "median": 0.06518499999999999,
+        "min": 0.05572,
+        "max": 0.08684399999999999
+      },
+      "peak_rss_bytes": {
+        "median": 8503296,
+        "min": 8470528,
+        "max": 8503296
+      }
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 886691,
+      "wall_s": {
+        "median": 0.061381333,
+        "min": 0.057645042,
+        "max": 0.083013958
+      },
+      "cpu_s": {
+        "median": 0.059321,
+        "min": 0.055597,
+        "max": 0.080172
+      },
+      "peak_rss_bytes": {
+        "median": 8486912,
+        "min": 8470528,
+        "max": 8519680
+      }
+    },
+    {
+      "dataset": "B04",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 886691,
+      "wall_s": {
+        "median": 0.065071875,
+        "min": 0.05777325,
+        "max": 0.099544583
+      },
+      "cpu_s": {
+        "median": 0.058677,
+        "min": 0.055735999999999994,
+        "max": 0.096774
+      },
+      "peak_rss_bytes": {
+        "median": 7045120,
+        "min": 7045120,
+        "max": 7176192
+      }
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 584836,
+      "wall_s": {
+        "median": 0.696789208,
+        "min": 0.645630958,
+        "max": 1.072515666
+      },
+      "cpu_s": {
+        "median": 0.6914889999999999,
+        "min": 0.64386,
+        "max": 1.039656
+      },
+      "peak_rss_bytes": {
+        "median": 30670848,
+        "min": 30572544,
+        "max": 30720000
+      }
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 584836,
+      "wall_s": {
+        "median": 0.083337958,
+        "min": 0.059343,
+        "max": 0.084845458
+      },
+      "cpu_s": {
+        "median": 0.078638,
+        "min": 0.05425,
+        "max": 0.082161
+      },
+      "peak_rss_bytes": {
+        "median": 8192000,
+        "min": 8126464,
+        "max": 8208384
+      }
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 584836,
+      "wall_s": {
+        "median": 0.086025834,
+        "min": 0.056113458,
+        "max": 0.111052166
+      },
+      "cpu_s": {
+        "median": 0.08004599999999999,
+        "min": 0.054056999999999994,
+        "max": 0.107703
+      },
+      "peak_rss_bytes": {
+        "median": 8208384,
+        "min": 8110080,
+        "max": 8290304
+      }
+    },
+    {
+      "dataset": "B05",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 584836,
+      "wall_s": {
+        "median": 0.079021,
+        "min": 0.055374417,
+        "max": 0.1247085
+      },
+      "cpu_s": {
+        "median": 0.072002,
+        "min": 0.053706000000000004,
+        "max": 0.12154399999999999
+      },
+      "peak_rss_bytes": {
+        "median": 7847936,
+        "min": 7815168,
+        "max": 7897088
+      }
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "pack",
+      "runs": 5,
+      "archive_bytes": 2098169,
+      "wall_s": {
+        "median": 0.27875875,
+        "min": 0.225917791,
+        "max": 0.4276475
+      },
+      "cpu_s": {
+        "median": 0.276281,
+        "min": 0.21655199999999997,
+        "max": 0.399766
+      },
+      "peak_rss_bytes": {
+        "median": 83361792,
+        "min": 83230720,
+        "max": 83394560
+      }
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "list",
+      "runs": 5,
+      "archive_bytes": 2098169,
+      "wall_s": {
+        "median": 0.096439583,
+        "min": 0.061126125,
+        "max": 0.173649125
+      },
+      "cpu_s": {
+        "median": 0.093318,
+        "min": 0.058625,
+        "max": 0.122278
+      },
+      "peak_rss_bytes": {
+        "median": 9748480,
+        "min": 9732096,
+        "max": 9781248
+      }
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "verify",
+      "runs": 5,
+      "archive_bytes": 2098169,
+      "wall_s": {
+        "median": 0.072250208,
+        "min": 0.069014334,
+        "max": 0.123698459
+      },
+      "cpu_s": {
+        "median": 0.06972199999999999,
+        "min": 0.06684799999999999,
+        "max": 0.11717999999999999
+      },
+      "peak_rss_bytes": {
+        "median": 9748480,
+        "min": 9715712,
+        "max": 9748480
+      }
+    },
+    {
+      "dataset": "B06",
+      "method": "dwarfs",
+      "operation": "extract",
+      "runs": 5,
+      "archive_bytes": 2098169,
+      "wall_s": {
+        "median": 0.078383709,
+        "min": 0.063489166,
+        "max": 0.0950835
+      },
+      "cpu_s": {
+        "median": 0.075905,
+        "min": 0.061546,
+        "max": 0.084563
+      },
+      "peak_rss_bytes": {
+        "median": 10665984,
+        "min": 10584064,
+        "max": 10715136
+      }
+    }
+  ]
+}

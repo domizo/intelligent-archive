@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.3",
+  "name": "intelligent-archive",
+  "display_name": "Intelligent Archive",
+  "version": "0.1.1",
+  "description": "Search one local .aiarc file and cite original file paths and byte ranges without extracting it.",
+  "author": {
+    "name": "Intelligent Archive"
+  },
+  "server": {
+    "type": "binary",
+    "entry_point": "server/aiarc",
+    "mcp_config": {
+      "command": "${__dirname}/server/aiarc",
+      "args": ["mcp", "serve", "--allow-archive", "${user_config.archive_path}"]
+    }
+  },
+  "tools_generated": true,
+  "compatibility": {
+    "platforms": ["darwin"]
+  },
+  "user_config": {
+    "archive_path": {
+      "type": "file",
+      "title": "Archive (.aiarc)",
+      "description": "Choose the one local .aiarc file to allow. The server opens it read-only.",
+      "required": true,
+      "multiple": false
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "status": "validated",
+  "date_jst": "2026-12-09",
+  "scope": {
+    "operation": "protect decrypt",
+    "physical_power_loss_tested": false,
+    "disk_erase_tested": false
+  },
+  "synthetic": {
+    "seed": 169484326,
+    "raw_bytes": 201326592,
+    "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+  },
+  "previous_named_plaintext_bytes": {
+    "macos": 524288,
+    "linux": 262144,
+    "windows": 4980736
+  },
+  "macos": {
+    "filesystem": "APFS",
+    "receipt": {
+      "schema_version": 1,
+      "status": "passed",
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "8b3dec4c1c8b543d6fac28a32f292d669a14da863a90bcf515bff36acdd4a84c",
+      "synthetic": {
+        "seed": 169484326,
+        "raw_bytes": 201326592,
+        "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+      },
+      "archives": {
+        "basic_bytes": 201466444,
+        "basic_sha256": "e6ac45973d45e060750173e955e07cf6307aa8c19a586972e727cf4b7d840adf",
+        "encrypted_bytes": 201478844,
+        "encrypted_sha256": "d8bd6bb01d22d4c4236bce8fcbcdb4dbebcca938075350c7a2278c7d9a69d220",
+        "input_unchanged": true
+      },
+      "interruption": {
+        "attempt": 1,
+        "observed": {
+          "method": "proc_pidfdinfo",
+          "bytes": 786432,
+          "links": 0,
+          "mode": "0600",
+          "prefix_compared": false
+        },
+        "exit_code": -9,
+        "method": "SIGSTOP+SIGKILL",
+        "named_plaintext_leftover_bytes": 0,
+        "no_final_output": true,
+        "unrelated_sentinel_unchanged": true
+      },
+      "retry": {
+        "same_destination": true,
+        "full_verify": true,
+        "restored_archive_sha256": "e6ac45973d45e060750173e955e07cf6307aa8c19a586972e727cf4b7d840adf",
+        "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+        "existing_destination_exit_code": 7,
+        "existing_bytes_preserved": true,
+        "no_named_stage": true
+      },
+      "late_competitor": {
+        "attempt": 1,
+        "observed": {
+          "method": "proc_pidfdinfo",
+          "bytes": 524288,
+          "links": 0,
+          "mode": "0600",
+          "prefix_compared": false
+        },
+        "exit_code": 7,
+        "competitor_bytes_preserved": true,
+        "no_named_stage": true
+      }
+    },
+    "regression": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "cli_sha256": "8b3dec4c1c8b543d6fac28a32f292d669a14da863a90bcf515bff36acdd4a84c",
+      "previous_cli_sha256": "669cd6e26e4f5e806d553a01a3210c71f105b83d232009bbd505df34cd4b06df",
+      "checks_passed": 16,
+      "verified": [
+        "independent encrypted, signature and pinned-key vectors; unchanged 0.1 compatibility",
+        "independent encrypted seed yields identical deterministic Ed25519 signatures",
+        "Basic, Preview, Intelligence, and Snapshot round trips preserve every original byte",
+        "protected list, single-file/range read, extraction, and full verification match plaintext archives",
+        "same input and password receive fresh salt, nonce prefix and ciphertext",
+        "explicit passphrase input handles EOF and CRLF and refuses wrong/malformed input",
+        "framing, header, AEAD tag, truncation and append failures publish no plaintext",
+        "sealing refuses invalid inner archives and incomplete snapshot tails",
+        "terminal passphrase and confirmation disable echo and produce a valid archive",
+        "valid AEAD tags cannot bypass inner content verification or publish an invalid archive",
+        "unaccessed corrupted data blocks permit listing/unrelated reads, and targeted/full reads fail authentication",
+        "same-size encrypted block substitution/reordering is detected and publishes no plaintext",
+        "generated key is encrypted and private; signatures require the correct externally pinned key",
+        "signature and exact signed bytes reject alteration, truncation, append and a weak pin",
+        "wrong key-unlock password and archive/key role confusion cannot publish output",
+        "every output-producing command refuses to replace existing files"
+      ],
+      "profile_sizes": {
+        "basic-0.1.aiarc": {
+          "plain_bytes": 417,
+          "protected_bytes": 529
+        },
+        "preview-1.aiarc": {
+          "plain_bytes": 679,
+          "protected_bytes": 791
+        },
+        "intelligence-1.aiarc": {
+          "plain_bytes": 49633,
+          "protected_bytes": 49745
+        },
+        "snapshot-0.2.aiarc": {
+          "plain_bytes": 999,
+          "protected_bytes": 1111
+        }
+      },
+      "partial_authentication": {
+        "file_bytes": 3145728,
+        "archive_bytes": 3148205,
+        "encrypted_bytes": 3148509,
+        "changed_block_index": 5
+      },
+      "posix_terminal_tested": true
+    },
+    "protected_search_regression": {
+      "routes": {
+        "fulltext:galaxy": [
+          "fts5_unicode61"
+        ],
+        "fulltext:銀河観測": [
+          "fts5_trigram"
+        ],
+        "semantic:galaxy": [
+          "fts5_unicode61"
+        ]
+      },
+      "locators_matched": 3,
+      "encrypted_index_bytes": 1163264,
+      "tampered_aead_block": 1,
+      "authentication_failures_rejected": 4,
+      "metadata_without_index_io": true,
+      "plain_corrupt_index_fallback": true,
+      "invalid_arguments_rejected_before_unlock": 2,
+      "protected_snapshot_latest_metadata": true,
+      "no_plaintext_files_remaining": true,
+      "encrypted_inputs_unchanged": true
+    }
+  },
+  "linux": {
+    "filesystem": "ext4",
+    "execution": "Debian 12.15 x86_64 network-disabled LinuxKit container",
+    "receipt": {
+      "schema_version": 1,
+      "status": "passed",
+      "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+      "cli_sha256": "fe7f8ec6dff01c9120a669533f0c1525f1fa339e1186d249572355d399e83a99",
+      "synthetic": {
+        "seed": 169484326,
+        "raw_bytes": 201326592,
+        "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+      },
+      "archives": {
+        "basic_bytes": 201466444,
+        "basic_sha256": "1c71c834fb026a28849e02668672db62861b804bde5a2b0979b75d52211db2fd",
+        "encrypted_bytes": 201478844,
+        "encrypted_sha256": "f055fb4bb5f6b3df5a3a1165412ec18be3562b3e582eb2e087e1f621ce0ba3d7",
+        "input_unchanged": true
+      },
+      "interruption": {
+        "attempt": 1,
+        "observed": {
+          "method": "proc-fd",
+          "bytes": 262144,
+          "links": 0,
+          "mode": "0600",
+          "prefix_compared": true
+        },
+        "exit_code": -9,
+        "method": "SIGSTOP+SIGKILL",
+        "named_plaintext_leftover_bytes": 0,
+        "no_final_output": true,
+        "unrelated_sentinel_unchanged": true
+      },
+      "retry": {
+        "same_destination": true,
+        "full_verify": true,
+        "restored_archive_sha256": "1c71c834fb026a28849e02668672db62861b804bde5a2b0979b75d52211db2fd",
+        "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+        "existing_destination_exit_code": 7,
+        "existing_bytes_preserved": true,
+        "no_named_stage": true
+      },
+      "late_competitor": {
+        "attempt": 1,
+        "observed": {
+          "method": "proc-fd",
+          "bytes": 262144,
+          "links": 0,
+          "mode": "0600",
+          "prefix_compared": true
+        },
+        "exit_code": 7,
+        "competitor_bytes_preserved": true,
+        "no_named_stage": true
+      }
+    },
+    "staging_unit_tests_passed": 2,
+    "legacy_fixed_vector_passed": true
+  },
+  "windows": {
+    "filesystem": "fixed NTFS",
+    "finished_jst": "2026-12-09T02:39:00.950329+09:00",
+    "verified_return": {
+      "schema_version": 1,
+      "status": "validated",
+      "kit_sha256": "06885872a9d759e4f9ea029404089ae3af5ae4b8edbfea70499c76c3872dcfe9",
+      "return_sha256": "fc0ce062b9d52a85a5c6605a52c5d72bbbd5b2e0bad9e015f8b77d8f3636593a",
+      "artifacts_sha256": {
+        "receipt.json": "c7818c87240943ef49b2c251463dd8d2559f2ef9df0b611261f482a868e167e7",
+        "run.log": "a68cd238dc0b736a879e3f2a2269afab41de46eaaa999243746392ff94f0b542"
+      },
+      "windows_native_receipt": {
+        "schema_version": 1,
+        "job": "windows-decrypt-mitigation-native",
+        "status": "passed",
+        "manifest_sha256": "c6920e43cc43c1288e167b204735ffa463fc045eefd2e67f294b0af907c8f2db",
+        "binaries": {
+          "aiarc.exe": "e313dc82b93e860b9e6a21ce5e8058c2896312aafa2033a37ab2a15ae7f3d18d"
+        },
+        "environment": {
+          "system": "Windows",
+          "machine": "AMD64",
+          "bits": 64,
+          "version": "10.0.22631",
+          "python": "3.13.17",
+          "process_machine": "0x0000",
+          "native_machine": "0x8664",
+          "wine": false,
+          "filesystem": "NTFS",
+          "drive_type": 3,
+          "expected_address_local": true
+        },
+        "workspace_acl": {
+          "protected": true,
+          "inherited_only": false,
+          "current_user_only": true,
+          "ace_count": 1
+        },
+        "mitigation": {
+          "schema_version": 1,
+          "status": "passed",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "cli_sha256": "e313dc82b93e860b9e6a21ce5e8058c2896312aafa2033a37ab2a15ae7f3d18d",
+          "synthetic": {
+            "seed": 169484326,
+            "raw_bytes": 201326592,
+            "raw_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb"
+          },
+          "archives": {
+            "basic_bytes": 201466442,
+            "basic_sha256": "0b2fe87002a07dbd09c26c2668d991cee20a9f371ef16e4cf0f6666ccf993254",
+            "encrypted_bytes": 201478842,
+            "encrypted_sha256": "aaa9c22435486f64b863d22a97bde9b2dfcbce3f1760197838403429731ca9a4",
+            "input_unchanged": true
+          },
+          "interruption": {
+            "attempt": 1,
+            "observed": {
+              "method": "GetFileSizeEx+ReadFile",
+              "bytes": 5767168,
+              "links": 1,
+              "mode": null,
+              "prefix_compared": true
+            },
+            "exit_code": 1,
+            "method": "TerminateProcess",
+            "named_plaintext_leftover_bytes": 0,
+            "no_final_output": true,
+            "unrelated_sentinel_unchanged": true
+          },
+          "retry": {
+            "same_destination": true,
+            "full_verify": true,
+            "restored_archive_sha256": "0b2fe87002a07dbd09c26c2668d991cee20a9f371ef16e4cf0f6666ccf993254",
+            "original_file_sha256": "8c754aab1cb84d3084870c073a6bc9b90828186378d5e4de166ab96574b83ccb",
+            "existing_destination_exit_code": 7,
+            "existing_bytes_preserved": true,
+            "no_named_stage": true
+          },
+          "late_competitor": {
+            "attempt": 1,
+            "observed": {
+              "method": "GetFileSizeEx+ReadFile",
+              "bytes": 5242880,
+              "links": 1,
+              "mode": null,
+              "prefix_compared": true
+            },
+            "exit_code": 7,
+            "competitor_bytes_preserved": true,
+            "no_named_stage": true
+          }
+        },
+        "retry_output_acl": {
+          "protected": false,
+          "inherited_only": true,
+          "current_user_only": true,
+          "ace_count": 1
+        },
+        "private_workspace_removed": true,
+        "finished_utc": "2026-12-08T17:39:00.950329+00:00"
+      }
+    },
+    "rdp_folder_redirection_restored_to_disabled": true,
+    "rdp_session_disconnected": true,
+    "temporary_transfer_copies_removed": true
+  },
+  "cargo_macos": {
+    "fmt_exit_code": 0,
+    "clippy_exit_code": 0,
+    "release_build_exit_code": 0,
+    "check_no_default_features_exit_code": 0,
+    "default_tests_passed": 63,
+    "all_feature_tests_passed": 64,
+    "tests_failed": 0,
+    "isolated_tls_test_ignored_in_each": 1
+  }
+}

@@ -1,0 +1,5253 @@
+{
+  "schema_version": 1,
+  "date_jst": "2026-12-08",
+  "filesystem": "APFS",
+  "model": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.10.11",
+    "python_zstandard": "0.25.0",
+    "zstd": [
+      1,
+      5,
+      7
+    ],
+    "zstd_level": 3,
+    "thread_count": 1,
+    "repeats": 5,
+    "shuffle_seed": 77332,
+    "cold_scope": "empty DATA block cache; separately show cold and resident dictionary",
+    "timing_scope": "single process, in-memory codec, no archive or filesystem I/O",
+    "datasets": {
+      "B01": {
+        "files": 256,
+        "empty_files": 0,
+        "logical_bytes": 73376,
+        "unique_content_bytes": 73376,
+        "manifest_blake3": "1da1d2c022c5c6a3b8175b555e644ab6ec74d6d695d55ab8129be0a9ac0b43d5",
+        "training": {
+          "samples": 1024,
+          "bytes": 304300,
+          "samples_blake3": "a18703694ac318727fe37a55e759e6687d0501e53f6bc93a1bda793be63221ac",
+          "dictionaries": {
+            "4": {
+              "bytes": 4096,
+              "blake3": "523a33937f7108412ba9b0482988fb2514426926be036538b52ee93adecb32cb",
+              "training_wall_ms": [
+                6.240084,
+                5.270167,
+                5.627625,
+                5.814917,
+                5.34175
+              ]
+            },
+            "16": {
+              "bytes": 16384,
+              "blake3": "f8564019c2b1450f4a2aaf0ba3d08714149734e58ef862a90e736f043c4b8064",
+              "training_wall_ms": [
+                5.909166,
+                5.234625,
+                5.809417,
+                6.032917,
+                5.261333
+              ]
+            }
+          }
+        },
+        "variants": {
+          "individual": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 256,
+            "data_bytes": 15894,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 15894,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 45,
+                  "p50": 63.0,
+                  "p95": 65,
+                  "max": 65
+                },
+                "total_bytes": 15894,
+                "amplification": 0.21661033580462277,
+                "per_request_amplification": {
+                  "min": 0.12059369202226346,
+                  "p50": 0.22108843537414966,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 45,
+                  "p50": 63.0,
+                  "p95": 65,
+                  "max": 65
+                },
+                "total_bytes": 15894,
+                "amplification": 0.21661033580462277,
+                "per_request_amplification": {
+                  "min": 0.12059369202226346,
+                  "p50": 0.22108843537414966,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 45,
+                  "p50": 294.0,
+                  "p95": 539,
+                  "max": 539
+                },
+                "total_bytes": 73376,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 15894
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 15894,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.21661033580462277,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 15894,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.21661033580462277,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 15894,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.21661033580462277,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 15894,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.21661033580462277,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.083041,
+                  1.999958,
+                  1.226375,
+                  1.130375,
+                  1.182083
+                ],
+                "summary": {
+                  "min": 1.083041,
+                  "p50": 1.182083,
+                  "p95": 1.999958,
+                  "max": 1.999958
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.697792,
+                  0.807083,
+                  0.7425,
+                  0.722208,
+                  0.712
+                ],
+                "summary": {
+                  "min": 0.697792,
+                  "p50": 0.722208,
+                  "p95": 0.807083,
+                  "max": 0.807083
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  0.772458,
+                  0.82875,
+                  0.828292,
+                  0.792375,
+                  0.771
+                ],
+                "summary": {
+                  "min": 0.771,
+                  "p50": 0.792375,
+                  "p95": 0.82875,
+                  "max": 0.82875
+                }
+              }
+            }
+          },
+          "dictionary-4": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 256,
+            "data_bytes": 7852,
+            "dictionary_bytes": 4096,
+            "source_bytes": 73376,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 11948,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 4120,
+                  "p50": 4127.0,
+                  "p95": 4129,
+                  "max": 4134
+                },
+                "total_bytes": 1056428,
+                "amplification": 14.397459659834277,
+                "per_request_amplification": {
+                  "min": 7.656771799628943,
+                  "p50": 14.040816326530612,
+                  "p95": 84.16326530612245,
+                  "max": 91.55555555555556
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 24,
+                  "p50": 31.0,
+                  "p95": 33,
+                  "max": 38
+                },
+                "total_bytes": 7852,
+                "amplification": 0.10701046663759267,
+                "per_request_amplification": {
+                  "min": 0.05609284332688588,
+                  "p50": 0.10884353741496598,
+                  "p95": 0.5531914893617021,
+                  "max": 0.5714285714285714
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 45,
+                  "p50": 294.0,
+                  "p95": 539,
+                  "max": 539
+                },
+                "total_bytes": 73376,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 256,
+              "stored_with_one_dictionary_load": 11948
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 11948,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.16283253379851723,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 11948,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.16283253379851723,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 11948,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.16283253379851723,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 11948,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.16283253379851723,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.097458,
+                  1.08925,
+                  1.080333,
+                  1.080291,
+                  1.061584
+                ],
+                "summary": {
+                  "min": 1.061584,
+                  "p50": 1.080333,
+                  "p95": 1.097458,
+                  "max": 1.097458
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.806291,
+                  0.756375,
+                  0.814917,
+                  0.755542,
+                  0.793959
+                ],
+                "summary": {
+                  "min": 0.755542,
+                  "p50": 0.793959,
+                  "p95": 0.814917,
+                  "max": 0.814917
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  0.836625,
+                  0.790542,
+                  0.909167,
+                  0.799375,
+                  0.85575
+                ],
+                "summary": {
+                  "min": 0.790542,
+                  "p50": 0.836625,
+                  "p95": 0.909167,
+                  "max": 0.909167
+                }
+              }
+            }
+          },
+          "dictionary-16": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 256,
+            "data_bytes": 7657,
+            "dictionary_bytes": 16384,
+            "source_bytes": 73376,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 24041,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 16409,
+                  "p50": 16413.0,
+                  "p95": 16419,
+                  "max": 16425
+                },
+                "total_bytes": 4201961,
+                "amplification": 57.26614969472307,
+                "per_request_amplification": {
+                  "min": 30.450834879406308,
+                  "p50": 55.85714285714286,
+                  "p95": 334.9387755102041,
+                  "max": 364.64444444444445
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 25,
+                  "p50": 29.0,
+                  "p95": 35,
+                  "max": 41
+                },
+                "total_bytes": 7657,
+                "amplification": 0.10435292193632796,
+                "per_request_amplification": {
+                  "min": 0.05380333951762523,
+                  "p50": 0.1099290780141844,
+                  "p95": 0.5714285714285714,
+                  "max": 0.574468085106383
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 45,
+                  "p50": 294.0,
+                  "p95": 539,
+                  "max": 539
+                },
+                "total_bytes": 73376,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 256,
+              "stored_with_one_dictionary_load": 24041
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 24041,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.32764119058002616,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 24041,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.32764119058002616,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 24041,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.32764119058002616,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 24041,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.32764119058002616,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.184208,
+                  1.058167,
+                  1.213958,
+                  1.179084,
+                  1.0765
+                ],
+                "summary": {
+                  "min": 1.058167,
+                  "p50": 1.179084,
+                  "p95": 1.213958,
+                  "max": 1.213958
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.771208,
+                  0.747959,
+                  0.796625,
+                  0.809959,
+                  0.77375
+                ],
+                "summary": {
+                  "min": 0.747959,
+                  "p50": 0.77375,
+                  "p95": 0.809959,
+                  "max": 0.809959
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  0.7905,
+                  0.844625,
+                  1.008084,
+                  0.814875,
+                  0.831125
+                ],
+                "summary": {
+                  "min": 0.7905,
+                  "p50": 0.831125,
+                  "p95": 1.008084,
+                  "max": 1.008084
+                }
+              }
+            }
+          },
+          "path-4": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 19,
+            "data_bytes": 2734,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "path",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 2734,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 113,
+                  "p50": 145.0,
+                  "p95": 154,
+                  "max": 154
+                },
+                "total_bytes": 37102,
+                "amplification": 0.5056421718273005,
+                "per_request_amplification": {
+                  "min": 0.20964749536178107,
+                  "p50": 0.5102040816326531,
+                  "p95": 3.021276595744681,
+                  "max": 3.3777777777777778
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 113,
+                  "p50": 145.0,
+                  "p95": 154,
+                  "max": 154
+                },
+                "total_bytes": 37102,
+                "amplification": 0.5056421718273005,
+                "per_request_amplification": {
+                  "min": 0.20964749536178107,
+                  "p50": 0.5102040816326531,
+                  "p95": 3.021276595744681,
+                  "max": 3.3777777777777778
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 2499,
+                  "p50": 3969.0,
+                  "p95": 4089,
+                  "max": 4089
+                },
+                "total_bytes": 998508,
+                "amplification": 13.60810074138683,
+                "per_request_amplification": {
+                  "min": 4.636363636363637,
+                  "p50": 13.833333333333334,
+                  "p95": 83.0,
+                  "max": 88.42222222222222
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 37102
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 201,
+                  "misses": 55,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 7889,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 211294,
+                  "stored_amplification": 0.10751471870911469,
+                  "decoded_amplification": 2.8796064108155255
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  0.654792,
+                  0.67725,
+                  0.668792,
+                  0.690042,
+                  0.784458
+                ],
+                "summary": {
+                  "min": 0.654792,
+                  "p50": 0.67725,
+                  "p95": 0.784458,
+                  "max": 0.784458
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.377375,
+                  0.376709,
+                  0.370459,
+                  0.41425,
+                  0.433416
+                ],
+                "summary": {
+                  "min": 0.370459,
+                  "p50": 0.377375,
+                  "p95": 0.433416,
+                  "max": 0.433416
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  1.965333,
+                  1.980541,
+                  2.060792,
+                  1.9735,
+                  2.145958
+                ],
+                "summary": {
+                  "min": 1.965333,
+                  "p50": 1.980541,
+                  "p95": 2.145958,
+                  "max": 2.145958
+                }
+              }
+            }
+          },
+          "path-16": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 5,
+            "data_bytes": 1215,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "path",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 1215,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 205,
+                  "p50": 245.0,
+                  "p95": 263,
+                  "max": 263
+                },
+                "total_bytes": 63330,
+                "amplification": 0.8630887483645878,
+                "per_request_amplification": {
+                  "min": 0.3803339517625232,
+                  "p50": 0.8367346938775511,
+                  "p95": 5.0,
+                  "max": 5.844444444444444
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 205,
+                  "p50": 245.0,
+                  "p95": 263,
+                  "max": 263
+                },
+                "total_bytes": 63330,
+                "amplification": 0.8630887483645878,
+                "per_request_amplification": {
+                  "min": 0.3803339517625232,
+                  "p50": 0.8367346938775511,
+                  "p95": 5.0,
+                  "max": 5.844444444444444
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 8624,
+                  "p50": 16170.0,
+                  "p95": 16307,
+                  "max": 16307
+                },
+                "total_bytes": 3924595,
+                "amplification": 53.48608536851287,
+                "per_request_amplification": {
+                  "min": 16.0,
+                  "p50": 55.0,
+                  "p95": 330.0,
+                  "max": 357.8888888888889
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 63330
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 202,
+                  "misses": 54,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 13147,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 790901,
+                  "stored_amplification": 0.17917302660270387,
+                  "decoded_amplification": 10.778742368076756
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  0.583959,
+                  0.64075,
+                  0.691,
+                  0.595042,
+                  0.596834
+                ],
+                "summary": {
+                  "min": 0.583959,
+                  "p50": 0.596834,
+                  "p95": 0.691,
+                  "max": 0.691
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.351292,
+                  0.344417,
+                  0.367459,
+                  0.333375,
+                  0.31725
+                ],
+                "summary": {
+                  "min": 0.31725,
+                  "p50": 0.344417,
+                  "p95": 0.367459,
+                  "max": 0.367459
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  3.927625,
+                  3.877792,
+                  4.009917,
+                  3.97925,
+                  3.721334
+                ],
+                "summary": {
+                  "min": 3.721334,
+                  "p50": 3.927625,
+                  "p95": 4.009917,
+                  "max": 4.009917
+                }
+              }
+            }
+          },
+          "path-64": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 2,
+            "data_bytes": 1018,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "path",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 1018,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 201,
+                  "p50": 817.0,
+                  "p95": 817,
+                  "max": 817
+                },
+                "total_bytes": 191904,
+                "amplification": 2.6153510684692542,
+                "per_request_amplification": {
+                  "min": 0.37291280148423006,
+                  "p50": 2.7789115646258504,
+                  "p95": 16.6734693877551,
+                  "max": 18.155555555555555
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 201,
+                  "p50": 817.0,
+                  "p95": 817,
+                  "max": 817
+                },
+                "total_bytes": 191904,
+                "amplification": 2.6153510684692542,
+                "per_request_amplification": {
+                  "min": 0.37291280148423006,
+                  "p50": 2.7789115646258504,
+                  "p95": 16.6734693877551,
+                  "max": 18.155555555555555
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 8232,
+                  "p50": 65144.0,
+                  "p95": 65144,
+                  "max": 65144
+                },
+                "total_bytes": 15083328,
+                "amplification": 205.5621456607065,
+                "per_request_amplification": {
+                  "min": 15.272727272727273,
+                  "p50": 198.0060790273556,
+                  "p95": 1329.469387755102,
+                  "max": 1447.6444444444444
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 191904
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 201,
+                  "misses": 55,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 28303,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2046296,
+                  "stored_amplification": 0.3857255778456171,
+                  "decoded_amplification": 27.88781072830353
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  0.585042,
+                  0.556125,
+                  0.533792,
+                  0.616708,
+                  0.536834
+                ],
+                "summary": {
+                  "min": 0.533792,
+                  "p50": 0.556125,
+                  "p95": 0.616708,
+                  "max": 0.616708
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.30025,
+                  0.300875,
+                  0.283792,
+                  0.301708,
+                  0.295708
+                ],
+                "summary": {
+                  "min": 0.283792,
+                  "p50": 0.30025,
+                  "p95": 0.301708,
+                  "max": 0.301708
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  9.900125,
+                  9.79,
+                  10.582041,
+                  10.190917,
+                  9.933125
+                ],
+                "summary": {
+                  "min": 9.79,
+                  "p50": 9.933125,
+                  "p95": 10.582041,
+                  "max": 10.582041
+                }
+              }
+            }
+          },
+          "path-256": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 1,
+            "data_bytes": 898,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "path",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 898,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 898,
+                  "p50": 898.0,
+                  "p95": 898,
+                  "max": 898
+                },
+                "total_bytes": 229888,
+                "amplification": 3.1330135194068904,
+                "per_request_amplification": {
+                  "min": 1.6660482374768089,
+                  "p50": 3.054421768707483,
+                  "p95": 18.3265306122449,
+                  "max": 19.955555555555556
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 898,
+                  "p50": 898.0,
+                  "p95": 898,
+                  "max": 898
+                },
+                "total_bytes": 229888,
+                "amplification": 3.1330135194068904,
+                "per_request_amplification": {
+                  "min": 1.6660482374768089,
+                  "p50": 3.054421768707483,
+                  "p95": 18.3265306122449,
+                  "max": 19.955555555555556
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 73376,
+                  "p50": 73376.0,
+                  "p95": 73376,
+                  "max": 73376
+                },
+                "total_bytes": 18784256,
+                "amplification": 256.0,
+                "per_request_amplification": {
+                  "min": 136.13358070500928,
+                  "p50": 249.57823129251702,
+                  "p95": 1497.469387755102,
+                  "max": 1630.5777777777778
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 229888
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 229888,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 3.1330135194068904,
+                  "decoded_amplification": 256.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 229888,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 3.1330135194068904,
+                  "decoded_amplification": 256.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 898,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.012238334060183166,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 898,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.012238334060183166,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  0.538333,
+                  0.554208,
+                  0.65375,
+                  0.572875,
+                  0.55175
+                ],
+                "summary": {
+                  "min": 0.538333,
+                  "p50": 0.554208,
+                  "p95": 0.65375,
+                  "max": 0.65375
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.304375,
+                  0.29625,
+                  0.32025,
+                  0.319458,
+                  0.297083
+                ],
+                "summary": {
+                  "min": 0.29625,
+                  "p50": 0.304375,
+                  "p95": 0.32025,
+                  "max": 0.32025
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  12.152083,
+                  12.216875,
+                  12.827041,
+                  12.113417,
+                  11.99575
+                ],
+                "summary": {
+                  "min": 11.99575,
+                  "p50": 12.152083,
+                  "p95": 12.827041,
+                  "max": 12.827041
+                }
+              }
+            }
+          },
+          "suffix-4": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 19,
+            "data_bytes": 2734,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "suffix",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 2734,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 113,
+                  "p50": 145.0,
+                  "p95": 154,
+                  "max": 154
+                },
+                "total_bytes": 37102,
+                "amplification": 0.5056421718273005,
+                "per_request_amplification": {
+                  "min": 0.20964749536178107,
+                  "p50": 0.5102040816326531,
+                  "p95": 3.021276595744681,
+                  "max": 3.3777777777777778
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 113,
+                  "p50": 145.0,
+                  "p95": 154,
+                  "max": 154
+                },
+                "total_bytes": 37102,
+                "amplification": 0.5056421718273005,
+                "per_request_amplification": {
+                  "min": 0.20964749536178107,
+                  "p50": 0.5102040816326531,
+                  "p95": 3.021276595744681,
+                  "max": 3.3777777777777778
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 2499,
+                  "p50": 3969.0,
+                  "p95": 4089,
+                  "max": 4089
+                },
+                "total_bytes": 998508,
+                "amplification": 13.60810074138683,
+                "per_request_amplification": {
+                  "min": 4.636363636363637,
+                  "p50": 13.833333333333334,
+                  "p95": 83.0,
+                  "max": 88.42222222222222
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 37102
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 201,
+                  "misses": 55,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 7889,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 211294,
+                  "stored_amplification": 0.10751471870911469,
+                  "decoded_amplification": 2.8796064108155255
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2734,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.0372601395551679,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.207417,
+                  1.120834,
+                  1.061708,
+                  1.388209,
+                  1.1265
+                ],
+                "summary": {
+                  "min": 1.061708,
+                  "p50": 1.1265,
+                  "p95": 1.388209,
+                  "max": 1.388209
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.465542,
+                  0.387,
+                  0.359417,
+                  0.437333,
+                  0.394125
+                ],
+                "summary": {
+                  "min": 0.359417,
+                  "p50": 0.394125,
+                  "p95": 0.465542,
+                  "max": 0.465542
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  1.994541,
+                  2.012667,
+                  1.933375,
+                  2.125917,
+                  1.995625
+                ],
+                "summary": {
+                  "min": 1.933375,
+                  "p50": 1.995625,
+                  "p95": 2.125917,
+                  "max": 2.125917
+                }
+              }
+            }
+          },
+          "suffix-16": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 5,
+            "data_bytes": 1215,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "suffix",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 1215,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 205,
+                  "p50": 245.0,
+                  "p95": 263,
+                  "max": 263
+                },
+                "total_bytes": 63330,
+                "amplification": 0.8630887483645878,
+                "per_request_amplification": {
+                  "min": 0.3803339517625232,
+                  "p50": 0.8367346938775511,
+                  "p95": 5.0,
+                  "max": 5.844444444444444
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 205,
+                  "p50": 245.0,
+                  "p95": 263,
+                  "max": 263
+                },
+                "total_bytes": 63330,
+                "amplification": 0.8630887483645878,
+                "per_request_amplification": {
+                  "min": 0.3803339517625232,
+                  "p50": 0.8367346938775511,
+                  "p95": 5.0,
+                  "max": 5.844444444444444
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 8624,
+                  "p50": 16170.0,
+                  "p95": 16307,
+                  "max": 16307
+                },
+                "total_bytes": 3924595,
+                "amplification": 53.48608536851287,
+                "per_request_amplification": {
+                  "min": 16.0,
+                  "p50": 55.0,
+                  "p95": 330.0,
+                  "max": 357.8888888888889
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 63330
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 202,
+                  "misses": 54,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 13147,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 790901,
+                  "stored_amplification": 0.17917302660270387,
+                  "decoded_amplification": 10.778742368076756
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1215,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.016558547754034016,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.019084,
+                  1.02175,
+                  0.961417,
+                  1.03625,
+                  1.018
+                ],
+                "summary": {
+                  "min": 0.961417,
+                  "p50": 1.019084,
+                  "p95": 1.03625,
+                  "max": 1.03625
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.318292,
+                  0.336583,
+                  0.317,
+                  0.32425,
+                  0.32425
+                ],
+                "summary": {
+                  "min": 0.317,
+                  "p50": 0.32425,
+                  "p95": 0.336583,
+                  "max": 0.336583
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  3.975042,
+                  4.034541,
+                  4.077416,
+                  3.766375,
+                  3.861083
+                ],
+                "summary": {
+                  "min": 3.766375,
+                  "p50": 3.975042,
+                  "p95": 4.077416,
+                  "max": 4.077416
+                }
+              }
+            }
+          },
+          "suffix-64": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 2,
+            "data_bytes": 1018,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "suffix",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 1018,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 201,
+                  "p50": 817.0,
+                  "p95": 817,
+                  "max": 817
+                },
+                "total_bytes": 191904,
+                "amplification": 2.6153510684692542,
+                "per_request_amplification": {
+                  "min": 0.37291280148423006,
+                  "p50": 2.7789115646258504,
+                  "p95": 16.6734693877551,
+                  "max": 18.155555555555555
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 201,
+                  "p50": 817.0,
+                  "p95": 817,
+                  "max": 817
+                },
+                "total_bytes": 191904,
+                "amplification": 2.6153510684692542,
+                "per_request_amplification": {
+                  "min": 0.37291280148423006,
+                  "p50": 2.7789115646258504,
+                  "p95": 16.6734693877551,
+                  "max": 18.155555555555555
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 8232,
+                  "p50": 65144.0,
+                  "p95": 65144,
+                  "max": 65144
+                },
+                "total_bytes": 15083328,
+                "amplification": 205.5621456607065,
+                "per_request_amplification": {
+                  "min": 15.272727272727273,
+                  "p50": 198.0060790273556,
+                  "p95": 1329.469387755102,
+                  "max": 1447.6444444444444
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 191904
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 201,
+                  "misses": 55,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 28303,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2046296,
+                  "stored_amplification": 0.3857255778456171,
+                  "decoded_amplification": 27.88781072830353
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1018,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.013873746184038378,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.008041,
+                  1.071958,
+                  1.360666,
+                  0.947666,
+                  1.079041
+                ],
+                "summary": {
+                  "min": 0.947666,
+                  "p50": 1.071958,
+                  "p95": 1.360666,
+                  "max": 1.360666
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.301583,
+                  0.304417,
+                  0.31525,
+                  0.299208,
+                  0.34075
+                ],
+                "summary": {
+                  "min": 0.299208,
+                  "p50": 0.304417,
+                  "p95": 0.34075,
+                  "max": 0.34075
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  9.853625,
+                  9.793667,
+                  9.846292,
+                  10.416125,
+                  10.006166
+                ],
+                "summary": {
+                  "min": 9.793667,
+                  "p50": 9.853625,
+                  "p95": 10.416125,
+                  "max": 10.416125
+                }
+              }
+            }
+          },
+          "suffix-256": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 1,
+            "data_bytes": 898,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "suffix",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 898,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 898,
+                  "p50": 898.0,
+                  "p95": 898,
+                  "max": 898
+                },
+                "total_bytes": 229888,
+                "amplification": 3.1330135194068904,
+                "per_request_amplification": {
+                  "min": 1.6660482374768089,
+                  "p50": 3.054421768707483,
+                  "p95": 18.3265306122449,
+                  "max": 19.955555555555556
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 898,
+                  "p50": 898.0,
+                  "p95": 898,
+                  "max": 898
+                },
+                "total_bytes": 229888,
+                "amplification": 3.1330135194068904,
+                "per_request_amplification": {
+                  "min": 1.6660482374768089,
+                  "p50": 3.054421768707483,
+                  "p95": 18.3265306122449,
+                  "max": 19.955555555555556
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 73376,
+                  "p50": 73376.0,
+                  "p95": 73376,
+                  "max": 73376
+                },
+                "total_bytes": 18784256,
+                "amplification": 256.0,
+                "per_request_amplification": {
+                  "min": 136.13358070500928,
+                  "p50": 249.57823129251702,
+                  "p95": 1497.469387755102,
+                  "max": 1630.5777777777778
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 229888
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 229888,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 3.1330135194068904,
+                  "decoded_amplification": 256.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 229888,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 3.1330135194068904,
+                  "decoded_amplification": 256.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 898,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.012238334060183166,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 898,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.012238334060183166,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  1.109167,
+                  0.973208,
+                  0.932708,
+                  0.968667,
+                  1.094375
+                ],
+                "summary": {
+                  "min": 0.932708,
+                  "p50": 0.973208,
+                  "p95": 1.109167,
+                  "max": 1.109167
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.353459,
+                  0.324958,
+                  0.298042,
+                  0.278917,
+                  0.338334
+                ],
+                "summary": {
+                  "min": 0.278917,
+                  "p50": 0.324958,
+                  "p95": 0.353459,
+                  "max": 0.353459
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  12.042666,
+                  12.18375,
+                  11.373333,
+                  11.800958,
+                  11.934167
+                ],
+                "summary": {
+                  "min": 11.373333,
+                  "p50": 11.934167,
+                  "p95": 12.18375,
+                  "max": 12.18375
+                }
+              }
+            }
+          },
+          "similarity-4": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 19,
+            "data_bytes": 3293,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "similarity",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 3293,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 129,
+                  "p50": 171.0,
+                  "p95": 204,
+                  "max": 204
+                },
+                "total_bytes": 44681,
+                "amplification": 0.6089320758831226,
+                "per_request_amplification": {
+                  "min": 0.26326530612244897,
+                  "p50": 0.6220871327254306,
+                  "p95": 3.5319148936170213,
+                  "max": 4.340425531914893
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 129,
+                  "p50": 171.0,
+                  "p95": 204,
+                  "max": 204
+                },
+                "total_bytes": 44681,
+                "amplification": 0.6089320758831226,
+                "per_request_amplification": {
+                  "min": 0.26326530612244897,
+                  "p50": 0.6220871327254306,
+                  "p95": 3.5319148936170213,
+                  "max": 4.340425531914893
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 3038,
+                  "p50": 3920.0,
+                  "p95": 4022,
+                  "max": 4053
+                },
+                "total_bytes": 991567,
+                "amplification": 13.513505778456171,
+                "per_request_amplification": {
+                  "min": 6.2,
+                  "p50": 13.467687074829932,
+                  "p95": 80.79591836734694,
+                  "max": 84.7872340425532
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 44681
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 218,
+                  "misses": 38,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 6662,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 147561,
+                  "stored_amplification": 0.09079262974269516,
+                  "decoded_amplification": 2.011025403401657
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 206,
+                  "misses": 50,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 8606,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 193688,
+                  "stored_amplification": 0.11728630614914959,
+                  "decoded_amplification": 2.639664195377235
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 3293,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.044878434365460095,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 237,
+                  "misses": 19,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 3293,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.044878434365460095,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  37.209958,
+                  37.289542,
+                  37.19825,
+                  36.9905,
+                  36.994833
+                ],
+                "summary": {
+                  "min": 36.9905,
+                  "p50": 37.19825,
+                  "p95": 37.289542,
+                  "max": 37.289542
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.433209,
+                  0.403084,
+                  0.432542,
+                  0.430625,
+                  0.392792
+                ],
+                "summary": {
+                  "min": 0.392792,
+                  "p50": 0.430625,
+                  "p95": 0.433209,
+                  "max": 0.433209
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  2.239292,
+                  2.38675,
+                  2.013708,
+                  1.976292,
+                  2.133
+                ],
+                "summary": {
+                  "min": 1.976292,
+                  "p50": 2.133,
+                  "p95": 2.38675,
+                  "max": 2.38675
+                }
+              }
+            }
+          },
+          "similarity-16": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 5,
+            "data_bytes": 2094,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "similarity",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 2094,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 217,
+                  "p50": 448.0,
+                  "p95": 519,
+                  "max": 519
+                },
+                "total_bytes": 112983,
+                "amplification": 1.539781399912778,
+                "per_request_amplification": {
+                  "min": 0.4025974025974026,
+                  "p50": 1.5238095238095237,
+                  "p95": 9.340425531914894,
+                  "max": 11.042553191489361
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 217,
+                  "p50": 448.0,
+                  "p95": 519,
+                  "max": 519
+                },
+                "total_bytes": 112983,
+                "amplification": 1.539781399912778,
+                "per_request_amplification": {
+                  "min": 0.4025974025974026,
+                  "p50": 1.5238095238095237,
+                  "p95": 9.340425531914894,
+                  "max": 11.042553191489361
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 8157,
+                  "p50": 16298.0,
+                  "p95": 16345,
+                  "max": 16345
+                },
+                "total_bytes": 3945841,
+                "amplification": 53.77563508504143,
+                "per_request_amplification": {
+                  "min": 15.133580705009276,
+                  "p50": 55.45918367346938,
+                  "p95": 333.57142857142856,
+                  "max": 362.4888888888889
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 112983
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 221,
+                  "misses": 35,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 14349,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 505364,
+                  "stored_amplification": 0.19555440470998692,
+                  "decoded_amplification": 6.887320104666376
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 205,
+                  "misses": 51,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 20805,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 725534,
+                  "stored_amplification": 0.2835395769733973,
+                  "decoded_amplification": 9.887892498909725
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2094,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.02853794156127344,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 251,
+                  "misses": 5,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 2094,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.02853794156127344,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  36.710458,
+                  38.4425,
+                  36.796375,
+                  36.702125,
+                  36.32925
+                ],
+                "summary": {
+                  "min": 36.32925,
+                  "p50": 36.710458,
+                  "p95": 38.4425,
+                  "max": 38.4425
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.340167,
+                  0.325375,
+                  0.352875,
+                  0.335333,
+                  0.360583
+                ],
+                "summary": {
+                  "min": 0.325375,
+                  "p50": 0.340167,
+                  "p95": 0.360583,
+                  "max": 0.360583
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  3.953334,
+                  3.95575,
+                  3.989667,
+                  4.082541,
+                  3.975042
+                ],
+                "summary": {
+                  "min": 3.953334,
+                  "p50": 3.975042,
+                  "p95": 4.082541,
+                  "max": 4.082541
+                }
+              }
+            }
+          },
+          "similarity-64": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 2,
+            "data_bytes": 1852,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "similarity",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 1852,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 213,
+                  "p50": 1639.0,
+                  "p95": 1639,
+                  "max": 1639
+                },
+                "total_bytes": 381082,
+                "amplification": 5.193551024858264,
+                "per_request_amplification": {
+                  "min": 0.39517625231910947,
+                  "p50": 5.092468760553867,
+                  "p95": 33.44897959183673,
+                  "max": 36.422222222222224
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 213,
+                  "p50": 1639.0,
+                  "p95": 1639,
+                  "max": 1639
+                },
+                "total_bytes": 381082,
+                "amplification": 5.193551024858264,
+                "per_request_amplification": {
+                  "min": 0.39517625231910947,
+                  "p50": 5.092468760553867,
+                  "p95": 33.44897959183673,
+                  "max": 36.422222222222224
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 7922,
+                  "p50": 65454.0,
+                  "p95": 65454,
+                  "max": 65454
+                },
+                "total_bytes": 15202860,
+                "amplification": 207.19117967727868,
+                "per_request_amplification": {
+                  "min": 14.697588126159555,
+                  "p50": 203.3694022289767,
+                  "p95": 1335.795918367347,
+                  "max": 1454.5333333333333
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 381082
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 212,
+                  "misses": 44,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 40744,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1614272,
+                  "stored_amplification": 0.5552769297863062,
+                  "decoded_amplification": 22.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 205,
+                  "misses": 51,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 47939,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1899854,
+                  "stored_amplification": 0.6533335150457915,
+                  "decoded_amplification": 25.892035542956826
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1852,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.025239860444832098,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 254,
+                  "misses": 2,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1852,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.025239860444832098,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  36.641541,
+                  37.46925,
+                  37.520125,
+                  36.468,
+                  35.861958
+                ],
+                "summary": {
+                  "min": 35.861958,
+                  "p50": 36.641541,
+                  "p95": 37.520125,
+                  "max": 37.520125
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.316167,
+                  0.322333,
+                  0.33725,
+                  0.350791,
+                  0.321208
+                ],
+                "summary": {
+                  "min": 0.316167,
+                  "p50": 0.322333,
+                  "p95": 0.350791,
+                  "max": 0.350791
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  10.395,
+                  10.804417,
+                  10.112666,
+                  10.557125,
+                  10.776917
+                ],
+                "summary": {
+                  "min": 10.112666,
+                  "p50": 10.557125,
+                  "p95": 10.804417,
+                  "max": 10.804417
+                }
+              }
+            }
+          },
+          "similarity-256": {
+            "files": 256,
+            "unique_files": 256,
+            "block_count": 1,
+            "data_bytes": 1799,
+            "dictionary_bytes": 0,
+            "source_bytes": 73376,
+            "layout": "similarity",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 1799,
+            "cold_read": {
+              "requests": 256,
+              "requested_bytes": 73376,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 1799,
+                  "p50": 1799.0,
+                  "p95": 1799,
+                  "max": 1799
+                },
+                "total_bytes": 460544,
+                "amplification": 6.276493676406455,
+                "per_request_amplification": {
+                  "min": 3.3376623376623376,
+                  "p50": 6.119047619047619,
+                  "p95": 36.714285714285715,
+                  "max": 39.977777777777774
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 1799,
+                  "p50": 1799.0,
+                  "p95": 1799,
+                  "max": 1799
+                },
+                "total_bytes": 460544,
+                "amplification": 6.276493676406455,
+                "per_request_amplification": {
+                  "min": 3.3376623376623376,
+                  "p50": 6.119047619047619,
+                  "p95": 36.714285714285715,
+                  "max": 39.977777777777774
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 73376,
+                  "p50": 73376.0,
+                  "p95": 73376,
+                  "max": 73376
+                },
+                "total_bytes": 18784256,
+                "amplification": 256.0,
+                "per_request_amplification": {
+                  "min": 136.13358070500928,
+                  "p50": 249.57823129251702,
+                  "p95": 1497.469387755102,
+                  "max": 1630.5777777777778
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 460544
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 460544,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 6.276493676406455,
+                  "decoded_amplification": 256.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 256,
+                  "hits": 0,
+                  "misses": 256,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 460544,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 18784256,
+                  "stored_amplification": 6.276493676406455,
+                  "decoded_amplification": 256.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1799,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.024517553423462714,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 256,
+                  "hits": 255,
+                  "misses": 1,
+                  "requested_bytes": 73376,
+                  "stored_bytes": 1799,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 73376,
+                  "stored_amplification": 0.024517553423462714,
+                  "decoded_amplification": 1.0
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  37.717208,
+                  37.248875,
+                  38.134542,
+                  36.764167,
+                  37.511
+                ],
+                "summary": {
+                  "min": 36.764167,
+                  "p50": 37.511,
+                  "p95": 38.134542,
+                  "max": 38.134542
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  0.316625,
+                  0.340541,
+                  0.357167,
+                  0.309459,
+                  0.314834
+                ],
+                "summary": {
+                  "min": 0.309459,
+                  "p50": 0.316625,
+                  "p95": 0.357167,
+                  "max": 0.357167
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  12.79575,
+                  13.111958,
+                  12.298542,
+                  12.217584,
+                  12.692917
+                ],
+                "summary": {
+                  "min": 12.217584,
+                  "p50": 12.692917,
+                  "p95": 13.111958,
+                  "max": 13.111958
+                }
+              }
+            }
+          }
+        }
+      },
+      "MIXED": {
+        "files": 2270,
+        "empty_files": 10,
+        "logical_bytes": 1380185,
+        "unique_content_bytes": 1367623,
+        "manifest_blake3": "63a1eee7c4ae4307d29829b6e2578966969602edbd10512df7b4749147d89a0e",
+        "training": {
+          "samples": 1280,
+          "bytes": 778182,
+          "samples_blake3": "bca860c11e397089cd69fb04865ab58f46472d54f43df0e6ff77557ec60ddecb",
+          "dictionaries": {
+            "4": {
+              "bytes": 4096,
+              "blake3": "a9231300dedd6a23c981f79f07289d3532253a71e6ef9fdc4492bb5703dc1225",
+              "training_wall_ms": [
+                19.991208,
+                19.174125,
+                18.135583,
+                18.39775,
+                18.146666
+              ]
+            },
+            "16": {
+              "bytes": 16384,
+              "blake3": "6fb46f27a1945618f071c22572856566804669076d9bf6143951b95183afe536",
+              "training_wall_ms": [
+                16.937917,
+                17.179083,
+                17.875375,
+                18.788541,
+                17.455459
+              ]
+            }
+          }
+        },
+        "variants": {
+          "individual": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 2240,
+            "data_bytes": 938937,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 938937,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 300,
+                  "p50": 352.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 947677,
+                "amplification": 0.6866304154877788,
+                "per_request_amplification": {
+                  "min": 0.42028985507246375,
+                  "p50": 0.7290167865707434,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 300,
+                  "p50": 352.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 947677,
+                "amplification": 0.6866304154877788,
+                "per_request_amplification": {
+                  "min": 0.42028985507246375,
+                  "p50": 0.7290167865707434,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 384,
+                  "p50": 634.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 1380185,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 947677
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 947677,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.6866304154877788,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 947677,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.6866304154877788,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 4,
+                  "misses": 2256,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 946206,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1378115,
+                  "stored_amplification": 0.6855646163376649,
+                  "decoded_amplification": 0.9985002010600028
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 14,
+                  "misses": 2246,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 941597,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1371428,
+                  "stored_amplification": 0.6822252089393813,
+                  "decoded_amplification": 0.9936551983973163
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  17.335084,
+                  20.357208,
+                  19.086125,
+                  18.490875,
+                  18.952583
+                ],
+                "summary": {
+                  "min": 17.335084,
+                  "p50": 18.952583,
+                  "p95": 20.357208,
+                  "max": 20.357208
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  9.882583,
+                  12.200375,
+                  11.1585,
+                  10.843833,
+                  11.08975
+                ],
+                "summary": {
+                  "min": 9.882583,
+                  "p50": 11.08975,
+                  "p95": 12.200375,
+                  "max": 12.200375
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  10.877292,
+                  12.314,
+                  12.239041,
+                  12.568583,
+                  12.398458
+                ],
+                "summary": {
+                  "min": 10.877292,
+                  "p50": 12.314,
+                  "p95": 12.568583,
+                  "max": 12.568583
+                }
+              }
+            }
+          },
+          "dictionary-4": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 2240,
+            "data_bytes": 405421,
+            "dictionary_bytes": 4096,
+            "source_bytes": 1380185,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 409517,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 384,
+                  "p50": 4133.0,
+                  "p95": 4181,
+                  "max": 4195
+                },
+                "total_bytes": 7814956,
+                "amplification": 5.662252524118143,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 5.782805663860495,
+                  "p95": 10.48730964467005,
+                  "max": 10.49492385786802
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 33,
+                  "p50": 39.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 409388,
+                "amplification": 0.29661820697949914,
+                "per_request_amplification": {
+                  "min": 0.0480295566502463,
+                  "p50": 0.09112709832134293,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 384,
+                  "p50": 634.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 1380185,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 1808,
+              "stored_with_one_dictionary_load": 413484
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 413484,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.29958592507526166,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 413484,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.29958592507526166,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 4,
+                  "misses": 2256,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 412972,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 1378115,
+                  "stored_amplification": 0.2992149603132913,
+                  "decoded_amplification": 0.9985002010600028
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 14,
+                  "misses": 2246,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 410792,
+                  "dictionary_bytes_loaded": 4096,
+                  "decoded_bytes": 1371428,
+                  "stored_amplification": 0.2976354619127146,
+                  "decoded_amplification": 0.9936551983973163
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  12.782375,
+                  13.247834,
+                  13.958791,
+                  14.186875,
+                  13.798083
+                ],
+                "summary": {
+                  "min": 12.782375,
+                  "p50": 13.798083,
+                  "p95": 14.186875,
+                  "max": 14.186875
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  7.650084,
+                  7.619083,
+                  8.042166,
+                  8.452708,
+                  8.250375
+                ],
+                "summary": {
+                  "min": 7.619083,
+                  "p50": 8.042166,
+                  "p95": 8.452708,
+                  "max": 8.452708
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  8.50975,
+                  8.240125,
+                  10.082917,
+                  9.828542,
+                  9.334458
+                ],
+                "summary": {
+                  "min": 8.240125,
+                  "p50": 9.334458,
+                  "p95": 10.082917,
+                  "max": 10.082917
+                }
+              }
+            }
+          },
+          "dictionary-16": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 2240,
+            "data_bytes": 407187,
+            "dictionary_bytes": 16384,
+            "source_bytes": 1380185,
+            "layout": "individual",
+            "block_cap_bytes": null,
+            "stored_payload_bytes": 423571,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 384,
+                  "p50": 16423.0,
+                  "p95": 16471,
+                  "max": 16482
+                },
+                "total_bytes": 30033452,
+                "amplification": 21.760453852200975,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 22.964642827871252,
+                  "p95": 41.67258883248731,
+                  "max": 41.6751269035533
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 33,
+                  "p50": 40.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 411180,
+                "amplification": 0.2979165836463952,
+                "per_request_amplification": {
+                  "min": 0.04187192118226601,
+                  "p50": 0.09352517985611511,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 384,
+                  "p50": 634.0,
+                  "p95": 887,
+                  "max": 1022
+                },
+                "total_bytes": 1380185,
+                "amplification": 1.0,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 1.0,
+                  "p95": 1.0,
+                  "max": 1.0
+                }
+              },
+              "requests_needing_dictionary": 1808,
+              "stored_with_one_dictionary_load": 427564
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 427564,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.30978745602944535,
+                  "decoded_amplification": 1.0
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 427564,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 1380185,
+                  "stored_amplification": 0.30978745602944535,
+                  "decoded_amplification": 1.0
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 4,
+                  "misses": 2256,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 427052,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 1378115,
+                  "stored_amplification": 0.309416491267475,
+                  "decoded_amplification": 0.9985002010600028
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 14,
+                  "misses": 2246,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 424865,
+                  "dictionary_bytes_loaded": 16384,
+                  "decoded_bytes": 1371428,
+                  "stored_amplification": 0.3078319210830432,
+                  "decoded_amplification": 0.9936551983973163
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  12.32525,
+                  12.650125,
+                  18.435708,
+                  13.738666,
+                  13.417084
+                ],
+                "summary": {
+                  "min": 12.32525,
+                  "p50": 13.417084,
+                  "p95": 18.435708,
+                  "max": 18.435708
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  7.928584,
+                  7.527,
+                  8.457666,
+                  8.417584,
+                  10.896583
+                ],
+                "summary": {
+                  "min": 7.527,
+                  "p50": 8.417584,
+                  "p95": 10.896583,
+                  "max": 10.896583
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  8.449667,
+                  8.280792,
+                  8.620125,
+                  9.680084,
+                  11.697375
+                ],
+                "summary": {
+                  "min": 8.280792,
+                  "p50": 8.620125,
+                  "p95": 11.697375,
+                  "max": 11.697375
+                }
+              }
+            }
+          },
+          "path-4": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 363,
+            "data_bytes": 829185,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "path",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 829185,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 1718,
+                  "p50": 2258.0,
+                  "p95": 2936,
+                  "max": 3183
+                },
+                "total_bytes": 5142957,
+                "amplification": 3.72628089712611,
+                "per_request_amplification": {
+                  "min": 2.165024630541872,
+                  "p50": 3.8121545791160214,
+                  "p95": 6.213197969543147,
+                  "max": 8.078680203045685
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 1718,
+                  "p50": 2258.0,
+                  "p95": 2936,
+                  "max": 3183
+                },
+                "total_bytes": 5142957,
+                "amplification": 3.72628089712611,
+                "per_request_amplification": {
+                  "min": 2.165024630541872,
+                  "p50": 3.8121545791160214,
+                  "p95": 6.213197969543147,
+                  "max": 8.078680203045685
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 3102,
+                  "p50": 3812.0,
+                  "p95": 4064,
+                  "max": 4094
+                },
+                "total_bytes": 8539278,
+                "amplification": 6.187053184899126,
+                "per_request_amplification": {
+                  "min": 3.224798387096774,
+                  "p50": 6.009113850438419,
+                  "p95": 9.713197969543147,
+                  "max": 10.576227390180879
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 5142957
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 1877,
+                  "misses": 383,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 874779,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1441890,
+                  "stored_amplification": 0.6338128584211536,
+                  "decoded_amplification": 1.0447077746823796
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 85,
+                  "misses": 2175,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 4949040,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 8217389,
+                  "stored_amplification": 3.5857801671515053,
+                  "decoded_amplification": 5.9538315515673625
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 1880,
+                  "misses": 380,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 867658,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1431357,
+                  "stored_amplification": 0.6286534051594532,
+                  "decoded_amplification": 1.0370761890616114
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 743,
+                  "misses": 1517,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 3451903,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 5723308,
+                  "stored_amplification": 2.501043700663317,
+                  "decoded_amplification": 4.146768730278912
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  11.70225,
+                  11.497625,
+                  12.1215,
+                  12.820917,
+                  15.214791
+                ],
+                "summary": {
+                  "min": 11.497625,
+                  "p50": 12.1215,
+                  "p95": 15.214791,
+                  "max": 15.214791
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  6.781333,
+                  6.534375,
+                  6.80125,
+                  7.32125,
+                  7.125583
+                ],
+                "summary": {
+                  "min": 6.534375,
+                  "p50": 6.80125,
+                  "p95": 7.32125,
+                  "max": 7.32125
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  26.357041,
+                  25.342209,
+                  32.247125,
+                  28.558,
+                  29.14825
+                ],
+                "summary": {
+                  "min": 25.342209,
+                  "p50": 28.558,
+                  "p95": 32.247125,
+                  "max": 32.247125
+                }
+              }
+            }
+          },
+          "path-16": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 86,
+            "data_bytes": 502074,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "path",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 502074,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 4310,
+                  "p50": 5903.0,
+                  "p95": 6439,
+                  "max": 6553
+                },
+                "total_bytes": 13197469,
+                "amplification": 9.562101457413318,
+                "per_request_amplification": {
+                  "min": 4.344758064516129,
+                  "p50": 9.359167203682706,
+                  "p95": 15.208121827411167,
+                  "max": 16.631979695431472
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 4310,
+                  "p50": 5903.0,
+                  "p95": 6439,
+                  "max": 6553
+                },
+                "total_bytes": 13197469,
+                "amplification": 9.562101457413318,
+                "per_request_amplification": {
+                  "min": 4.344758064516129,
+                  "p50": 9.359167203682706,
+                  "p95": 15.208121827411167,
+                  "max": 16.631979695431472
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 7739,
+                  "p50": 16005.0,
+                  "p95": 16335,
+                  "max": 16370
+                },
+                "total_bytes": 36066531,
+                "amplification": 26.131664233417983,
+                "per_request_amplification": {
+                  "min": 7.801411290322581,
+                  "p50": 25.239747634069403,
+                  "p95": 40.36548223350254,
+                  "max": 42.5390625
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 13197469
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 2154,
+                  "misses": 106,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 619684,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1687855,
+                  "stored_amplification": 0.4489861866344005,
+                  "decoded_amplification": 1.2229193912410292
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 104,
+                  "misses": 2156,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 12589949,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 34402290,
+                  "stored_amplification": 9.121928582037915,
+                  "decoded_amplification": 24.925854142741734
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 2154,
+                  "misses": 106,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 619684,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1687855,
+                  "stored_amplification": 0.4489861866344005,
+                  "decoded_amplification": 1.2229193912410292
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 803,
+                  "misses": 1457,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 8506604,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 23242085,
+                  "stored_amplification": 6.163379546944793,
+                  "decoded_amplification": 16.839833065857114
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  8.388167,
+                  7.930625,
+                  10.445208,
+                  8.598333,
+                  9.438459
+                ],
+                "summary": {
+                  "min": 7.930625,
+                  "p50": 8.598333,
+                  "p95": 10.445208,
+                  "max": 10.445208
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  4.220875,
+                  4.161167,
+                  5.093,
+                  4.474291,
+                  4.685708
+                ],
+                "summary": {
+                  "min": 4.161167,
+                  "p50": 4.474291,
+                  "p95": 5.093,
+                  "max": 5.093
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  36.508375,
+                  35.754333,
+                  41.292708,
+                  38.905875,
+                  39.095917
+                ],
+                "summary": {
+                  "min": 35.754333,
+                  "p50": 38.905875,
+                  "p95": 41.292708,
+                  "max": 41.292708
+                }
+              }
+            }
+          },
+          "path-64": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 21,
+            "data_bytes": 410391,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "path",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 410391,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 18729,
+                  "p50": 19268.0,
+                  "p95": 20377,
+                  "max": 20551
+                },
+                "total_bytes": 44149905,
+                "amplification": 31.988396483080166,
+                "per_request_amplification": {
+                  "min": 18.521182266009852,
+                  "p50": 30.422712933753942,
+                  "p95": 48.954314720812185,
+                  "max": 52.15989847715736
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 18729,
+                  "p50": 19268.0,
+                  "p95": 20377,
+                  "max": 20551
+                },
+                "total_bytes": 44149905,
+                "amplification": 31.988396483080166,
+                "per_request_amplification": {
+                  "min": 18.521182266009852,
+                  "p50": 30.422712933753942,
+                  "p95": 48.954314720812185,
+                  "max": 52.15989847715736
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 62919,
+                  "p50": 65286.0,
+                  "p95": 65512,
+                  "max": 65532
+                },
+                "total_bytes": 147200393,
+                "amplification": 106.65265381090217,
+                "per_request_amplification": {
+                  "min": 61.564579256360076,
+                  "p50": 103.0031545741325,
+                  "p95": 165.002538071066,
+                  "max": 169.2109375
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 44149905
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 2223,
+                  "misses": 37,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 724845,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2411333,
+                  "stored_amplification": 0.5251795954890105,
+                  "decoded_amplification": 1.747108539797201
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 114,
+                  "misses": 2146,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 41919772,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 139771583,
+                  "stored_amplification": 30.37257469107402,
+                  "decoded_amplification": 101.2701797222836
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 2223,
+                  "misses": 37,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 724845,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2411333,
+                  "stored_amplification": 0.5251795954890105,
+                  "decoded_amplification": 1.747108539797201
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 875,
+                  "misses": 1385,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 27046447,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 90218334,
+                  "stored_amplification": 19.596247604487804,
+                  "decoded_amplification": 65.36684140169615
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  7.112792,
+                  8.7215,
+                  9.40625,
+                  8.074125,
+                  8.272459
+                ],
+                "summary": {
+                  "min": 7.112792,
+                  "p50": 8.272459,
+                  "p95": 9.40625,
+                  "max": 9.40625
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  3.748792,
+                  3.761042,
+                  4.183167,
+                  4.13625,
+                  4.132167
+                ],
+                "summary": {
+                  "min": 3.748792,
+                  "p50": 4.132167,
+                  "p95": 4.183167,
+                  "max": 4.183167
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  98.932458,
+                  95.101792,
+                  102.598166,
+                  104.055125,
+                  103.203125
+                ],
+                "summary": {
+                  "min": 95.101792,
+                  "p50": 102.598166,
+                  "p95": 104.055125,
+                  "max": 104.055125
+                }
+              }
+            }
+          },
+          "path-256": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 6,
+            "data_bytes": 386760,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "path",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 386760,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 18226,
+                  "p50": 74176.0,
+                  "p95": 74495,
+                  "max": 74495
+                },
+                "total_bytes": 161303170,
+                "amplification": 116.87068762520967,
+                "per_request_amplification": {
+                  "min": 18.37298387096774,
+                  "p50": 113.87220984645745,
+                  "p95": 186.11675126903555,
+                  "max": 193.16666666666666
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 18226,
+                  "p50": 74176.0,
+                  "p95": 74495,
+                  "max": 74495
+                },
+                "total_bytes": 161303170,
+                "amplification": 116.87068762520967,
+                "per_request_amplification": {
+                  "min": 18.37298387096774,
+                  "p50": 113.87220984645745,
+                  "p95": 186.11675126903555,
+                  "max": 193.16666666666666
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 58617,
+                  "p50": 261911.0,
+                  "p95": 262094,
+                  "max": 262094
+                },
+                "total_bytes": 572369064,
+                "amplification": 414.70459684752404,
+                "per_request_amplification": {
+                  "min": 59.08971774193548,
+                  "p50": 412.4479495268139,
+                  "p95": 663.9010152284264,
+                  "max": 682.1145833333334
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 161303170
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 94,
+                  "misses": 2166,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 159589926,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 566859066,
+                  "stored_amplification": 115.62937287392631,
+                  "decoded_amplification": 410.7123798621199
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 94,
+                  "misses": 2166,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 159589926,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 566859066,
+                  "stored_amplification": 115.62937287392631,
+                  "decoded_amplification": 410.7123798621199
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 2250,
+                  "misses": 10,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 683156,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2414535,
+                  "stored_amplification": 0.494974224469908,
+                  "decoded_amplification": 1.749428518640617
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 856,
+                  "misses": 1404,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 98751708,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 350304060,
+                  "stored_amplification": 71.5496168991838,
+                  "decoded_amplification": 253.80949655299833
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  7.575791,
+                  7.158959,
+                  7.369542,
+                  8.157542,
+                  7.928458
+                ],
+                "summary": {
+                  "min": 7.158959,
+                  "p50": 7.575791,
+                  "p95": 8.157542,
+                  "max": 8.157542
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  3.708333,
+                  3.846916,
+                  3.787917,
+                  4.503708,
+                  4.224792
+                ],
+                "summary": {
+                  "min": 3.708333,
+                  "p50": 3.846916,
+                  "p95": 4.503708,
+                  "max": 4.503708
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  337.341875,
+                  330.491208,
+                  364.297667,
+                  367.393667,
+                  357.679583
+                ],
+                "summary": {
+                  "min": 330.491208,
+                  "p50": 357.679583,
+                  "p95": 367.393667,
+                  "max": 367.393667
+                }
+              }
+            }
+          },
+          "suffix-4": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 364,
+            "data_bytes": 462660,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "suffix",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 462660,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 429,
+                  "p50": 532.0,
+                  "p95": 3939,
+                  "max": 4086
+                },
+                "total_bytes": 2624294,
+                "amplification": 1.90140742001978,
+                "per_request_amplification": {
+                  "min": 0.5566502463054187,
+                  "p50": 1.0551558752997603,
+                  "p95": 6.878143133462283,
+                  "max": 10.420103092783505
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 429,
+                  "p50": 532.0,
+                  "p95": 3939,
+                  "max": 4086
+                },
+                "total_bytes": 2624294,
+                "amplification": 1.90140742001978,
+                "per_request_amplification": {
+                  "min": 0.5566502463054187,
+                  "p50": 1.0551558752997603,
+                  "p95": 6.878143133462283,
+                  "max": 10.420103092783505
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 2658,
+                  "p50": 3802.0,
+                  "p95": 3987,
+                  "max": 4086
+                },
+                "total_bytes": 8541557,
+                "amplification": 6.188704412814224,
+                "per_request_amplification": {
+                  "min": 3.1052104208416833,
+                  "p50": 5.720820189274448,
+                  "p95": 10.119289340101522,
+                  "max": 10.420103092783505
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 2624294
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 1873,
+                  "misses": 387,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 488450,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1454910,
+                  "stored_amplification": 0.3539018320007825,
+                  "decoded_amplification": 1.0541412926527964
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 98,
+                  "misses": 2162,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 2533247,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 8169561,
+                  "stored_amplification": 1.8354401764980781,
+                  "decoded_amplification": 5.91917822610737
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 1876,
+                  "misses": 384,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 487021,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1443545,
+                  "stored_amplification": 0.35286646355379897,
+                  "decoded_amplification": 1.0459068892938266
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 797,
+                  "misses": 1463,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 1778995,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 5510454,
+                  "stored_amplification": 1.2889540170339484,
+                  "decoded_amplification": 3.9925473758952603
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  13.34975,
+                  12.635375,
+                  14.411875,
+                  14.808375,
+                  14.368042
+                ],
+                "summary": {
+                  "min": 12.635375,
+                  "p50": 14.368042,
+                  "p95": 14.808375,
+                  "max": 14.808375
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  5.397292,
+                  5.3265,
+                  5.723541,
+                  6.514083,
+                  5.708542
+                ],
+                "summary": {
+                  "min": 5.3265,
+                  "p50": 5.708542,
+                  "p95": 6.514083,
+                  "max": 6.514083
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  18.808542,
+                  18.594416,
+                  22.433083,
+                  21.658209,
+                  20.515792
+                ],
+                "summary": {
+                  "min": 18.594416,
+                  "p50": 20.515792,
+                  "p95": 22.433083,
+                  "max": 22.433083
+                }
+              }
+            }
+          },
+          "suffix-16": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 86,
+            "data_bytes": 385747,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "suffix",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 385747,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 648,
+                  "p50": 825.0,
+                  "p95": 16130,
+                  "max": 16380
+                },
+                "total_bytes": 8989904,
+                "amplification": 6.513549995109352,
+                "per_request_amplification": {
+                  "min": 0.8041871921182266,
+                  "p50": 1.9555555555555555,
+                  "p95": 29.251346499102333,
+                  "max": 41.57216494845361
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 648,
+                  "p50": 825.0,
+                  "p95": 16130,
+                  "max": 16380
+                },
+                "total_bytes": 8989904,
+                "amplification": 6.513549995109352,
+                "per_request_amplification": {
+                  "min": 0.8041871921182266,
+                  "p50": 1.9555555555555555,
+                  "p95": 29.251346499102333,
+                  "max": 41.57216494845361
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 7974,
+                  "p50": 16030.0,
+                  "p95": 16285,
+                  "max": 16380
+                },
+                "total_bytes": 36056933,
+                "amplification": 26.12471009321214,
+                "per_request_amplification": {
+                  "min": 15.234084231145935,
+                  "p50": 24.98422712933754,
+                  "p95": 40.47715736040609,
+                  "max": 41.57216494845361
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 8989904
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 1,
+                  "misses": 2259,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 8974017,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 36041046,
+                  "stored_amplification": 6.502039219380011,
+                  "decoded_amplification": 26.113199317482803
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 136,
+                  "misses": 2124,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 8501056,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 33884980,
+                  "stored_amplification": 6.159359795969381,
+                  "decoded_amplification": 24.551042070447078
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 2151,
+                  "misses": 109,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 482617,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 1736560,
+                  "stored_amplification": 0.34967558696841367,
+                  "decoded_amplification": 1.2582081387640063
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 873,
+                  "misses": 1387,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 5919846,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 22086524,
+                  "stored_amplification": 4.289168481036962,
+                  "decoded_amplification": 16.00258226252278
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  12.964791,
+                  10.6015,
+                  13.028083,
+                  12.559417,
+                  13.8175
+                ],
+                "summary": {
+                  "min": 10.6015,
+                  "p50": 12.964791,
+                  "p95": 13.8175,
+                  "max": 13.8175
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  4.083334,
+                  4.106541,
+                  4.590625,
+                  4.090541,
+                  4.27175
+                ],
+                "summary": {
+                  "min": 4.083334,
+                  "p50": 4.106541,
+                  "p95": 4.590625,
+                  "max": 4.590625
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  34.589959,
+                  34.866125,
+                  39.454583,
+                  40.194416,
+                  37.810125
+                ],
+                "summary": {
+                  "min": 34.589959,
+                  "p50": 37.810125,
+                  "p95": 40.194416,
+                  "max": 40.194416
+                }
+              }
+            }
+          },
+          "suffix-64": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 21,
+            "data_bytes": 367808,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "suffix",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 367808,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 1463,
+                  "p50": 2638.0,
+                  "p95": 65428,
+                  "max": 65483
+                },
+                "total_bytes": 34719499,
+                "amplification": 25.15568492629611,
+                "per_request_amplification": {
+                  "min": 1.8017241379310345,
+                  "p50": 6.3261390887290165,
+                  "p95": 116.83571428571429,
+                  "max": 169.70572916666666
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 1463,
+                  "p50": 2638.0,
+                  "p95": 65428,
+                  "max": 65483
+                },
+                "total_bytes": 34719499,
+                "amplification": 25.15568492629611,
+                "per_request_amplification": {
+                  "min": 1.8017241379310345,
+                  "p50": 6.3261390887290165,
+                  "p95": 116.83571428571429,
+                  "max": 169.70572916666666
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 63792,
+                  "p50": 65167.0,
+                  "p95": 65494,
+                  "max": 65532
+                },
+                "total_bytes": 147169816,
+                "amplification": 106.6304995344827,
+                "per_request_amplification": {
+                  "min": 63.80511811023622,
+                  "p50": 103.26498422712933,
+                  "p95": 165.28172588832487,
+                  "max": 169.70572916666666
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 34719499
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 1,
+                  "misses": 2259,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 34660149,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 147104365,
+                  "stored_amplification": 25.112683444610685,
+                  "decoded_amplification": 106.58307763089731
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 114,
+                  "misses": 2146,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 33301813,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 139748401,
+                  "stored_amplification": 24.128513931103438,
+                  "decoded_amplification": 101.25338342323674
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 2221,
+                  "misses": 39,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 724524,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2541413,
+                  "stored_amplification": 0.5249470179722283,
+                  "decoded_amplification": 1.8413567746352844
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 915,
+                  "misses": 1345,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 21378772,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 87594342,
+                  "stored_amplification": 15.48978723866728,
+                  "decoded_amplification": 63.46565279292269
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  10.176125,
+                  10.257,
+                  13.540625,
+                  12.614959,
+                  10.920834
+                ],
+                "summary": {
+                  "min": 10.176125,
+                  "p50": 10.920834,
+                  "p95": 13.540625,
+                  "max": 13.540625
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  4.00075,
+                  3.868959,
+                  4.4225,
+                  4.132708,
+                  3.818916
+                ],
+                "summary": {
+                  "min": 3.818916,
+                  "p50": 4.00075,
+                  "p95": 4.4225,
+                  "max": 4.4225
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  97.810084,
+                  100.534084,
+                  107.0935,
+                  105.746667,
+                  111.012417
+                ],
+                "summary": {
+                  "min": 97.810084,
+                  "p50": 105.746667,
+                  "p95": 111.012417,
+                  "max": 111.012417
+                }
+              }
+            }
+          },
+          "suffix-256": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 6,
+            "data_bytes": 365344,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "suffix",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 365344,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 1785,
+                  "p50": 8081.0,
+                  "p95": 262090,
+                  "max": 262090
+                },
+                "total_bytes": 136078792,
+                "amplification": 98.59460289743767,
+                "per_request_amplification": {
+                  "min": 3.6280487804878048,
+                  "p50": 19.378896882494004,
+                  "p95": 443.46869712351946,
+                  "max": 682.5260416666666
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 1785,
+                  "p50": 8081.0,
+                  "p95": 262090,
+                  "max": 262090
+                },
+                "total_bytes": 136078792,
+                "amplification": 98.59460289743767,
+                "per_request_amplification": {
+                  "min": 3.6280487804878048,
+                  "p50": 19.378896882494004,
+                  "p95": 443.46869712351946,
+                  "max": 682.5260416666666
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 57984,
+                  "p50": 261831.0,
+                  "p95": 262090,
+                  "max": 262090
+                },
+                "total_bytes": 565178210,
+                "amplification": 409.4945315301934,
+                "per_request_amplification": {
+                  "min": 117.85365853658537,
+                  "p50": 381.88775510204084,
+                  "p95": 664.2335025380711,
+                  "max": 682.5260416666666
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 136078792
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 130,
+                  "misses": 2130,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 135846742,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 557640290,
+                  "stored_amplification": 98.42647326264233,
+                  "decoded_amplification": 404.03300282208545
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 130,
+                  "misses": 2130,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 135846742,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 557640290,
+                  "stored_amplification": 98.42647326264233,
+                  "decoded_amplification": 404.03300282208545
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 163,
+                  "misses": 2097,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 134695978,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 522519479,
+                  "stored_amplification": 97.59269808032981,
+                  "decoded_amplification": 378.5865510782975
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 862,
+                  "misses": 1398,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 86586049,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 343315173,
+                  "stored_amplification": 62.735103627412265,
+                  "decoded_amplification": 248.7457645170756
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  10.13825,
+                  10.854042,
+                  12.511291,
+                  12.038,
+                  11.806917
+                ],
+                "summary": {
+                  "min": 10.13825,
+                  "p50": 11.806917,
+                  "p95": 12.511291,
+                  "max": 12.511291
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  3.7465,
+                  3.904042,
+                  4.253875,
+                  4.235834,
+                  4.254083
+                ],
+                "summary": {
+                  "min": 3.7465,
+                  "p50": 4.235834,
+                  "p95": 4.254083,
+                  "max": 4.254083
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  342.8945,
+                  351.1235,
+                  381.960458,
+                  360.512084,
+                  373.4975
+                ],
+                "summary": {
+                  "min": 342.8945,
+                  "p50": 360.512084,
+                  "p95": 381.960458,
+                  "max": 381.960458
+                }
+              }
+            }
+          },
+          "similarity-4": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 362,
+            "data_bytes": 459031,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "similarity",
+            "block_cap_bytes": 4096,
+            "stored_payload_bytes": 459031,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 426,
+                  "p50": 493.0,
+                  "p95": 3912,
+                  "max": 4095
+                },
+                "total_bytes": 2590085,
+                "amplification": 1.8766216123200876,
+                "per_request_amplification": {
+                  "min": 0.5480295566502463,
+                  "p50": 1.0479616306954436,
+                  "p95": 6.881422924901186,
+                  "max": 10.453125
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 426,
+                  "p50": 493.0,
+                  "p95": 3912,
+                  "max": 4095
+                },
+                "total_bytes": 2590085,
+                "amplification": 1.8766216123200876,
+                "per_request_amplification": {
+                  "min": 0.5480295566502463,
+                  "p50": 1.0479616306954436,
+                  "p95": 6.881422924901186,
+                  "max": 10.453125
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 2364,
+                  "p50": 3817.0,
+                  "p95": 4060,
+                  "max": 4095
+                },
+                "total_bytes": 8575911,
+                "amplification": 6.213595278893772,
+                "per_request_amplification": {
+                  "min": 3.2326283987915407,
+                  "p50": 5.937317784256559,
+                  "p95": 10.0,
+                  "max": 10.453125
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 2590085
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 1010,
+                  "misses": 1250,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 2041131,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 4734905,
+                  "stored_amplification": 1.4788821788383442,
+                  "decoded_amplification": 3.430630676322377
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 115,
+                  "misses": 2145,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 2488007,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 8136915,
+                  "stored_amplification": 1.8026619619833573,
+                  "decoded_amplification": 5.895524875288458
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 1543,
+                  "misses": 717,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 1166371,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 2711497,
+                  "stored_amplification": 0.8450830866876542,
+                  "decoded_amplification": 1.9645895296645015
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 785,
+                  "misses": 1475,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 1789607,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 5591313,
+                  "stored_amplification": 1.2966428413582236,
+                  "decoded_amplification": 4.051133000286193
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  578.003625,
+                  575.416958,
+                  590.597375,
+                  591.404708,
+                  594.806375
+                ],
+                "summary": {
+                  "min": 575.416958,
+                  "p50": 590.597375,
+                  "p95": 594.806375,
+                  "max": 594.806375
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  5.842459,
+                  5.467583,
+                  5.649708,
+                  6.404292,
+                  5.725875
+                ],
+                "summary": {
+                  "min": 5.467583,
+                  "p50": 5.725875,
+                  "p95": 6.404292,
+                  "max": 6.404292
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  23.31225,
+                  19.190458,
+                  21.559167,
+                  21.763,
+                  20.40775
+                ],
+                "summary": {
+                  "min": 19.190458,
+                  "p50": 21.559167,
+                  "p95": 23.31225,
+                  "max": 23.31225
+                }
+              }
+            }
+          },
+          "similarity-16": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 86,
+            "data_bytes": 384513,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "similarity",
+            "block_cap_bytes": 16384,
+            "stored_payload_bytes": 384513,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 438,
+                  "p50": 812.0,
+                  "p95": 16243,
+                  "max": 16345
+                },
+                "total_bytes": 8967065,
+                "amplification": 6.497002213471382,
+                "per_request_amplification": {
+                  "min": 0.7524630541871922,
+                  "p50": 1.9400479616306954,
+                  "p95": 28.948051948051948,
+                  "max": 42.03875968992248
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 438,
+                  "p50": 812.0,
+                  "p95": 16243,
+                  "max": 16345
+                },
+                "total_bytes": 8967065,
+                "amplification": 6.497002213471382,
+                "per_request_amplification": {
+                  "min": 0.7524630541871922,
+                  "p50": 1.9400479616306954,
+                  "p95": 28.948051948051948,
+                  "max": 42.03875968992248
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 2758,
+                  "p50": 16097.0,
+                  "p95": 16319,
+                  "max": 16373
+                },
+                "total_bytes": 36249319,
+                "amplification": 26.264101551603588,
+                "per_request_amplification": {
+                  "min": 7.0,
+                  "p50": 25.140904119577105,
+                  "p95": 41.0,
+                  "max": 42.03875968992248
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 8967065
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 0,
+                  "misses": 2260,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 8967065,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 36249319,
+                  "stored_amplification": 6.497002213471382,
+                  "decoded_amplification": 26.264101551603588
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 110,
+                  "misses": 2150,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 8608624,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 34479523,
+                  "stored_amplification": 6.237297173929582,
+                  "decoded_amplification": 24.981812583095746
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 1668,
+                  "misses": 592,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 3963887,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 9474402,
+                  "stored_amplification": 2.871996869984821,
+                  "decoded_amplification": 6.864588442853675
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 889,
+                  "misses": 1371,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 5829894,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 21938330,
+                  "stored_amplification": 4.223994609418303,
+                  "decoded_amplification": 15.895209700148893
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  559.4935,
+                  566.173959,
+                  573.870709,
+                  623.052125,
+                  592.68525
+                ],
+                "summary": {
+                  "min": 559.4935,
+                  "p50": 573.870709,
+                  "p95": 623.052125,
+                  "max": 623.052125
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  4.260417,
+                  4.47425,
+                  4.477708,
+                  4.670917,
+                  4.616875
+                ],
+                "summary": {
+                  "min": 4.260417,
+                  "p50": 4.477708,
+                  "p95": 4.670917,
+                  "max": 4.670917
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  42.193583,
+                  37.632458,
+                  37.712125,
+                  38.099792,
+                  37.683666
+                ],
+                "summary": {
+                  "min": 37.632458,
+                  "p50": 37.712125,
+                  "p95": 42.193583,
+                  "max": 42.193583
+                }
+              }
+            }
+          },
+          "similarity-64": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 22,
+            "data_bytes": 367800,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "similarity",
+            "block_cap_bytes": 65536,
+            "stored_payload_bytes": 367800,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 353,
+                  "p50": 2681.0,
+                  "p95": 65434,
+                  "max": 65498
+                },
+                "total_bytes": 34533227,
+                "amplification": 25.020723308831787,
+                "per_request_amplification": {
+                  "min": 0.8959390862944162,
+                  "p50": 6.429256594724221,
+                  "p95": 117.2741617357002,
+                  "max": 169.08010335917314
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 353,
+                  "p50": 2681.0,
+                  "p95": 65434,
+                  "max": 65498
+                },
+                "total_bytes": 34533227,
+                "amplification": 25.020723308831787,
+                "per_request_amplification": {
+                  "min": 0.8959390862944162,
+                  "p50": 6.429256594724221,
+                  "p95": 117.2741617357002,
+                  "max": 169.08010335917314
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 394,
+                  "p50": 65151.0,
+                  "p95": 65447,
+                  "max": 65498
+                },
+                "total_bytes": 147138339,
+                "amplification": 106.60769317156758,
+                "per_request_amplification": {
+                  "min": 1.0,
+                  "p50": 102.89905362776025,
+                  "p95": 165.35786802030458,
+                  "max": 169.08010335917314
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 34533227
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 2,
+                  "misses": 2258,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 34471562,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 147008253,
+                  "stored_amplification": 24.976044515771438,
+                  "decoded_amplification": 106.5134405894862
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 117,
+                  "misses": 2143,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 33246049,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 139516571,
+                  "stored_amplification": 24.088110651832906,
+                  "decoded_amplification": 101.08541318736256
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 876,
+                  "misses": 1384,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 24651132,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 90056009,
+                  "stored_amplification": 17.860744755232087,
+                  "decoded_amplification": 65.2492303568
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 888,
+                  "misses": 1372,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 23070404,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 89278565,
+                  "stored_amplification": 16.715443219568392,
+                  "decoded_amplification": 64.68594065288349
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  597.470916,
+                  603.233125,
+                  584.513291,
+                  588.043291,
+                  621.756042
+                ],
+                "summary": {
+                  "min": 584.513291,
+                  "p50": 597.470916,
+                  "p95": 621.756042,
+                  "max": 621.756042
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  4.181667,
+                  4.179666,
+                  4.156833,
+                  4.230333,
+                  4.083459
+                ],
+                "summary": {
+                  "min": 4.083459,
+                  "p50": 4.179666,
+                  "p95": 4.230333,
+                  "max": 4.230333
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  108.570041,
+                  102.689042,
+                  105.405792,
+                  105.140042,
+                  106.0905
+                ],
+                "summary": {
+                  "min": 102.689042,
+                  "p50": 105.405792,
+                  "p95": 108.570041,
+                  "max": 108.570041
+                }
+              }
+            }
+          },
+          "similarity-256": {
+            "files": 2270,
+            "unique_files": 2241,
+            "block_count": 6,
+            "data_bytes": 365304,
+            "dictionary_bytes": 0,
+            "source_bytes": 1380185,
+            "layout": "similarity",
+            "block_cap_bytes": 262144,
+            "stored_payload_bytes": 365304,
+            "cold_read": {
+              "requests": 2260,
+              "requested_bytes": 1380185,
+              "stored_dictionary_cold": {
+                "bytes_per_request": {
+                  "min": 1687,
+                  "p50": 7734.0,
+                  "p95": 261348,
+                  "max": 261348
+                },
+                "total_bytes": 134697731,
+                "amplification": 97.59396819991522,
+                "per_request_amplification": {
+                  "min": 3.8081264108352144,
+                  "p50": 17.45823927765237,
+                  "p95": 431.26732673267327,
+                  "max": 680.59375
+                }
+              },
+              "stored_dictionary_resident": {
+                "bytes_per_request": {
+                  "min": 1687,
+                  "p50": 7734.0,
+                  "p95": 261348,
+                  "max": 261348
+                },
+                "total_bytes": 134697731,
+                "amplification": 97.59396819991522,
+                "per_request_amplification": {
+                  "min": 3.8081264108352144,
+                  "p50": 17.45823927765237,
+                  "p95": 431.26732673267327,
+                  "max": 680.59375
+                }
+              },
+              "decoded_data": {
+                "bytes_per_request": {
+                  "min": 58457,
+                  "p50": 262050.0,
+                  "p95": 262127,
+                  "max": 262127
+                },
+                "total_bytes": 561724870,
+                "amplification": 406.9924466647587,
+                "per_request_amplification": {
+                  "min": 131.95711060948082,
+                  "p50": 382.1093294460641,
+                  "p95": 629.9615384615385,
+                  "max": 680.59375
+                }
+              },
+              "requests_needing_dictionary": 0,
+              "stored_with_one_dictionary_load": 134697731
+            },
+            "cache_replay": {
+              "64": {
+                "path_order": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 147,
+                  "misses": 2113,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 134449742,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 553131691,
+                  "stored_amplification": 97.41429011328192,
+                  "decoded_amplification": 400.76634001963504
+                },
+                "shuffled": {
+                  "budget_bytes": 65536,
+                  "requests": 2260,
+                  "hits": 147,
+                  "misses": 2113,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 134449742,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 553131691,
+                  "stored_amplification": 97.41429011328192,
+                  "decoded_amplification": 400.76634001963504
+                }
+              },
+              "512": {
+                "path_order": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 404,
+                  "misses": 1856,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 127751472,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 455875413,
+                  "stored_amplification": 92.56112187858874,
+                  "decoded_amplification": 330.3002227962194
+                },
+                "shuffled": {
+                  "budget_bytes": 524288,
+                  "requests": 2260,
+                  "hits": 842,
+                  "misses": 1418,
+                  "requested_bytes": 1380185,
+                  "stored_bytes": 88162682,
+                  "dictionary_bytes_loaded": 0,
+                  "decoded_bytes": 345678834,
+                  "stored_amplification": 63.87743816952075,
+                  "decoded_amplification": 250.45833275973874
+                }
+              }
+            },
+            "wall_ms": {
+              "build_ms": {
+                "trials": [
+                  578.118292,
+                  588.879,
+                  586.396041,
+                  596.048459,
+                  594.583542
+                ],
+                "summary": {
+                  "min": 578.118292,
+                  "p50": 588.879,
+                  "p95": 596.048459,
+                  "max": 596.048459
+                }
+              },
+              "scan_verify_ms": {
+                "trials": [
+                  3.864167,
+                  4.042875,
+                  4.198291,
+                  4.309625,
+                  4.00775
+                ],
+                "summary": {
+                  "min": 3.864167,
+                  "p50": 4.042875,
+                  "p95": 4.309625,
+                  "max": 4.309625
+                }
+              },
+              "shuffled_read_ms": {
+                "trials": [
+                  337.588083,
+                  355.591,
+                  353.35325,
+                  357.91025,
+                  349.091541
+                ],
+                "summary": {
+                  "min": 337.588083,
+                  "p50": 353.35325,
+                  "p95": 357.91025,
+                  "max": 357.91025
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "real_archives": {
+    "environment": {
+      "platform": "macOS-26.6.2-arm64-arm-64bit",
+      "python": "3.10.11"
+    },
+    "commands": {
+      "basic": "aiarc pack --compression balanced",
+      "zip": "zip -q -X -r -6"
+    },
+    "tools": {
+      "aiarc": "aiarc 0.1.0",
+      "zip": "This is Zip 3.0 (July 5th 2008), by Info-ZIP, with modifications by Apple Inc.",
+      "unzip": "UnZip 6.00 of 20 April 2009, by Info-ZIP, with modifications by Apple Inc."
+    },
+    "datasets": {
+      "B01": {
+        "files": 256,
+        "directories": 1,
+        "logical_bytes": 73376,
+        "manifest_blake3": "1da1d2c022c5c6a3b8175b555e644ab6ec74d6d695d55ab8129be0a9ac0b43d5",
+        "basic": {
+          "archive_bytes": 46121,
+          "archive_blake3": "6d061655ae09eab7fd624406756f7f1dd26e70593ca7ed63497e0979e71dfe12",
+          "payload_bytes": 15894,
+          "metadata_bytes": 29931,
+          "framing_bytes": 296,
+          "inspection": {
+            "schema_version": 1,
+            "format_version": "0.1",
+            "profile": "Basic",
+            "has_preview": false,
+            "has_intelligence_index": false,
+            "archive_size": 46121,
+            "logical_size": 73376,
+            "data_size": 15894,
+            "metadata_size": 29931,
+            "unique_raw_bytes": 73376,
+            "entry_count": 257,
+            "unique_chunks": 256,
+            "raw_chunks": 24,
+            "zstd_chunks": 232,
+            "optional_flags": 0,
+            "skipped_sections": [],
+            "warnings": [],
+            "size_fraction": 0.6285570213693851,
+            "compression_ratio": 1.590945556254201,
+            "saving": 0.37144297863061493
+          },
+          "verified": "full",
+          "roundtrip": "all paths, sizes and BLAKE3 digests match"
+        },
+        "zip": {
+          "archive_bytes": 41274,
+          "archive_blake3": "2b05cbdbdba37ce5bd595293eac28701bb0f99652e0272cc6f1f92dab95547e1",
+          "payload_bytes": 12496,
+          "metadata_and_framing_bytes": 28778,
+          "file_codecs": {
+            "stored": 0,
+            "deflate": 256
+          },
+          "verified": "zipfile content and unzip -tq",
+          "roundtrip": "all paths, sizes and BLAKE3 digests match"
+        }
+      },
+      "MIXED": {
+        "files": 2270,
+        "directories": 1,
+        "logical_bytes": 1380185,
+        "manifest_blake3": "63a1eee7c4ae4307d29829b6e2578966969602edbd10512df7b4749147d89a0e",
+        "basic": {
+          "archive_bytes": 1214235,
+          "archive_blake3": "5b323b97e9b681bf960ade9252e9b49661cbe4098a872397ced663a11ae09631",
+          "payload_bytes": 938937,
+          "metadata_bytes": 275002,
+          "framing_bytes": 296,
+          "inspection": {
+            "schema_version": 1,
+            "format_version": "0.1",
+            "profile": "Basic",
+            "has_preview": false,
+            "has_intelligence_index": false,
+            "archive_size": 1214235,
+            "logical_size": 1380185,
+            "data_size": 938937,
+            "metadata_size": 275002,
+            "unique_raw_bytes": 1367623,
+            "entry_count": 2271,
+            "unique_chunks": 2240,
+            "raw_chunks": 448,
+            "zstd_chunks": 1792,
+            "optional_flags": 0,
+            "skipped_sections": [],
+            "warnings": [],
+            "size_fraction": 0.8797624956074729,
+            "compression_ratio": 1.1366704138819916,
+            "saving": 0.12023750439252712
+          },
+          "verified": "full",
+          "roundtrip": "all paths, sizes and BLAKE3 digests match"
+        },
+        "zip": {
+          "archive_bytes": 1140952,
+          "archive_blake3": "7862df12726b488305d13a36d9823c112774950c3954d22552ca86e251b98d15",
+          "payload_bytes": 894278,
+          "metadata_and_framing_bytes": 246674,
+          "file_codecs": {
+            "stored": 462,
+            "deflate": 1808
+          },
+          "verified": "zipfile content and unzip -tq",
+          "roundtrip": "all paths, sizes and BLAKE3 digests match"
+        }
+      }
+    }
+  },
+  "core_read_at": {
+    "method": "Fresh Core ArchiveReader ReadAt per dataset with the existing io_probe; then repeat with its warm chunk cache. The one sample per corpus is the first nonempty sorted file.",
+    "datasets": {
+      "B01": {
+        "path": "src/module_0000.py",
+        "offset": 0,
+        "requested_bytes": 16,
+        "original_file_bytes": 45,
+        "open_non_data_bytes": 30227,
+        "initial_data_calls": 1,
+        "initial_stored_bytes": 45,
+        "initial_decoded_bytes": 45,
+        "warm_stored_bytes": 0,
+        "range_blake3": "822c2136b5056eb0a69c1bfc4770de7a3ad644b2d806b7f5b17a30d5c1ebefdb"
+      },
+      "MIXED": {
+        "path": "items/000000.json",
+        "offset": 0,
+        "requested_bytes": 16,
+        "original_file_bytes": 763,
+        "open_non_data_bytes": 275298,
+        "initial_data_calls": 1,
+        "initial_stored_bytes": 331,
+        "initial_decoded_bytes": 763,
+        "warm_stored_bytes": 0,
+        "range_blake3": "36b8910774c002be7314dfee180c532bee76b853f3e4563028f62fb580d387a1"
+      }
+    }
+  },
+  "layout_validation": {
+    "checks": [
+      "all four placements verified with two caps, raw bytes, empty and dedup; deterministic despite reversed input",
+      "trained dictionary cold/resident accounting and original bytes",
+      "invalid caps and dictionary size rejected; exact 8 MiB bound accepted",
+      "digest mutation, trailing bytes and invalid declared size rejected on compressed and Raw blocks"
+    ],
+    "checked_cases": 4
+  },
+  "repeated_real_archive_receipt_identical": true,
+  "rust_quality": {
+    "fmt": "passed",
+    "clippy": "passed",
+    "release": "passed",
+    "passed_tests": 55,
+    "failed_tests": 0,
+    "ignored_tests": 1
+  },
+  "wheel_sha256": {
+    "blake3-1.0.10-cp310-cp310-macosx_11_0_arm64.whl": "1bccb519744c16e7043c2106ef5757aaf123001fee19e3725f3c585ed0a88f9b",
+    "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "zstandard-0.25.0-cp310-cp310-macosx_11_0_arm64.whl": "4d441506e9b372386a5271c64125f72d5df6d2a8e8a2a45a0ae09b03cb781ef7"
+  },
+  "source_sha256": {
+    "experiments/small_file_corpus.py": "3e458b6afceb6e95959d2c440638888a38c15d7648286a23b4e77f2df3523536",
+    "experiments/small_file_layout.py": "5b606c2f566ac846cfd9b1dbf113af48de33672b8995acf1e89234298ecc807e",
+    "benchmarks/small_file_layout.py": "af1cd35ccbb7310e9c504d41eb969a51fd93034c9a458fb188887f69a8467b33",
+    "benchmarks/small_file_layout_baseline.py": "30f3288c6150db28c1f7f44bffc22745d2bdd4bc19d577bb6bb1c339c6dc6cc7"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIARC direct access v1 bootstrap, original range or search result",
+  "type": "object",
+  "required": ["schema_version"],
+  "properties": {"schema_version": {"const": 1}},
+  "oneOf": [
+    {
+      "required": ["archive_id", "archive_identity", "profile", "file_count", "logical_size_bytes", "capabilities", "index_status", "context_entrypoints", "trust"],
+      "properties": {
+        "archive_identity": {
+          "type": "object", "required": ["format_version", "generation", "metadata_digest", "directory_digest"],
+          "properties": {"format_version": {"const": "0.1"}, "generation": {"const": 1}, "metadata_digest": {"$ref": "#/$defs/digest"}, "directory_digest": {"$ref": "#/$defs/digest"}}
+        },
+        "context_entrypoints": {"type": "array", "items": {"type": "string"}},
+        "trust": {"const": "untrusted_archive_data"},
+        "capabilities": {"type": "object", "additionalProperties": {"type": "boolean"}},
+        "file_count": {"type": "integer", "minimum": 0}, "logical_size_bytes": {"$ref": "#/$defs/offset"}
+      }
+    },
+    {
+      "required": ["path", "file_id", "source_digest", "locator", "is_derived", "integrity", "truncated", "next_offset"],
+      "properties": {
+        "is_derived": {"const": false}, "file_id": {"type": "integer", "minimum": 1}, "path": {"type": "string"},
+        "source_digest": {"$ref": "#/$defs/digest"}, "locator": {"$ref": "#/$defs/locator"},
+        "integrity": {"$ref": "#/$defs/integrity"}, "truncated": {"type": "boolean"},
+        "next_offset": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/offset"}]}
+      },
+      "oneOf": [
+        {"required": ["text"], "properties": {"text": {"type": "string"}}},
+        {"required": ["encoding", "data", "byte_length"], "properties": {"encoding": {"const": "base64"}, "data": {"type": "string", "contentEncoding": "base64"}, "byte_length": {"type": "integer", "minimum": 0, "maximum": 262144}}}
+      ]
+    },
+    {
+      "required": ["mode_requested", "mode_used", "route", "integrity", "results", "coverage", "scope_coverage", "missing", "truncated", "next_cursor"],
+      "properties": {
+        "mode_requested": {"$ref": "#/$defs/mode"}, "mode_used": {"$ref": "#/$defs/mode"},
+        "integrity": {"$ref": "#/$defs/integrity"}, "next_cursor": {"type": "null"},
+        "results": {"type": "array", "maxItems": 50, "items": {"type": "object", "required": ["file_id", "path", "source_digest", "is_derived", "locator"], "properties": {"source_digest": {"$ref": "#/$defs/digest"}, "locator": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/locator"}]}}}},
+        "scope_coverage": {"type": "object", "required": ["eligible_files", "target_count_exact", "searched_files", "scanned_bytes", "complete", "stopped_by"]}
+      }
+    }
+  ],
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "offset": {"type": "integer", "minimum": 0, "maximum": 1099511627776},
+    "locator": {"type": "object", "required": ["type", "start", "end"], "properties": {"type": {"const": "byte_range"}, "start": {"$ref": "#/$defs/offset"}, "end": {"$ref": "#/$defs/offset"}}},
+    "integrity": {"type": "object", "required": ["status", "file_verified"], "properties": {"status": {"type": "string"}, "file_verified": {"const": false}}},
+    "mode": {"enum": ["auto", "metadata", "literal", "fulltext", "semantic", "hybrid"]}
+  }
+}

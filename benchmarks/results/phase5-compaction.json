@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "macos": {
+    "schema_version": 1,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "cli_sha256": "3c806d54282383d6af92063471688533f92caddec86e12342147a157c164e0a5",
+    "legacy_cli_sha256": "dbf5fa3dbd2a1fd3dcbf41a94fb649664f4c36957c3a01f584235c39800845f0",
+    "previous_cli_sha256": "adeea4c1c32d2b74bd62cb1c9aad7bb19f29b4105f05f2bed9b6478029097aa5",
+    "source_sha256": "10e99475208909a5ef882afc1d87c20ea075a45483e2748c9412b9980cf66f3e",
+    "compacted_sha256": "a67616da7ecda701f8b2cdaa46d1360e9fd65c588a77f5755f709f7437920df8",
+    "source_bytes": 2037716,
+    "output_bytes": 462337,
+    "saved_bytes": 1575379,
+    "wall_ms": 47.288833,
+    "compaction": {
+      "schema_version": 1,
+      "source_bytes": 2037716,
+      "output_bytes": 462337,
+      "generations": [
+        {
+          "source_generation": 3,
+          "output_generation": 1
+        },
+        {
+          "source_generation": 4,
+          "output_generation": 2
+        },
+        {
+          "source_generation": 5,
+          "output_generation": 3
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "source_appended_data_bytes": [
+      786449,
+      1048657,
+      98321,
+      18,
+      98321
+    ],
+    "compacted_appended_data_bytes": [
+      360546,
+      18,
+      98321
+    ],
+    "retained_exports": [
+      {
+        "source_generation": 3,
+        "output_generation": 1,
+        "files": 5,
+        "directories": 2,
+        "original_bytes": 407313,
+        "metadata_entries": 7,
+        "byte_identical_basic_exports": true
+      },
+      {
+        "source_generation": 4,
+        "output_generation": 2,
+        "files": 4,
+        "directories": 2,
+        "original_bytes": 309010,
+        "metadata_entries": 6,
+        "byte_identical_basic_exports": true
+      },
+      {
+        "source_generation": 5,
+        "output_generation": 3,
+        "files": 5,
+        "directories": 2,
+        "original_bytes": 407313,
+        "metadata_entries": 7,
+        "byte_identical_basic_exports": true
+      }
+    ],
+    "keep_all_verified": true,
+    "keep_latest_verified": true,
+    "idempotent_keep_all": true,
+    "append_after_compaction": true,
+    "output_race_exit_codes": [
+      0,
+      7
+    ],
+    "source_lock": {
+      "read_only_input_verified": true,
+      "writer_lock_rejection_exit": 7
+    },
+    "rejected": {
+      "zero_keep": 7,
+      "exceeds_history": 7,
+      "basic_input": 4,
+      "missing_keep": 2,
+      "unfinished_tail": 7,
+      "corrupted_pruned_data": 3,
+      "corrupted_shared_predecessor": 3,
+      "corrupted_latest_data": 3,
+      "existing_output": 7,
+      "source_is_destination": 7,
+      "symbolic_input": 7,
+      "hardlinked_input": 7,
+      "dangling_output": 7,
+      "output_io_failure": 5
+    }
+  },
+  "linux": {
+    "schema_version": 1,
+    "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+    "cli_sha256": "81c8ba0a7cd2da4f22a024bcdcafacac1e7ff0eb91e44f94b8da09a2baf3d183",
+    "legacy_cli_sha256": "c811277ff0664ffc0a8915ee4b192e1ea5b3179aed6aed3b8d18c08fd7ab083a",
+    "previous_cli_sha256": "c96aaef70422e9c838ebe16dcdebca61e8994590f0970bfd9d7ca0d53d620bae",
+    "source_sha256": "10e99475208909a5ef882afc1d87c20ea075a45483e2748c9412b9980cf66f3e",
+    "compacted_sha256": "a67616da7ecda701f8b2cdaa46d1360e9fd65c588a77f5755f709f7437920df8",
+    "source_bytes": 2037716,
+    "output_bytes": 462337,
+    "saved_bytes": 1575379,
+    "wall_ms": 49.671875,
+    "compaction": {
+      "schema_version": 1,
+      "source_bytes": 2037716,
+      "output_bytes": 462337,
+      "generations": [
+        {
+          "source_generation": 3,
+          "output_generation": 1
+        },
+        {
+          "source_generation": 4,
+          "output_generation": 2
+        },
+        {
+          "source_generation": 5,
+          "output_generation": 3
+        }
+      ]
+    },
+    "source_unchanged": true,
+    "source_appended_data_bytes": [
+      786449,
+      1048657,
+      98321,
+      18,
+      98321
+    ],
+    "compacted_appended_data_bytes": [
+      360546,
+      18,
+      98321
+    ],
+    "retained_exports": [
+      {
+        "source_generation": 3,
+        "output_generation": 1,
+        "files": 5,
+        "directories": 2,
+        "original_bytes": 407313,
+        "metadata_entries": 7,
+        "byte_identical_basic_exports": true
+      },
+      {
+        "source_generation": 4,
+        "output_generation": 2,
+        "files": 4,
+        "directories": 2,
+        "original_bytes": 309010,
+        "metadata_entries": 6,
+        "byte_identical_basic_exports": true
+      },
+      {
+        "source_generation": 5,
+        "output_generation": 3,
+        "files": 5,
+        "directories": 2,
+        "original_bytes": 407313,
+        "metadata_entries": 7,
+        "byte_identical_basic_exports": true
+      }
+    ],
+    "keep_all_verified": true,
+    "keep_latest_verified": true,
+    "idempotent_keep_all": true,
+    "append_after_compaction": true,
+    "output_race_exit_codes": [
+      0,
+      7
+    ],
+    "source_lock": {
+      "read_only_input_verified": true,
+      "writer_lock_rejection_exit": 7
+    },
+    "rejected": {
+      "zero_keep": 7,
+      "exceeds_history": 7,
+      "basic_input": 4,
+      "missing_keep": 2,
+      "unfinished_tail": 7,
+      "corrupted_pruned_data": 3,
+      "corrupted_shared_predecessor": 3,
+      "corrupted_latest_data": 3,
+      "existing_output": 7,
+      "source_is_destination": 7,
+      "symbolic_input": 7,
+      "hardlinked_input": 7,
+      "dangling_output": 7,
+      "output_io_failure": 5
+    }
+  },
+  "cross_platform_exchange": {
+    "schema_version": 1,
+    "cli_sha256": "3c806d54282383d6af92063471688533f92caddec86e12342147a157c164e0a5",
+    "legacy_cli_sha256": "3204628dc2b798ef94c1605d04b0dda5c8f0af18f1b09fab38f6aee051a0c714",
+    "linux_to_macos": {
+      "producer": "linux",
+      "receiver": "Darwin",
+      "source_bytes": 702050,
+      "compacted_bytes": 22964,
+      "source_sha256": "31ddfacce6ba53c024c8476e4a602ce08969d3b186b1515c4b9877e8add8a3b5",
+      "compacted_sha256": "00a0cee29a9f5816f9bdd4a8787c4ac2953a8632c9d0b95d2da3b3c72364c7f9",
+      "retained": [
+        {
+          "from_generation": 3,
+          "to_generation": 1,
+          "source_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 2,
+          "source_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        }
+      ],
+      "cli_receipt": {
+        "schema_version": 1,
+        "source_bytes": 702050,
+        "output_bytes": 22964,
+        "generations": [
+          {
+            "source_generation": 3,
+            "output_generation": 1
+          },
+          {
+            "source_generation": 4,
+            "output_generation": 2
+          }
+        ]
+      }
+    },
+    "macos_checks_linux_compacted_macos": {
+      "producer": "macos",
+      "receiver": "Darwin",
+      "source_bytes": 702164,
+      "compacted_bytes": 22964,
+      "source_sha256": "cb9e560facf46250b9ce11489b5d1136274673eadeddc3b0d31ef4de11d7cbab",
+      "compacted_sha256": "3644839c24e7ec50827da1f767dbb6df1f3992c73a7eaef0c5560e41edc845b8",
+      "retained": [
+        {
+          "from_generation": 3,
+          "to_generation": 1,
+          "source_export_sha256": "02385220fe525ac87c7eea14b6389c8ce6c336422bc579048afad29da66fec0c",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "a2aac729df7f1c1e6a11fed7c9fd5019d1eff59aeaa8f6b1cb6dcdd7a4a5767e"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "e63dcd1090c35972b3aaa06d4f3b8f227b97d754fe235a95ab43a2bf39a31a59"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "02385220fe525ac87c7eea14b6389c8ce6c336422bc579048afad29da66fec0c",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "a2aac729df7f1c1e6a11fed7c9fd5019d1eff59aeaa8f6b1cb6dcdd7a4a5767e"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "e63dcd1090c35972b3aaa06d4f3b8f227b97d754fe235a95ab43a2bf39a31a59"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 2,
+          "source_export_sha256": "1c080b3fcad9b584b2f7242dd97ab701feb355bdde8b6a7c7ebf21a05c4f67e0",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "26e6571e94d20c8f2724035a2628708bd30781643e85f05220033d5a64ace7b5"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "6ab7e93668d07c6da309dc2d896229022429f1d6efd7736570f540d467b45cfe"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "1c080b3fcad9b584b2f7242dd97ab701feb355bdde8b6a7c7ebf21a05c4f67e0",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "26e6571e94d20c8f2724035a2628708bd30781643e85f05220033d5a64ace7b5"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "6ab7e93668d07c6da309dc2d896229022429f1d6efd7736570f540d467b45cfe"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "macos_checks_linux_compacted_linux": {
+      "producer": "linux",
+      "receiver": "Darwin",
+      "source_bytes": 702050,
+      "compacted_bytes": 22964,
+      "source_sha256": "31ddfacce6ba53c024c8476e4a602ce08969d3b186b1515c4b9877e8add8a3b5",
+      "compacted_sha256": "00a0cee29a9f5816f9bdd4a8787c4ac2953a8632c9d0b95d2da3b3c72364c7f9",
+      "retained": [
+        {
+          "from_generation": 3,
+          "to_generation": 1,
+          "source_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        },
+        {
+          "from_generation": 4,
+          "to_generation": 2,
+          "source_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+          "source_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          },
+          "compacted_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+          "compacted_originals": {
+            "directories": [
+              "empty",
+              "資料"
+            ],
+            "files": [
+              {
+                "path": "added.txt",
+                "size": 13,
+                "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+              },
+              {
+                "path": "duplicate.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              },
+              {
+                "path": "empty.txt",
+                "size": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+              },
+              {
+                "path": "producer.txt",
+                "size": 6,
+                "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+              },
+              {
+                "path": "revision.bin",
+                "size": 10240,
+                "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+              },
+              {
+                "path": "state.txt",
+                "size": 14,
+                "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+              },
+              {
+                "path": "資料/binary.bin",
+                "size": 131330,
+                "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "linux_receipt": {
+      "schema_version": 1,
+      "cli_sha256": "81c8ba0a7cd2da4f22a024bcdcafacac1e7ff0eb91e44f94b8da09a2baf3d183",
+      "legacy_cli_sha256": "c811277ff0664ffc0a8915ee4b192e1ea5b3179aed6aed3b8d18c08fd7ab083a",
+      "macos_to_linux": {
+        "producer": "macos",
+        "receiver": "Linux",
+        "source_bytes": 702164,
+        "compacted_bytes": 22964,
+        "source_sha256": "cb9e560facf46250b9ce11489b5d1136274673eadeddc3b0d31ef4de11d7cbab",
+        "compacted_sha256": "3644839c24e7ec50827da1f767dbb6df1f3992c73a7eaef0c5560e41edc845b8",
+        "retained": [
+          {
+            "from_generation": 3,
+            "to_generation": 1,
+            "source_export_sha256": "02385220fe525ac87c7eea14b6389c8ce6c336422bc579048afad29da66fec0c",
+            "source_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "a2aac729df7f1c1e6a11fed7c9fd5019d1eff59aeaa8f6b1cb6dcdd7a4a5767e"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "e63dcd1090c35972b3aaa06d4f3b8f227b97d754fe235a95ab43a2bf39a31a59"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            },
+            "compacted_export_sha256": "02385220fe525ac87c7eea14b6389c8ce6c336422bc579048afad29da66fec0c",
+            "compacted_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "a2aac729df7f1c1e6a11fed7c9fd5019d1eff59aeaa8f6b1cb6dcdd7a4a5767e"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "e63dcd1090c35972b3aaa06d4f3b8f227b97d754fe235a95ab43a2bf39a31a59"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            }
+          },
+          {
+            "from_generation": 4,
+            "to_generation": 2,
+            "source_export_sha256": "1c080b3fcad9b584b2f7242dd97ab701feb355bdde8b6a7c7ebf21a05c4f67e0",
+            "source_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "26e6571e94d20c8f2724035a2628708bd30781643e85f05220033d5a64ace7b5"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "6ab7e93668d07c6da309dc2d896229022429f1d6efd7736570f540d467b45cfe"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            },
+            "compacted_export_sha256": "1c080b3fcad9b584b2f7242dd97ab701feb355bdde8b6a7c7ebf21a05c4f67e0",
+            "compacted_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "63816f001e1ba0e6c6ea9df07c8fcd2b90564745dda73a4d6359b39e45b47c23"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "c71c299bfec3780fc85b43aca79beffdaaf834c7590eb06403dbbcbe3a0f769b"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "26e6571e94d20c8f2724035a2628708bd30781643e85f05220033d5a64ace7b5"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "6ab7e93668d07c6da309dc2d896229022429f1d6efd7736570f540d467b45cfe"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            }
+          }
+        ],
+        "cli_receipt": {
+          "schema_version": 1,
+          "source_bytes": 702164,
+          "output_bytes": 22964,
+          "generations": [
+            {
+              "source_generation": 3,
+              "output_generation": 1
+            },
+            {
+              "source_generation": 4,
+              "output_generation": 2
+            }
+          ]
+        }
+      },
+      "linux_control": {
+        "producer": "linux",
+        "receiver": "Linux",
+        "source_bytes": 702050,
+        "compacted_bytes": 22964,
+        "source_sha256": "31ddfacce6ba53c024c8476e4a602ce08969d3b186b1515c4b9877e8add8a3b5",
+        "compacted_sha256": "00a0cee29a9f5816f9bdd4a8787c4ac2953a8632c9d0b95d2da3b3c72364c7f9",
+        "retained": [
+          {
+            "from_generation": 3,
+            "to_generation": 1,
+            "source_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+            "source_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            },
+            "compacted_export_sha256": "c9fe9e4ac8dfd7e7d4c04d714361c8e2703569fe8fb1259578c5c319bc21c3b8",
+            "compacted_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "03a7d7109ad333c4d31411f0fe2377309cc8e9c58590b04f7dd947f9ba80e637"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "d325adab12d35f1af1902ca80bd9da66b18681737a6f1905d38b417a222d3400"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            }
+          },
+          {
+            "from_generation": 4,
+            "to_generation": 2,
+            "source_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+            "source_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            },
+            "compacted_export_sha256": "07a2cded3eeb6df1523f365dc95eb7603e7fc5297280f9e0efb1196da8617174",
+            "compacted_originals": {
+              "directories": [
+                "empty",
+                "資料"
+              ],
+              "files": [
+                {
+                  "path": "added.txt",
+                  "size": 13,
+                  "sha256": "18aaea4eb81882753847c7fae133dc7300b1c9789659b98f474c8778d469e405"
+                },
+                {
+                  "path": "duplicate.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                },
+                {
+                  "path": "empty.txt",
+                  "size": 0,
+                  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                },
+                {
+                  "path": "producer.txt",
+                  "size": 6,
+                  "sha256": "d745fba1cb70ab9dc02a80eeba8a1864a0f32b2941e008c0af389be7b56ba830"
+                },
+                {
+                  "path": "revision.bin",
+                  "size": 10240,
+                  "sha256": "8e7683c3d08e8551a44ff91a55f4ec86c94e86ab723261e77b6703be3bdf1183"
+                },
+                {
+                  "path": "state.txt",
+                  "size": 14,
+                  "sha256": "20f01f54a41aef7981a77a28ad918b7b0a36f11a7a9909131d3af5d7323e6c66"
+                },
+                {
+                  "path": "資料/binary.bin",
+                  "size": 131330,
+                  "sha256": "6a66488b5c068d47c72630741db01d5de2f7304ee9401a1d15bce9b6e1e10c44"
+                }
+              ]
+            }
+          }
+        ],
+        "cli_receipt": {
+          "schema_version": 1,
+          "source_bytes": 702050,
+          "output_bytes": 22964,
+          "generations": [
+            {
+              "source_generation": 3,
+              "output_generation": 1
+            },
+            {
+              "source_generation": 4,
+              "output_generation": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "macos_additional_cases": {
+    "cli_sha256": "3c806d54282383d6af92063471688533f92caddec86e12342147a157c164e0a5",
+    "independent_golden_source_sha256": "d46a97bffab44ee20c94af9d7cadee97ad05f2cd7dad5d359596d360d2357772",
+    "independent_golden_mapping": {
+      "schema_version": 1,
+      "source_bytes": 999,
+      "output_bytes": 588,
+      "generations": [
+        {
+          "source_generation": 2,
+          "output_generation": 1
+        }
+      ]
+    },
+    "independent_golden_basic_export_identical": true,
+    "all_empty_compaction": {
+      "schema_version": 1,
+      "source_bytes": 940,
+      "output_bytes": 648,
+      "generations": [
+        {
+          "source_generation": 2,
+          "output_generation": 1
+        },
+        {
+          "source_generation": 3,
+          "output_generation": 2
+        }
+      ]
+    },
+    "all_empty_appended_data_bytes": [
+      0,
+      0
+    ]
+  },
+  "generation_limit": {
+    "source_generations": 256,
+    "output_generations": 16,
+    "source_bytes": 105286,
+    "output_bytes": 6646,
+    "wall_ms": 159.999333,
+    "original_and_latest_export_match": true,
+    "cli_sha256": "3c806d54282383d6af92063471688533f92caddec86e12342147a157c164e0a5"
+  },
+  "snapshot_regression": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "verified": [
+      "independent two-generation golden vector and latest reads",
+      "new CLI reads legacy fixtures; old CLI rejects 0.2 and reads byte-identical 0.1 export",
+      "six partial frame boundaries recover to the exact previous committed bytes",
+      "complete malformed records and a footer outside a frame are rejected",
+      "whole-archive verification detects stored DATA damage",
+      "metadata, physical map and 256-generation bounds",
+      "real updates reuse unchanged RAW chunks and append only new stored DATA",
+      "older generations retain logically deleted files and latest extraction matches originals",
+      "unchanged and empty generations append zero DATA and verify historical payloads",
+      "export excludes unselected history and compacts a logically empty latest generation",
+      "existing output files remain byte-identical on create and export conflicts",
+      "unsupported snapshot inputs leave existing archives and new paths intact",
+      "symlink and hardlink targets are refused for in-place mutation",
+      "competing update and recovery cannot mutate a writer-locked archive",
+      "actual SIGKILL after DATA write recovers byte-identical prior commit and allows retry",
+      "kernel file-size I/O failure preserves and recovers the exact previous commit"
+    ],
+    "checks_passed": 16,
+    "legacy_cli_sha256": "dbf5fa3dbd2a1fd3dcbf41a94fb649664f4c36957c3a01f584235c39800845f0",
+    "cli_sha256": "3c806d54282383d6af92063471688533f92caddec86e12342147a157c164e0a5",
+    "independent_fixture_sha256": "d46a97bffab44ee20c94af9d7cadee97ad05f2cd7dad5d359596d360d2357772",
+    "simulated_tail_bytes_removed": {
+      "frame_prefix": 43,
+      "data": 97,
+      "metadata": 111,
+      "physical_map": 315,
+      "directory": 377,
+      "footer": 459
+    },
+    "size": {
+      "source_basic_data_bytes": 2097226,
+      "generation_two_appended_data_bytes": 74,
+      "history_bytes": 2104695,
+      "compacted_latest_bytes": 300
+    },
+    "interruption": {
+      "stopped_after_appended_bytes": 1488468,
+      "exit_code": -9,
+      "planned_new_data_bytes": 134217728,
+      "restored_commit_bytes": 481
+    },
+    "file_size_io_failure": {
+      "bytes_before_recovery": 4673,
+      "removed_bytes": 4192,
+      "exit_code": 5
+    }
+  },
+  "windows_x64_cross_build": {
+    "target": "x86_64-pc-windows-gnullvm",
+    "sha256": "c5e315bf6e4f5e6e6b357524a64005a550614b5a9d1ff7eb754e4f81cff1ae0e"
+  }
+}

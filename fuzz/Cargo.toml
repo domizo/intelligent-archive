@@ -1,0 +1,43 @@
+[package]
+name = "aiarc-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[features]
+intelligence = ["dep:aiarc-intelligence"]
+
+[dependencies]
+aiarc-intelligence = { path = "../crates/aiarc-intelligence", optional = true }
+libfuzzer-sys = "0.4"
+aiarc-core = { path = "../crates/aiarc-core", default-features = false }
+aiarc-format = { path = "../crates/aiarc-format" }
+blake3 = "1"
+
+[[bin]]
+name = "parse_archive"
+path = "fuzz_targets/parse_archive.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "parse_intelligence"
+path = "fuzz_targets/parse_intelligence.rs"
+required-features = ["intelligence"]
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "direct_request"
+path = "fuzz_targets/direct_request.rs"
+required-features = ["intelligence"]
+test = false
+doc = false
+bench = false
+
+[workspace]
