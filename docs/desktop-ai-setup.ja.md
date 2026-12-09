@@ -44,7 +44,7 @@ ln -s "$PWD/integrations/skills/intelligent-archive" "$HOME/.agents/skills/"
 
 スキルは、`~/Applications` または `/Applications` に置いたIntelligent ArchiveのローカルAI版に同梱される署名済みの `aiarc` や、別途導入した信頼できるローカルCLIを使えます。[CLIのビルド](usage.md#ビルドと最初のアーカイブ)
 
-1. Codex Desktopで実行先を **このコンピュータ（This computer）** にし、入力欄に `.aiarc` を添付するかドロップします。ローカルプロジェクト内のファイルは `@` で参照できます。[Codexのファイル添付](https://learn.chatgpt.com/docs/changelog#codex-app-26-205)・[ローカルチャット](https://learn.chatgpt.com/docs/environments/modes)
+1. Codex Desktopで実行先を **このコンピュータ（This computer）** にし、入力欄に `.aiarc` を添付するかドロップします。ローカルプロジェクト内のファイルは `@` で参照できます。[Codexのファイル添付](https://learn.chatgpt.com/docs/changelog#codex-2026-02-05-app)・[ローカルチャット](https://learn.chatgpt.com/docs/environments/modes)
 2. 何が入っているか、または探したい語句を質問します。スキルを明示するには `$intelligent-archive` と入力します。添付に `fixtures/basic-0.1.aiarc` を使った場合は「`docs/` の中から `hello` を探し、改行まで含めて読んだ原本のパスとバイト範囲を示して」と頼めます。期待する根拠は `docs/a.txt` の `[0, 6)` です。
 
 Codexは、選ばれたローカルのアーカイブをCLIで直接開き、展開せずにメタデータと必要な範囲を読み取ります。次の質問では別の `.aiarc` を選べます。クラウドモデルを使う場合、読み取った抜粋がモデルに送られることがあります。

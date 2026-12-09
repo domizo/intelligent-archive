@@ -34,6 +34,6 @@ python3 -B tests/phase5/mount.py target/release/aiarc \
 
 普段の利用では、自分が所有する空ディレクトリーを作り、端末で `aiarc-mount sample.aiarc view` を起動する。利用後は別端末から `fusermount3 -u view` を実行する。今回の隔離コンテナでは `umount` を使った。
 
-macOSではmacFUSEにmacOS 15.4以降のFSKitバックエンドがあり、提供されるマウントオプションと権限制御の確認が必要。WindowsではWinFspにFUSE互換APIがあり、Windows側のファイル名・ACL、インストール条件、各実行環境での挙動が確認項目となる。[macFUSEのバックエンド](https://github.com/macfuse/macfuse/wiki/FUSE-Backends)・[WinFspのFUSE API](https://winfsp.dev/doc/WinFsp-FUSE-Tutorial/)
+macOSではmacFUSEにmacOS 15.4以降のFSKitバックエンドがあり、提供されるマウントオプションと権限制御の確認が必要。WindowsではWinFspにFUSE互換APIがあり、Windows側のファイル名・ACL、インストール条件、各実行環境での挙動が確認項目となる。[macFUSEのバックエンド](https://github.com/macfuse/macfuse/wiki/FUSE-Backends)・[WinFspのFUSE API](https://winfsp.dev/doc/Native-API-vs-FUSE/)
 
 2種類の合成アーカイブ、実行方法、実測、依存監査、回帰試験とソースのハッシュを保存した。Basic試料は同じ条件でmacOSのCLIから再生成しても、Linuxで実マウントしたアーカイブのSHA-256と一致した。証跡ZIPのSHA-256は `0d41c2be52bb926cb130d3af11562fbc8f43b08574eef8ac842d46c754dc00b5`。

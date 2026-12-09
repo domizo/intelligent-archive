@@ -30,7 +30,7 @@ ln -s "$PWD/integrations/skills/intelligent-archive" "$HOME/.agents/skills/"
 
 The skill can use the signed `aiarc` helper bundled with the local AI build of Intelligent Archive in `~/Applications` or `/Applications`, or a trusted local `aiarc` you installed separately. [Build the CLI](usage.en.md#build-and-create-your-first-archive)
 
-1. In Codex Desktop, select **Work in → This computer**, then attach or drop your `.aiarc` file into the composer. When the archive is already in the local project, you can select it with `@`. [Codex file attachments](https://learn.chatgpt.com/docs/changelog#codex-app-26-205) · [Local chats](https://learn.chatgpt.com/docs/environments/modes)
+1. In Codex Desktop, select **Work in → This computer**, then attach or drop your `.aiarc` file into the composer. When the archive is already in the local project, you can select it with `@`. [Codex file attachments](https://learn.chatgpt.com/docs/changelog#codex-2026-02-05-app) · [Local chats](https://learn.chatgpt.com/docs/environments/modes)
 2. Ask what the archive contains or request a specific search. You can type `$intelligent-archive` to select the skill explicitly. Try the repository fixture `fixtures/basic-0.1.aiarc` and ask Codex to find `hello` under `docs/`, read its source including the newline, and show the path and byte range. The expected source is `docs/a.txt` at `[0, 6)`.
 
 Codex runs the CLI against the selected local file. The CLI lists metadata and reads the relevant parts of the archive without extracting files. You can select another attachment for a later question. Retrieved excerpts may enter the model context when the chat uses a cloud model.

@@ -53,7 +53,7 @@ Rustのworkspaceは85件合格、既存の除外1件。fmt、Clippy、Releaseビ
 
 ## Quick Lookのキーボード入力の調査
 
-FinderのQuick Look内の検索欄で文字入力する製品例がある。SpacePeekとQuick X Folder Previewは、Finderからプレビューを開き、検索・フィルター欄に名前を入力する手順を公開している。公開情報で確認できるのは各製品の操作で、このMacへの導入・再現やReturnによる確定は今回の測定に含めていない。[SpacePeekの操作説明](https://spacepeek.space/features/search-inside-folders/)・[Quick X Folder Previewのキー操作](https://1dot.ai/QuickFolderPreview-macos#keyboard-shortcuts)
+FinderのQuick Look内の検索欄で文字入力する製品例がある。SpacePeekとQuick X Folder Previewは、Finderからプレビューを開き、検索・フィルター欄に名前を入力する手順を公開している。公開情報で確認できるのは各製品の操作で、このMacへの導入・再現やReturnによる確定は今回の測定に含めていない。[SpacePeekの操作説明](https://spacepeek.space/features/search-inside-folders/)・[Quick X Folder Previewのキー操作](https://1dot.ai/QuickFolderPreview-macos)
 
 Appleは、拡張のビューを `QLPreviewingController` で提供する方法を公開している。`QLPreviewPanelDelegate` はアプリごとに共有されるパネルが未処理としたイベントを受ける。Finderが開いたパネルから拡張内の検索欄へ、任意のキーイベントを強制転送する公開手段は確認できなかった。AppKitでは入力欄の編集中、見えているコントロールの代わりにフィールドエディターの `NSTextView` が入力を受ける。[Quick Look拡張の公式仕様](https://developer.apple.com/documentation/quicklookui/qlpreviewingcontroller)・[パネルの制御](https://developer.apple.com/documentation/quicklookui/qlpreviewpanel)・[未処理イベント](https://developer.apple.com/documentation/quicklookui/qlpreviewpaneldelegate/previewpanel(_:handle:))・[フィールドエディター](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/TextEditing/Tasks/FieldEditor.html)
 
