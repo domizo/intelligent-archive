@@ -10,7 +10,7 @@ Intelligent Archive puts files and directories into one lossless `.aiarc` archiv
 
 [Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
 
-> The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0#english) · [SHA-256 checksums](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/SHA256SUMS) · [DMG verification](docs/macos-app-distribution.en.md#build-27-notarization-and-gatekeeper-verification)
+> The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0) · [SHA-256 checksums](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/SHA256SUMS) · [DMG verification](docs/macos-app-distribution.en.md#build-27-notarization-and-gatekeeper-verification)
 
 ## What you can do
 
