@@ -103,16 +103,20 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def release_body(tag):
-    # The JSON endpoint and origin are fixed. Never follow redirects or forward credentials.
+    # Use the job's read token only for the fixed GitHub API origin, without redirects.
+    headers = {"Accept": "application/vnd.github.html+json", "User-Agent": "aiarc-doc-links"}
+    if token := os.environ.get("DOC_LINKS_RELEASE_TOKEN"):
+        headers["Authorization"] = "Bearer " + token
     request = Request("https://api.github.com/repos/" + REPOSITORY + "/releases/tags/" + quote(tag, safe=""),
-                      headers={"Accept": "application/vnd.github.html+json", "User-Agent": "aiarc-doc-links"})
+                      headers=headers)
     opener = build_opener(ProxyHandler({}), NoRedirect())
     with opener.open(request, timeout=15) as response:
         raw = response.read(2 * 1024 * 1024 + 1)
     if len(raw) > 2 * 1024 * 1024:
         raise ValueError("release JSON exceeds 2 MiB")
     data = json.loads(raw)
-    if not isinstance(data, dict) or data.get("tag_name") != tag or not isinstance(data.get("body_html"), str):
+    if (not isinstance(data, dict) or data.get("tag_name") != tag or data.get("draft") is not False
+            or not isinstance(data.get("body_html"), str)):
         raise ValueError("unexpected GitHub release response")
     # Release headings do not automatically receive repository Markdown heading IDs.
     return HtmlTargets(data["body_html"])

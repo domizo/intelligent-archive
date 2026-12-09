@@ -61,7 +61,7 @@ def run_lychee(binary, urls):
         ), encoding="utf-8")
         result_path = Path(work) / "results.json"
         env = {key: value for key, value in os.environ.items()
-               if key not in {"GITHUB_TOKEN", "GH_TOKEN", "LYCHEE_GITHUB_TOKEN"}}
+               if key not in {"GITHUB_TOKEN", "GH_TOKEN", "LYCHEE_GITHUB_TOKEN", "DOC_LINKS_RELEASE_TOKEN"}}
         result = subprocess.run([
             str(binary.resolve()), "--no-progress", "--verbose", "--format", "json",
             "--output", str(result_path), "--scheme", "https", "--scheme", "http",

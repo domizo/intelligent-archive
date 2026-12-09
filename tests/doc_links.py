@@ -8,6 +8,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import MagicMock, patch
 from urllib.parse import quote
 
 
@@ -139,6 +140,25 @@ class ExternalLinkResultTests(unittest.TestCase):
         failures, challenges = external["assess"](report, 2)
         self.assertEqual(failures, [(problem, "HTTP 404")])
         self.assertEqual(set(challenges), {adobe})
+
+
+class ReleaseRequestTests(unittest.TestCase):
+    def test_release_token_is_used_only_on_the_fixed_github_api(self):
+        checker = runpy.run_path(str(CHECKER))
+        release_body = checker["release_body"]
+        opener = MagicMock()
+        opener.open.return_value.__enter__.return_value.read.return_value = json.dumps({
+            "tag_name": "v0.2.0", "draft": False, "body_html": "<h2>Release notes</h2>",
+        }).encode()
+        builder = MagicMock(return_value=opener)
+        with patch.dict(os.environ, {"DOC_LINKS_RELEASE_TOKEN": "test-only-token"}):
+            with patch.dict(release_body.__globals__, {"build_opener": builder}):
+                release_body("v0.2.0")
+        request = opener.open.call_args.args[0]
+        self.assertEqual(request.full_url,
+                         "https://api.github.com/repos/domizo/intelligent-archive/releases/tags/v0.2.0")
+        self.assertEqual(request.get_header("Authorization"), "Bearer test-only-token")
+        self.assertIsInstance(builder.call_args.args[1], checker["NoRedirect"])
 
 
 if __name__ == "__main__":

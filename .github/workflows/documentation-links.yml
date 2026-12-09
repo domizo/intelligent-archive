@@ -38,6 +38,8 @@ jobs:
 
       - name: Check public release notes and prepare external URLs
         if: github.repository == 'domizo/intelligent-archive' && github.event_name != 'pull_request'
+        env:
+          DOC_LINKS_RELEASE_TOKEN: ${{ github.token }}
         run: |
           "$RUNNER_TEMP/doc-links/bin/python" -B script/check_doc_links.py \
             --include-public-releases --manifest "$RUNNER_TEMP/doc-links/manifest.json"
