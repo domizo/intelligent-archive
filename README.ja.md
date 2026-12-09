@@ -2,13 +2,15 @@
 
 [English](README.md) · 日本語
 
+[![macOS版をダウンロード（Apple Silicon、macOS 14以降）](docs/assets/readme/download-macos-ja.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
+
 Intelligent Archiveは、ファイルとディレクトリを1つの `.aiarc` に可逆圧縮するアーカイバです。**展開せずにプレビューし、CodexやClaudeで検索して、原本の必要な範囲を読めます。** 検索結果から、根拠になった原本のパスとバイト範囲を確認できます。
 
 ![深緑のアーカイブケースから淡い緑の薄い一片が引き出されている](docs/assets/readme/intelligent-archive-hero.webp)
 
 [CodexとClaudeで読む](#codexとclaudeでアーカイブを読む) · [クイックスタート](#クイックスタート) · [macOSアプリ](#macosアプリとfinder) · [ローカルAIとMCP](#ローカルaiとmcp) · [対応環境](#対応環境) · [利用ガイド](docs/usage.md)
 
-> **開発中**。公証済みのmacOS版DMGは、Apple Silicon実機でGatekeeper判定とインストール確認に合格しました。公開版のダウンロードは準備中です。[開発状況](docs/status.md)・[配布候補の検証結果](docs/macos-app-distribution.md#ビルド27の公証とgatekeeper検証)
+> 公証済みのmacOS版DMGは、Apple Silicon実機でGatekeeper判定とインストール確認に合格しました。[リリースノートとSHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0)・[DMGの検証結果](docs/macos-app-distribution.md#ビルド27の公証とgatekeeper検証)
 
 ## できること
 

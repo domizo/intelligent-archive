@@ -2,13 +2,15 @@
 
 English · [Japanese](README.ja.md)
 
+[![Download for macOS (Apple Silicon, macOS 14 or later)](docs/assets/readme/download-macos-en.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
+
 Intelligent Archive puts files and directories into one lossless `.aiarc` archive. **Preview files, search with Codex or Claude, and read exact byte ranges without extracting the archive.** Search results can point back to the original file path and byte range.
 
 ![A thin mint-green sheet sliding out of a layered dark-green archive case](docs/assets/readme/intelligent-archive-hero.webp)
 
 [Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide (Japanese)](docs/usage.md)
 
-> **In development.** The notarized macOS DMG candidate has passed Gatekeeper and installation checks on Apple Silicon. Public downloads are in preparation. [Development status (Japanese)](docs/status.md) · [DMG verification (Japanese)](docs/macos-app-distribution.md#%E3%83%93%E3%83%AB%E3%83%8927%E3%81%AE%E5%85%AC%E8%A8%BC%E3%81%A8gatekeeper%E6%A4%9C%E8%A8%BC)
+> The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes and SHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0) · [DMG verification (Japanese)](docs/macos-app-distribution.md#%E3%83%93%E3%83%AB%E3%83%8927%E3%81%AE%E5%85%AC%E8%A8%BC%E3%81%A8gatekeeper%E6%A4%9C%E8%A8%BC)
 
 ## What you can do
 
