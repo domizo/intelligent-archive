@@ -5,7 +5,7 @@
 This app runs on Apple Silicon Macs with macOS 14 or later. You can create, preview, and extract archives without setting up AI.
 
 1. Open the DMG and drag **Intelligent Archive** to **Applications**. When the copy finishes, open the app from Applications.
-2. The app uses English on first launch. To switch to Japanese, press **⌘,** to open **Settings…** and select **日本語** in **Language**. To switch back, press **⌘,** and select **English** in the language picker.
+2. The app uses English on first launch. To switch to Japanese, press **⌘,** to open **Settings…** and choose the Japanese option in **Language**. To switch back, press **⌘,** and select **English** in the language picker.
 3. Press **⌘O** or choose **Open Archive…** to open an existing `.aiarc`. Select an item in the list to preview it. To try it with your own file, choose **New Archive…** and select the **Basic** profile. To preview an archive in Finder, select the `.aiarc` and press Space.
 
 Open **LICENSE** on the DMG for the app’s MIT license and **Third-Party Licenses** for the dependency notices. After installation, choose **Show Package Contents** in Finder and open `Contents/Resources` to find both.

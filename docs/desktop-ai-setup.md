@@ -2,7 +2,7 @@
 
 English · [Japanese](desktop-ai-setup.ja.md)
 
-Codex Desktop and Claude Desktop can use the read-only Intelligent Archive MCP server to list files, search UTF-8 text, and cite original paths and byte ranges. An existing Basic 0.1 `.aiarc` works without extraction, conversion, or an index. With a fresh Basic archive, use a scoped literal search for text or a metadata search for filenames. [Search modes and limits](../spec/ai-access.md#%E6%B1%BA%E5%AE%9A%E7%9A%84%E3%81%AA%E6%A4%9C%E7%B4%A2%E3%81%A8%E7%B4%A2%E5%BC%95)
+Codex Desktop and Claude Desktop can use the read-only Intelligent Archive MCP server to list files, search UTF-8 text, and cite original paths and byte ranges. An existing Basic 0.1 `.aiarc` works without extraction, conversion, or an index. With a fresh Basic archive, use a scoped literal search for text or a metadata search for filenames. [Search modes and limits](../spec/ai-access.en.md#deterministic-search-and-indexing)
 
 ## Check and update AI integrations
 
@@ -11,7 +11,7 @@ In the macOS build with local AI, select **Connect to AI…**, the link icon in 
 - **Codex Desktop.** When **Update Available** appears, select **Update Attachment Skill**. Intelligent Archive updates `SKILL.md` when its content matches a version the app shipped. It preserves custom edits and symbolic links, along with Codex settings, MCP registrations, and other files in the skill folder. Restart Codex if the change does not appear. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 - **Claude Desktop.** When an update is available, select **Update in Claude Desktop…** and approve the update in Claude. The bundle retains the extension identifier and the **Archive (.aiarc)** setting. Return to the panel and select **Check Again** to see the installed version. [Claude extensions and updates](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop)
 
-On December 9, 2026, both integrations updated from `0.1.0` to `0.1.1` on this Mac. The app showed the new installed versions. The installed skill and Claude extension executable matched their bundled copies, and the Codex Desktop app-server detected one enabled Intelligent Archive skill. Codex settings and Claude's extension and MCP settings kept the same SHA-256 hashes, and Claude's configuration still showed the previously selected archive. [Verification details in Japanese](desktop-ai-setup.ja.md#%E6%9B%B4%E6%96%B0%E3%81%AE%E6%A4%9C%E8%A8%BC)
+On December 9, 2026, both integrations updated from `0.1.0` to `0.1.1` on this Mac. The app showed the new installed versions. The installed skill and Claude extension executable matched their bundled copies, and the Codex Desktop app-server detected one enabled Intelligent Archive skill. Codex settings and Claude's extension and MCP settings kept the same SHA-256 hashes, and Claude's configuration still showed the previously selected archive.
 
 ## Read an attached archive in Codex Desktop
 
@@ -28,7 +28,7 @@ ln -s "$PWD/integrations/skills/intelligent-archive" "$HOME/.agents/skills/"
 
 ### Use an attachment
 
-The skill can use the signed `aiarc` helper bundled with the local AI build of Intelligent Archive in `~/Applications` or `/Applications`, or a trusted local `aiarc` you installed separately. [Build the CLI](usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+The skill can use the signed `aiarc` helper bundled with the local AI build of Intelligent Archive in `~/Applications` or `/Applications`, or a trusted local `aiarc` you installed separately. [Build the CLI](usage.en.md#build-and-create-your-first-archive)
 
 1. In Codex Desktop, select **Work in → This computer**, then attach or drop your `.aiarc` file into the composer. When the archive is already in the local project, you can select it with `@`. [Codex file attachments](https://learn.chatgpt.com/docs/changelog#codex-app-26-205) · [Local chats](https://learn.chatgpt.com/docs/environments/modes)
 2. Ask what the archive contains or request a specific search. You can type `$intelligent-archive` to select the skill explicitly. Try the repository fixture `fixtures/basic-0.1.aiarc` and ask Codex to find `hello` under `docs/`, read its source including the newline, and show the path and byte range. The expected source is `docs/a.txt` at `[0, 6)`.
@@ -39,7 +39,7 @@ See [Direct attachment in Claude Desktop](#direct-attachment-in-claude-desktop) 
 
 ### Verification
 
-On December 9, 2026, the Basic fixture `fixtures/basic-0.1.aiarc` was attached directly to a Codex Desktop chat. Codex passed the local path from the attachment to the bundled CLI with disk writes and network access blocked. The response cited `docs/a.txt`, the match `hello` at `[0, 5)`, and the original six bytes including the newline at `[0, 6)`. The source bytes were checked in memory, and the archive SHA-256 matched before and after. [Test environment and SHA-256 in Japanese](desktop-ai-setup.ja.md#%E6%B7%BB%E4%BB%98%E3%82%92%E8%B5%B7%E7%82%B9%E3%81%A8%E3%81%97%E3%81%9F%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E3%81%AE%E6%A4%9C%E8%A8%BC)
+On December 9, 2026, the Basic fixture `fixtures/basic-0.1.aiarc` was attached directly to a Codex Desktop chat. Codex passed the local path from the attachment to the bundled CLI with disk writes and network access blocked. The response cited `docs/a.txt`, the match `hello` at `[0, 5)`, and the original six bytes including the newline at `[0, 6)`. The six source bytes (`68 65 6c 6c 6f 0a`) were checked in memory. The SHA-256 of the archive matched before and after at `1f08a350f309c9c933e2a3372549b81f524028ce6300a0ce7616c27971580caf`. The direct attachment test ran in Codex Desktop 26.1201.41126 (33981) on macOS 26.6.2 arm64 with the build 23 bundled CLI.
 
 ## Copy a setup prompt for the open archive
 
@@ -48,7 +48,7 @@ On December 9, 2026, the Basic fixture `fixtures/basic-0.1.aiarc` was attached d
 3. In Codex Desktop, open a **trusted local project** and paste the prompt into a chat. It asks Codex to add the server to that project's configuration and limits the server to the one archive you opened. Once the entry is saved, open a new local chat in the same project and use `/mcp` to check the connection.
 4. Ask Codex to search the archive and cite the internal path and original byte range. For example, with the repository fixture `fixtures/basic-0.1.aiarc`, ask it to search for `hello` under `docs/` and read the entire match's source file. The expected result is `docs/a.txt` at `[0, 6)`, including the newline.
 
-The app copies setup text to the clipboard on your Mac. The prompt includes the archive's absolute path and, when available, points to the MCP-enabled CLI bundled with the app. If the build has no bundled CLI, use a trusted `aiarc` with the `mcp` feature. Review the prompt before pasting it. Pasting it into a cloud-backed chat can share that path, and subsequent tool calls can return archive content to the model. To keep questions and content on your Mac, use the app's **Local AI**. [Codex project configuration](https://learn.chatgpt.com/docs/extend/mcp?surface=app#connect-codex-to-an-mcp-server) · [Local AI setup (Japanese)](macos-local-ai-setup.md)
+The app copies setup text to the clipboard on your Mac. The prompt includes the archive's absolute path and, when available, points to the MCP-enabled CLI bundled with the app. If the build has no bundled CLI, use a trusted `aiarc` with the `mcp` feature. Review the prompt before pasting it. Pasting it into a cloud-backed chat can share that path, and subsequent tool calls can return archive content to the model. To keep questions and content on your Mac, use the app's **Local AI**. [Codex project configuration](https://learn.chatgpt.com/docs/extend/mcp?surface=app#connect-codex-to-an-mcp-server) · [Local AI setup](macos-local-ai-setup.en.md)
 
 ## Copy the Codex setup prompt
 
@@ -66,7 +66,7 @@ Show the internal path and the byte range. Ask before granting access to any
 other archive.
 ```
 
-The expected path is `docs/a.txt`. Searching for `hello` matches `[0, 5)`, and reading the entire file returns `hello\n` at `[0, 6)`. The upper endpoint is excluded. The direct-access tests exercised Codex app-server and `codex exec` against this fixture. [Verification](ai-direct-access.md)
+The expected path is `docs/a.txt`. Searching for `hello` matches `[0, 5)`, and reading the entire file returns `hello\n` at `[0, 6)`. The upper endpoint is excluded. The direct-access tests exercised Codex app-server and `codex exec` against this fixture. [Verification](ai-direct-access.en.md)
 
 ## Build the MCP command for manual setup
 
@@ -77,7 +77,7 @@ cargo build --release --locked --target-dir target/intelligence -p aiarc-cli --f
 printf '%s\n' "$PWD/target/intelligence/release/aiarc" "$PWD/fixtures/basic-0.1.aiarc"
 ```
 
-Use the two absolute paths printed above for the executable and the archive in the following examples. Windows uses `aiarc.exe`. [Build requirements](usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+Use the two absolute paths printed above for the executable and the archive in the following examples. Windows uses `aiarc.exe`. [Build requirements](usage.en.md#build-and-create-your-first-archive)
 
 ## Codex Desktop
 
@@ -100,13 +100,13 @@ args = ["mcp", "serve", "--allow-archive", "/path/to/intelligent_archive/fixture
 3. Under **Archive (.aiarc)** in the extension's settings, select the `.aiarc` file you want to use and click **Save** to store the setting in Claude Desktop. If **Enable this connector** appears, turn it on. If the archive is open in Intelligent Archive, use **Copy Archive Path** and paste it in the macOS file picker with **⌘⇧G**. If the confirmation dialog does not appear, bring Claude Desktop to the foreground and click **Save**. The local MCP server opens the selected file with read-only access. To switch archives, change the file in the extension's configuration.
 4. In Claude Desktop's chat input, open **+ → Connectors** and check for Intelligent Archive. Ask it to search the archive. For example, with `fixtures/basic-0.1.aiarc`, ask it to search for `hello` under `docs/`, read the entire source file including the final newline, and show the internal path and original byte range with an exclusive end. The expected answer is `docs/a.txt` at `[0, 6)`.
 
-Disable Intelligent Archive in Claude Desktop's extension settings when you finish. Organization policies can limit custom extensions. Claude Desktop runs the MCP server locally and can send the text it retrieves to Claude's cloud model. To keep questions and content on the Mac, use Intelligent Archive's **Local AI**. [Claude Desktop extensions](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) · [Local AI setup (Japanese)](macos-local-ai-setup.md)
+Disable Intelligent Archive in Claude Desktop's extension settings when you finish. Organization policies can limit custom extensions. Claude Desktop runs the MCP server locally and can send the text it retrieves to Claude's cloud model. To keep questions and content on the Mac, use Intelligent Archive's **Local AI**. [Claude Desktop extensions](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) · [Local AI setup](macos-local-ai-setup.en.md)
 
-On Apple Silicon, Claude Desktop 18.19841.1 used the installed extension to search the existing Basic fixture and cite `docs/a.txt` at `[0, 6)`, including the newline. [Verification results (Japanese)](desktop-ai-setup.ja.md#claude%E7%94%A8%E6%8B%A1%E5%BC%B5%E3%81%AE%E6%A4%9C%E8%A8%BC%E8%A8%98%E9%8C%B2)
+On Apple Silicon, Claude Desktop 18.19841.1 used the installed extension to search the existing Basic fixture and cite `docs/a.txt` at `[0, 6)`, including the newline.
 
 ### Direct attachment in Claude Desktop
 
-On December 9, 2026, a regular chat in Claude Desktop 18.35363.2 on macOS accepted the existing 417-byte synthetic Basic fixture `fixtures/basic-0.1.aiarc` through **+ → Add files → Upload from computer**. Claude Opus 5.5 ran Python against the uploaded file in memory and checked the recorded BLAKE3 hashes for the original bytes, manifest, and index. The chat displayed `docs/a.txt`, the `hello` match at `[0, 5)`, and the original six bytes including the newline at `[0, 6)`. The bundled local CLI confirmed the same result. The chat showed no extracted output and no Intelligent Archive MCP tool calls. [Verification details in Japanese](desktop-ai-setup.ja.md#claude-desktop%E3%81%A7%E3%81%AE%E7%9B%B4%E6%8E%A5%E6%B7%BB%E4%BB%98)
+On December 9, 2026, a regular chat in Claude Desktop 18.35363.2 on macOS accepted the existing 417-byte synthetic Basic fixture `fixtures/basic-0.1.aiarc` through **+ → Add files → Upload from computer**. Claude Opus 5.5 ran Python against the uploaded file in memory and checked the recorded BLAKE3 hashes for the original bytes, manifest, and index. The chat displayed `docs/a.txt`, the `hello` match at `[0, 5)`, and the original six bytes including the newline at `[0, 6)`. The bundled local CLI confirmed the same result. The chat showed no extracted output and no Intelligent Archive MCP tool calls.
 
 Direct attachment uploads the entire file to Claude. This test covered a single small Basic archive with stored, uncompressed data. The published Claude upload-format list omits `.aiarc`. [Claude file uploads](https://support.claude.com/en/articles/8241126-upload-files-to-claude) · [Claude code execution](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)
 
@@ -138,6 +138,6 @@ For local STDIO access in the ChatGPT desktop app, select **Codex**. Ordinary Ch
 
 ChatGPT Work desktop plugins can bundle a local MCP server. An Intelligent Archive plugin for Work remains an integration option. [Desktop-only plugins](https://developers.openai.com/plugins/deploy/desktop-only) · [Testing with a local plugin list](https://developers.openai.com/plugins/build/plugins#build-your-own-curated-plugin-list)
 
-The server grants read-only access to the contents of each archive listed by `--allow-archive`. To use your own Basic archive, update that path and restart the client. The client can send retrieved text to its cloud model even when the server runs on your computer. Use the macOS app's **Local AI** with a local model when the question and archive contents need to stay on the Mac. [Local AI setup (Japanese)](macos-local-ai-setup.md)
+The server grants read-only access to the contents of each archive listed by `--allow-archive`. To use your own Basic archive, update that path and restart the client. The client can send retrieved text to its cloud model even when the server runs on your computer. Use the macOS app's **Local AI** with a local model when the question and archive contents need to stay on the Mac. [Local AI setup](macos-local-ai-setup.en.md)
 
-PDF page preview runs inside the macOS app. The current MCP tools provide original byte ranges and UTF-8 text access. PDF text extraction and OCR are outside their supported formats. [Direct access tools](../spec/ai-access.md#api%E3%81%A8%E3%83%84%E3%83%BC%E3%83%AB) · [PDF preview (Japanese)](phase2.md#pdf%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E8%A1%A8%E7%A4%BA)
+PDF page preview runs inside the macOS app. The current MCP tools provide original byte ranges and UTF-8 text access. PDF text extraction and OCR are outside their supported formats. [Direct access tools](../spec/ai-access.en.md#api-and-tools) · [PDF preview](phase2.en.md#pdf-page-preview)

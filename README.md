@@ -8,9 +8,9 @@ Intelligent Archive puts files and directories into one lossless `.aiarc` archiv
 
 ![A thin mint-green sheet sliding out of a layered dark-green archive case](docs/assets/readme/intelligent-archive-hero.webp)
 
-[Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide (Japanese)](docs/usage.md)
+[Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
 
-> The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes and SHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0) · [DMG verification (Japanese)](docs/macos-app-distribution.md#%E3%83%93%E3%83%AB%E3%83%8927%E3%81%AE%E5%85%AC%E8%A8%BC%E3%81%A8gatekeeper%E6%A4%9C%E8%A8%BC)
+> The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0#english) · [SHA-256 checksums](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/SHA256SUMS) · [DMG verification](docs/macos-app-distribution.en.md#build-27-notarization-and-gatekeeper-verification)
 
 ## What you can do
 
@@ -20,7 +20,7 @@ Intelligent Archive puts files and directories into one lossless `.aiarc` archiv
 
 ## Codex and Claude access
 
-Use an existing Basic `.aiarc` as it is. The reader lists files from metadata and decompresses the chunks needed for a requested byte range. A scoped text search can scan selected files in an unindexed Basic archive. [How direct access works (Japanese)](spec/ai-access.md)
+Use an existing Basic `.aiarc` as it is. The reader lists files from metadata and decompresses the chunks needed for a requested byte range. A scoped text search can scan selected files in an unindexed Basic archive. [How direct access works](spec/ai-access.en.md)
 
 Select **Connect to AI…**, the link icon in the toolbar of the macOS build with local AI. It is available from the welcome screen. For a source build on Apple Silicon, install Xcode, Rust, and Python 3, then run `./script/build_and_run.sh --build-local-ai`. Copy the resulting `target/macos/local-ai/Intelligent Archive Local AI.app` to `~/Applications/Intelligent Archive.app` and open it. This gives Codex a standard location for the bundled `aiarc` helper. [Full setup guide](docs/desktop-ai-setup.md)
 
@@ -50,7 +50,7 @@ The integration panel compares **Installed** and **Bundled Version**. When it sh
 
 ## Quick start
 
-Install Rust and a C compiler, then run these commands from the repository root on macOS or Linux. The sample Basic archive works without an AI model or a search index. [Build prerequisites and Windows executable (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+Install Rust and a C compiler, then run these commands from the repository root on macOS or Linux. The sample Basic archive works without an AI model or a search index. [Build prerequisites and Windows executable](docs/usage.en.md#build-and-create-your-first-archive)
 
 ```sh
 cargo build --release --locked -p aiarc-cli
@@ -60,11 +60,11 @@ cargo build --release --locked -p aiarc-cli
 ./target/release/aiarc verify fixtures/basic-0.1.aiarc --full
 ```
 
-The listing includes `docs/a.txt`. The `read` command writes six bytes to standard output, including the newline after `hello`. [Create, read, and extract your own archives (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96)
+The listing includes `docs/a.txt`. The `read` command writes six bytes to standard output, including the newline after `hello`. [Create, read, and extract your own archives](docs/usage.en.md#build-and-create-your-first-archive)
 
 ## macOS app and Finder
 
-On Apple Silicon, install Xcode and Rust, then run `./script/build_and_run.sh` to build and launch the app. Register the app and its bundled extensions with macOS to use Quick Look and the Finder compression action. [Build and registration (Japanese)](docs/phase2.md) · [Search and preview in the app (Japanese)](docs/phase2.md#%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A7%E6%A4%9C%E7%B4%A2%E3%81%A8%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC) · [Supported preview formats (Japanese)](docs/quick-look-media.md) · [Finder compression action (Japanese)](docs/phase5-finder-service.md)
+On Apple Silicon, install Xcode and Rust, then run `./script/build_and_run.sh` to build and launch the app. Register the app and its bundled extensions with macOS to use Quick Look and the Finder compression action. [Build and registration](docs/phase2.en.md) · [Search and preview in the app](docs/phase2.en.md#search-and-preview-in-the-app) · [Supported preview formats](docs/quick-look-media.en.md) · [Finder compression action](docs/phase5-finder-service.en.md)
 
 In build 25 or later, the default language is **English**. Press **Command–Comma (⌘,)** to open **Settings**, then use **Language** to switch between English and Japanese. Your choice is saved for future launches.
 
@@ -80,25 +80,25 @@ In the macOS build with local AI enabled, open a Basic archive and select **Loca
 
 ![Local AI answers a question about Still Forms and cites Notes/Exhibition.txt with original byte ranges](docs/assets/readme/macos-local-ai-en.webp)
 
-Other MCP clients can run the read-only server with an explicit list of allowed archives. [Manual MCP setup](docs/desktop-ai-setup.md#build-the-mcp-command-for-manual-setup) · [CLI search and indexing (Japanese)](docs/usage.md#ai%E7%94%A8%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E5%85%A8%E6%96%87%E6%A4%9C%E7%B4%A2mcp)
+Other MCP clients can run the read-only server with an explicit list of allowed archives. [Manual MCP setup](docs/desktop-ai-setup.md#build-the-mcp-command-for-manual-setup) · [CLI search and indexing](docs/usage.en.md#ai-context-full-text-search-and-mcp)
 
 ## Supported platforms
 
 | Interface | What it supports |
 | --- | --- |
-| CLI | Create, list, read byte ranges, extract, and verify on macOS, Linux, and Windows. [Usage guide (Japanese)](docs/usage.md#%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E6%9C%80%E5%88%9D%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96) |
-| macOS app | Create and extract archives, search by path, and preview images, videos, text, and PDFs on Apple Silicon. Includes Finder integration and optional local AI search. [macOS guide (Japanese)](docs/phase2.md) · [Local AI guide (Japanese)](docs/macos-local-ai.md) |
-| Windows viewer | Browse archives in read-only mode and view stored previews on Windows x64. [Build and verification (Japanese)](docs/phase4-windows-viewer.md) |
-| Python SDK and Rust | Read and search archives from applications and scripts. [Python SDK (Japanese)](docs/usage.md#python-sdk) · [Rust Core architecture (Japanese)](docs/architecture.md) |
-| Web Reader | Experimental WebAssembly reader for listing, byte-range reads, and integrity checks in a browser. [Run and verify (Japanese)](docs/phase4-web-reader.md) |
+| CLI | Create, list, read byte ranges, extract, and verify on macOS, Linux, and Windows. [Usage guide](docs/usage.en.md#build-and-create-your-first-archive) |
+| macOS app | Create and extract archives, search by path, and preview images, videos, text, and PDFs on Apple Silicon. Includes Finder integration and optional local AI search. [macOS guide](docs/phase2.en.md) · [Local AI guide](docs/macos-local-ai.en.md) |
+| Windows viewer | Browse archives in read-only mode and view stored previews on Windows x64. [Build and verification](docs/phase4-windows-viewer.en.md) |
+| Python SDK and Rust | Read and search archives from applications and scripts. [Python SDK](docs/usage.en.md#python-sdk) · [Rust Core architecture](docs/architecture.en.md) |
+| Web Reader | Experimental WebAssembly reader for listing, byte-range reads, and integrity checks in a browser. [Run and verify](docs/phase4-web-reader.en.md) |
 
 ## Format and verification
 
-Basic stores regular files and directories. Preview adds image and text previews, and Intelligence can store derived search data. Dedicated CLI commands handle snapshots and encryption. The archive stores original file bytes and relative paths. The usage guide describes support for ACLs, extended attributes, and other metadata. [Format specification (Japanese)](spec/format-0.1.md) · [Stored data and limitations (Japanese)](docs/usage.md#%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E9%A0%90%E3%81%91%E3%82%8B%E5%89%8D%E3%81%AB)
+Basic stores regular files and directories. Preview adds image and text previews, and Intelligence can store derived search data. Dedicated CLI commands handle snapshots and encryption. The archive stores original file bytes and relative paths. The usage guide describes support for ACLs, extended attributes, and other metadata. [Format specification](spec/format-0.1.en.md) · [Stored data and limitations](docs/usage.en.md#stored-data-and-limitations)
 
-On a roughly 1 GiB non-repeating synthetic dataset, listing files read **0 B of original file data**. On Apple M3 Max with APFS, a warm **64 KiB source read took 0.469 ms at p95** across 25 MCP calls. The initial read fetched 155,338 B across two chunks. [Benchmark setup and results (Japanese)](docs/ai-direct-access.md#%E6%80%A7%E8%83%BD)
+On a roughly 1 GiB non-repeating synthetic dataset, listing files read **0 B of original file data**. On Apple M3 Max with APFS, a warm **64 KiB source read took 0.469 ms at p95** across 25 MCP calls. The initial read fetched 155,338 B across two chunks. [Benchmark setup and results](docs/ai-direct-access.en.md#performance)
 
-[Usage guide (Japanese)](docs/usage.md) · [Security and verification (Japanese)](docs/security.md) · [macOS build 27 source provenance (Japanese)](docs/source-provenance.md) · [Development specification (Japanese)](DEVELOPMENT_SPEC.md) · [Design decisions (Japanese)](docs/adr/)
+[Usage guide](docs/usage.en.md) · [Security and verification](docs/security.en.md) · [macOS build 27 source provenance](docs/source-provenance.en.md) · [Development specification](DEVELOPMENT_SPEC.en.md) · [Design decisions](docs/adr/README.en.md)
 
 ## License
 

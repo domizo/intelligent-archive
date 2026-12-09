@@ -10,7 +10,7 @@ To report a suspected security vulnerability, open [GitHub Security Advisories](
 
 Include the affected component, app version and build or source commit, operating system, and observed impact. Use the smallest synthetic example you can and remove credentials, personal information, and private archive contents from any logs or attachments.
 
-For design and audit details, see [Security and verification (Japanese)](docs/security.md).
+For design and audit details, see [Security and verification](docs/security.en.md).
 
 ## 日本語
 
