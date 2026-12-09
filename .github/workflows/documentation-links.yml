@@ -1,0 +1,62 @@
+name: Documentation links
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "37 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Documentation link check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install the Markdown parser
+        run: |
+          python3 -m venv "$RUNNER_TEMP/doc-links"
+          "$RUNNER_TEMP/doc-links/bin/python" -m pip install \
+            --disable-pip-version-check --only-binary=:all: --require-hashes \
+            -r tests/doc-links-requirements.txt
+
+      - name: Test link detection with synthetic documentation
+        run: |
+          "$RUNNER_TEMP/doc-links/bin/python" -B tests/doc_links.py
+
+      - name: Check tracked paths, headings, and old repository references
+        run: |
+          "$RUNNER_TEMP/doc-links/bin/python" -B script/check_doc_links.py
+
+      - name: Check public release notes and prepare external URLs
+        if: github.repository == 'domizo/intelligent-archive' && github.event_name != 'pull_request'
+        run: |
+          "$RUNNER_TEMP/doc-links/bin/python" -B script/check_doc_links.py \
+            --include-public-releases --manifest "$RUNNER_TEMP/doc-links/manifest.json"
+
+      - name: Install pinned Lychee
+        if: github.repository == 'domizo/intelligent-archive' && github.event_name != 'pull_request'
+        run: |
+          tools="$RUNNER_TEMP/doc-links"
+          curl --disable --fail --silent --show-error --location --retry 2 --max-time 60 \
+            --proto '=https' --proto-redir '=https' \
+            --output "$tools/lychee.tar.gz" \
+            https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz
+          printf '%s  %s\n' 1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a \
+            "$tools/lychee.tar.gz" | sha256sum --check
+          tar -xOzf "$tools/lychee.tar.gz" lychee-x86_64-unknown-linux-gnu/lychee > "$tools/lychee"
+          chmod 0755 "$tools/lychee"
+
+      - name: Check external destinations and their anchors
+        if: github.repository == 'domizo/intelligent-archive' && github.event_name != 'pull_request'
+        run: |
+          tools="$RUNNER_TEMP/doc-links"
+          "$tools/bin/python" -B script/check_doc_external_links.py "$tools/manifest.json" "$tools/lychee"

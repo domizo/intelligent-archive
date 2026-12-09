@@ -240,6 +240,21 @@ S3互換の差分同期はローカルのエミュレーターとCloudflare R2�
 
 ## 検証と設計資料
 
+### 公開ドキュメントのリンク検査
+
+[Documentation linksワークフロー](../.github/workflows/documentation-links.yml)は、pushとプルリクエストのたびに日英のREADMEからリンクをたどり、Git管理下のファイル、見出し、旧非公開リポジトリへの参照を検査する。公開リポジトリへのpush、週次の定期実行、手動実行では、公開リリースノートと外部のリンク先も検査する。掲載元がブラウザでの確認を求める場合は、そのリンクをログに記録する。
+
+Python 3.10以降を使い、リポジトリ内のリンク検査とそのテストを再実行できる。
+
+```sh
+python3 -m venv target/doc-links
+target/doc-links/bin/python -m pip install --require-hashes --only-binary=:all: -r tests/doc-links-requirements.txt
+target/doc-links/bin/python -B tests/doc_links.py
+target/doc-links/bin/python -B script/check_doc_links.py
+```
+
+### ビルド・テスト・監査
+
 ```sh
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets --locked -- -D warnings

@@ -236,6 +236,21 @@ Choose an existing output parent you control. Use physical paths for the input r
 
 ## Verification and design references
 
+### Public documentation link checks
+
+The [Documentation links workflow](../.github/workflows/documentation-links.yml) follows links from both READMEs and checks tracked files, headings, and references to the retired private repository on pushes and pull requests. Pushes to the public repository, scheduled weekly runs, and manual runs also check public release notes and external pages. When a publisher requires browser verification, the workflow reports the affected link in its log.
+
+To reproduce the repository checks and their tests locally, use Python 3.10 or later.
+
+```sh
+python3 -m venv target/doc-links
+target/doc-links/bin/python -m pip install --require-hashes --only-binary=:all: -r tests/doc-links-requirements.txt
+target/doc-links/bin/python -B tests/doc_links.py
+target/doc-links/bin/python -B script/check_doc_links.py
+```
+
+### Build, test, and audit the code
+
 ```sh
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets --locked -- -D warnings
