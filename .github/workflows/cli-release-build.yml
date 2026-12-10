@@ -1,0 +1,179 @@
+name: CLI release build
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Version in the package filenames (for example, v0.2.2)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  validate:
+    name: Validate the candidate inputs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - shell: bash
+        run: |
+          if [[ "$GITHUB_REF" != "refs/heads/$DEFAULT_BRANCH" ]]; then
+            echo 'Start the release build from the default branch.' >&2
+            exit 1
+          fi
+          if [[ ${#RELEASE_TAG} -gt 80 || ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-z0-9]+([.-][a-z0-9]+)*)?$ ]]; then
+            echo 'Use a version such as v0.2.2 or v0.2.2-rc.1.' >&2
+            exit 1
+          fi
+
+  linux:
+    name: Build and package Linux x86_64
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      package_id: ${{ steps.package.outputs.artifact-id }}
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build the Linux tarball
+        shell: bash
+        run: bash script/build_linux_release_cli.sh "$RELEASE_TAG" "$RUNNER_TEMP/cli-package"
+      - name: Store the Linux package for this run
+        id: package
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: cli-linux-package
+          path: ${{ runner.temp }}/cli-package/aiarc-${{ inputs.release_tag }}-linux-x86_64.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+          overwrite: true
+
+  windows:
+    name: Build and package Windows x64
+    needs: validate
+    runs-on: windows-2025
+    timeout-minutes: 35
+    outputs:
+      package_id: ${{ steps.package.outputs.artifact-id }}
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build the Windows executable and ZIP
+        shell: pwsh
+        run: |
+          $work = Join-Path $env:RUNNER_TEMP 'cli-windows-build'
+          $output = Join-Path $env:RUNNER_TEMP 'cli-package'
+          ./script/build_windows_release_cli.ps1 -WorkDir $work
+          python -B script/package_release_cli.py pack --tag $env:RELEASE_TAG --target x86_64-pc-windows-gnullvm --binary (Join-Path $work 'aiarc.exe') --runtime-dir (Join-Path $work 'runtime') --output $output
+          exit $LASTEXITCODE
+      - name: Store the Windows package for this run
+        id: package
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: cli-windows-package
+          path: ${{ runner.temp }}/cli-package/aiarc-${{ inputs.release_tag }}-windows-x86_64.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+          overwrite: true
+
+  stage:
+    name: Generate SHA-256 checksums
+    needs: [linux, windows]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      staged_id: ${{ steps.staged.outputs.artifact-id }}
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.linux.outputs.package_id }},${{ needs.windows.outputs.package_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/cli-release-staging
+      - shell: bash
+        run: python3 -B script/package_release_cli.py checksums --tag "$RELEASE_TAG" --directory "$RUNNER_TEMP/cli-release-staging"
+      - name: Store the files to be checked
+        id: staged
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: cli-release-staging
+          path: |
+            ${{ runner.temp }}/cli-release-staging/aiarc-${{ inputs.release_tag }}-linux-x86_64.tar.gz
+            ${{ runner.temp }}/cli-release-staging/aiarc-${{ inputs.release_tag }}-windows-x86_64.zip
+            ${{ runner.temp }}/cli-release-staging/SHA256SUMS
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+          overwrite: true
+
+      - name: Confirm the staged artifact ID
+        shell: bash
+        env:
+          STAGED_ARTIFACT_ID: ${{ steps.staged.outputs.artifact-id }}
+        run: |
+          if [[ ! "$STAGED_ARTIFACT_ID" =~ ^[1-9][0-9]*$ ]]; then
+            echo 'Could not identify the exact staged artifacts for verification.' >&2
+            exit 1
+          fi
+
+  verify:
+    name: Check the packaged CLIs
+    needs: stage
+    uses: ./.github/workflows/cli-package-check.yml
+    with:
+      release_tag: ${{ inputs.release_tag }}
+      staged_artifact_id: ${{ needs.stage.outputs.staged_id }}
+
+  collect:
+    name: Collect the verified release candidates
+    needs: [stage, verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.stage.outputs.staged_id }}
+          path: ${{ runner.temp }}/cli-release-candidates
+      - shell: bash
+        run: python3 -B script/package_release_cli.py checksums --tag "$RELEASE_TAG" --directory "$RUNNER_TEMP/cli-release-candidates" --verify
+      - name: Store the verified release candidates
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: cli-release-candidates
+          path: |
+            ${{ runner.temp }}/cli-release-candidates/aiarc-${{ inputs.release_tag }}-linux-x86_64.tar.gz
+            ${{ runner.temp }}/cli-release-candidates/aiarc-${{ inputs.release_tag }}-windows-x86_64.zip
+            ${{ runner.temp }}/cli-release-candidates/SHA256SUMS
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
+          overwrite: true
+      - name: Record the source for manual release
+        shell: bash
+        run: |
+          printf '## Verified CLI release candidates\n\nCandidate tag %s\n\nSource commit %s\n\nDownload the cli-release-candidates artifact for manual release.\n' \
+            "$RELEASE_TAG" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

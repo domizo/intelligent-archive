@@ -23,20 +23,27 @@ NATIVE_NOTICES = {
     "zstd-sys": ("zstd/COPYING", "zstd/LICENSE"),
 }
 RUST_LICENSES = ("Apache-2.0", "BSD-2-Clause", "LLVM-exception", "MIT", "Unicode-3.0")
+MAX_NOTICE_BYTES = 8 * 1024 * 1024
 
 
 def command_output(*command):
     return subprocess.check_output(command, cwd=ROOT, text=True, encoding="utf-8")
 
 
-def cargo_output(*args):
-    return command_output("cargo", args[0], "--locked", "--offline", "--color", "never", *args[1:])
+def cargo_output(*args, vendor_dir=None):
+    command = ["cargo"]
+    if vendor_dir is not None:
+        command.extend([
+            "--config", 'source.crates-io.replace-with="aiarc-vendored"',
+            "--config", f"source.aiarc-vendored.directory={json.dumps(str(vendor_dir), ensure_ascii=False)}",
+        ])
+    return command_output(*command, args[0], "--locked", "--offline", "--color", "never", *args[1:])
 
 
-def package_tree(package, flags):
+def package_tree(package, flags, target, vendor_dir):
     tree = cargo_output(
-        "tree", "--package", package, "--target", TARGET, "--edges", "normal,no-proc-macro",
-        "--prefix", "none", "--format", "{p}\t{f}", *flags,
+        "tree", "--package", package, "--target", target, "--edges", "normal,no-proc-macro",
+        "--prefix", "none", "--format", "{p}\t{f}", *flags, vendor_dir=vendor_dir,
     )
     packages = defaultdict(set)
     for line in tree.splitlines():
@@ -59,7 +66,10 @@ def notice_bytes(root, relative):
     path = (root / relative).resolve()
     if not path.is_relative_to(root) or not path.is_file():
         raise ValueError(f"missing or out-of-tree notice {relative}")
-    data = path.read_bytes()
+    with path.open("rb") as stream:
+        data = stream.read(MAX_NOTICE_BYTES + 1)
+    if len(data) > MAX_NOTICE_BYTES:
+        raise ValueError(f"notice exceeds the size limit: {relative}")
     if not data.decode("utf-8").strip():
         raise ValueError(f"empty notice {relative}")
     return data
@@ -173,15 +183,15 @@ def rust_standard_library():
     return upstream, details, sections
 
 
-def distribution_files(cli_features, cli_only):
+def distribution_files(cli_features, cli_only, *, target=TARGET, vendor_dir=None):
     cli_flags = ["--all-features"] if cli_features == "all" else ["--features", "mcp"]
     metadata_flags = ["--all-features"] if cli_features == "all" else ["--features", "aiarc-cli/mcp"]
     lock_digest = checksum((ROOT / "Cargo.lock").read_bytes())
-    graphs = {"aiarc-cli": package_tree("aiarc-cli", cli_flags)}
+    graphs = {"aiarc-cli": package_tree("aiarc-cli", cli_flags, target, vendor_dir)}
     if not cli_only:
-        graphs["aiarc-ffi"] = package_tree("aiarc-ffi", [])
+        graphs["aiarc-ffi"] = package_tree("aiarc-ffi", [], target, vendor_dir)
     metadata = json.loads(cargo_output(
-        "metadata", "--format-version", "1", "--filter-platform", TARGET, *metadata_flags,
+        "metadata", "--format-version", "1", "--filter-platform", target, *metadata_flags, vendor_dir=vendor_dir,
     ))
     packages, sections = collect_packages(graphs, metadata)
     upstream, rust, rust_sections = rust_standard_library()
@@ -189,7 +199,7 @@ def distribution_files(cli_features, cli_only):
         raise ValueError("Cargo.lock changed while collecting notices")
 
     inventory = {
-        "target": TARGET,
+        "target": target,
         "profiles": {name: "default" if name == "aiarc-ffi" else cli_features for name in graphs},
         "cargo_lock_sha256": lock_digest,
         "graph": "Cargo normal edges, without host-only procedural macros",
@@ -199,7 +209,7 @@ def distribution_files(cli_features, cli_only):
     components = " + ".join(graphs)
     introduction = (
         "Intelligent Archive — Third-party notices / サードパーティーライセンス\n\n"
-        f"Distribution / 配布構成: {components}, aiarc-cli features: {cli_features}, {TARGET}\n"
+        f"Distribution / 配布構成: {components}, aiarc-cli features: {cli_features}, {target}\n"
         f"Third-party Cargo packages / サードパーティーCargoパッケージ: {len(packages)}\n\n"
         "This file reproduces upstream dependency notices from the locked distribution sources.\n"
         "Upstream license alternatives are reproduced as declared by each package.\n"
