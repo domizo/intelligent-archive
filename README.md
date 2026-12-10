@@ -16,6 +16,8 @@ Pack many files into one lossless `.aiarc`. Connect Codex or Claude to search th
 
 [![Download for macOS (Apple Silicon, macOS 14 or later)](docs/assets/readme/download-macos-en.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
 
+[Download Windows x64 CLI (.zip)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.1/aiarc-v0.2.1-windows-x86_64.zip) · [Download Linux x86_64 CLI (.tar.gz)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.1/aiarc-v0.2.1-linux-x86_64.tar.gz) · [CLI setup and checksums](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.1)
+
 **English** · [Japanese](README.ja.md)
 
 [Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
