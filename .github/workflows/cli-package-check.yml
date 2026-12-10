@@ -1,0 +1,83 @@
+name: CLI package check
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Tag used in the package filenames
+        required: true
+        default: v0.2.1
+        type: string
+      candidate_run_id:
+        description: Successful source run ID for unpublished candidates (optional)
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    name: Check ${{ matrix.platform }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            platform: linux-x86_64
+            extension: tar.gz
+          - os: windows-2025
+            platform: windows-x86_64
+            extension: zip
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      RELEASE_TAG: ${{ inputs.release_tag }}
+      PACKAGE_PLATFORM: ${{ matrix.platform }}
+      PACKAGE_EXTENSION: ${{ matrix.extension }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Download the packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_RUN_ID: ${{ inputs.candidate_run_id }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if ($env:RELEASE_TAG -cnotmatch '\Av[0-9]+\.[0-9]+\.[0-9]+(?:-[a-z0-9]+(?:[.-][a-z0-9]+)*)?\z') {
+            throw "Invalid release tag."
+          }
+          $packageDir = Join-Path $env:RUNNER_TEMP 'cli-release-packages'
+          if ($env:CANDIDATE_RUN_ID) {
+            if ($env:CANDIDATE_RUN_ID -cnotmatch '\A[0-9]+\z') {
+              throw "Invalid candidate run ID."
+            }
+            $metadata = gh api "repos/$env:GITHUB_REPOSITORY/actions/runs/$env:CANDIDATE_RUN_ID"
+            if ($LASTEXITCODE -ne 0) { throw "Could not read the source run." }
+            $run = $metadata | ConvertFrom-Json
+            if ($run.conclusion -ne 'success' -or
+                $run.repository.full_name -ne $env:GITHUB_REPOSITORY -or
+                $run.head_repository.full_name -ne $env:GITHUB_REPOSITORY -or
+                $run.head_branch -ne $env:DEFAULT_BRANCH -or
+                $run.event -notin @('push', 'workflow_dispatch')) {
+              throw "Use a successful push or manual run from this repository's default branch."
+            }
+            gh run download $env:CANDIDATE_RUN_ID --repo $env:GITHUB_REPOSITORY --name cli-release-candidates --dir $packageDir
+          } else {
+            $package = "aiarc-$env:RELEASE_TAG-$env:PACKAGE_PLATFORM.$env:PACKAGE_EXTENSION"
+            gh release download $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --pattern $package --pattern SHA256SUMS --dir $packageDir
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Could not download the requested packages." }
+
+      - name: Verify and run the packaged CLI
+        run: |
+          $packageDir = Join-Path $env:RUNNER_TEMP 'cli-release-packages'
+          python -B tests/test_cli_package.py
+          if ($LASTEXITCODE -ne 0) { throw "Package verifier regression tests failed." }
+          python -B tests/cli_package.py --platform $env:PACKAGE_PLATFORM --version $env:RELEASE_TAG --directory $packageDir
+          exit $LASTEXITCODE

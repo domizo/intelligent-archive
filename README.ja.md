@@ -64,6 +64,10 @@ Claudeの通常チャットに、小さなBasic試料を直接添付して読め
 
 ## クイックスタート
 
+配布済みCLIを使うと、Rustを導入せずにサンプルアーカイブを検証・展開できます。[Linux x86_64](docs/usage.md#linux-x86_64)・[Windows x64](docs/usage.md#windows-x64)
+
+### ソースからビルドする
+
 RustとCコンパイラを用意し、リポジトリのルートで実行します。以下はmacOS・Linuxのシェルの例です。サンプルのBasicアーカイブを使うため、モデルや索引の準備は不要です。[ビルドの前提とWindowsの実行ファイル](docs/usage.md#ビルドと最初のアーカイブ)
 
 ```sh
@@ -116,4 +120,4 @@ Basicは通常ファイルとディレクトリを保存します。Previewは�
 
 ## ライセンス
 
-Intelligent Archiveの自作コードにはMITライセンスを適用します。サードパーティの依存ライブラリにはそれぞれのライセンスが適用され、macOSの配布物に表示を収録します。[MITライセンス本文](LICENSE)
+Intelligent Archiveの自作コードにはMITライセンスを適用します。macOS・Linux・Windowsの配布物には、それぞれの依存ライブラリのライセンス表示を収録しています。[MITライセンス本文](LICENSE)

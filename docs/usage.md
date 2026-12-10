@@ -131,6 +131,69 @@ aiarc="$PWD/target/phase4/release/aiarc"
 
 `remote` の後、操作名の前に `--allow-host HOST`、`--max-transfer-bytes N`、`--max-requests N` を指定できる。`--stats 新規ファイル.json` は要求回数、本文の転送量、キャッシュのヒット数などを記録する。オブジェクトの変更や応答範囲の不一致で処理を停止する。ファイル全体を標準出力へストリームする場合は終了コードまで確認する。手元で試す場合は、合成アーカイブとループバックサーバーを自動生成する検証スクリプトを利用できる。[実行例と検証結果](phase4.md)
 
+## 配布済みCLIを使う
+
+`v0.2.1`は、LinuxとWindows向けのCLI配布版です。実行ファイルは`aiarc 0.1.0`と表示します。各パッケージにMITライセンスと依存ライブラリのライセンス表示を収録しています。空の作業フォルダーで対象OSの手順を実行します。CLIを起動する前に、配布されたSHA-256の一覧とパッケージを照合します。[リリースとチェックサム](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.1)・[Basicサンプル](../fixtures/basic-0.1.aiarc)
+
+### Linux x86_64
+
+glibc 2.34以降が必要です。`curl`、`tar`、`sha256sum`が使えるシェルで実行します。
+
+```sh
+(
+  set -e
+  release='https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
+  bundle='aiarc-v0.2.1-linux-x86_64.tar.gz'
+  curl --proto '=https' --proto-redir '=https' -fLO "$release/$bundle"
+  curl --proto '=https' --proto-redir '=https' -fLO "$release/SHA256SUMS"
+  awk -v bundle="$bundle" '$2 == bundle { print }' SHA256SUMS | sha256sum --check -
+  tar -xzf "$bundle"
+  cd "${bundle%.tar.gz}"
+  curl --proto '=https' --proto-redir '=https' -fLO https://raw.githubusercontent.com/domizo/intelligent-archive/18d9439b89eab060756c584f11e5cea08432f6f0/fixtures/basic-0.1.aiarc
+  ./aiarc --version
+  ./aiarc list basic-0.1.aiarc
+  ./aiarc verify basic-0.1.aiarc --full
+  ./aiarc extract basic-0.1.aiarc --output restored
+)
+```
+
+### Windows x64
+
+PowerShellで実行します。実行ファイルは未署名のため、WindowsでSmartScreenの警告が表示されることがあります。
+
+```powershell
+& {
+    $ErrorActionPreference = 'Stop'
+    $release = 'https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
+    $bundle = 'aiarc-v0.2.1-windows-x86_64.zip'
+    Invoke-WebRequest -UseBasicParsing -Uri "$release/$bundle" -OutFile $bundle
+    Invoke-WebRequest -UseBasicParsing -Uri "$release/SHA256SUMS" -OutFile SHA256SUMS
+    $pattern = '^([0-9a-fA-F]{64})\s+' + [regex]::Escape($bundle) + '$'
+    $checksum = @(Select-String -LiteralPath SHA256SUMS -Pattern $pattern)
+    if ($checksum.Count -ne 1 -or
+        (Get-FileHash -LiteralPath $bundle -Algorithm SHA256).Hash -ne $checksum[0].Matches[0].Groups[1].Value) {
+        throw 'The package SHA-256 did not match SHA256SUMS.'
+    }
+    Expand-Archive -LiteralPath $bundle -DestinationPath .
+    Push-Location ($bundle -replace '\.zip$', '')
+    try {
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://raw.githubusercontent.com/domizo/intelligent-archive/18d9439b89eab060756c584f11e5cea08432f6f0/fixtures/basic-0.1.aiarc' -OutFile basic-0.1.aiarc
+        .\aiarc.exe --version
+        if ($LASTEXITCODE -ne 0) { throw 'CLI startup failed.' }
+        .\aiarc.exe list basic-0.1.aiarc
+        if ($LASTEXITCODE -ne 0) { throw 'Archive listing failed.' }
+        .\aiarc.exe verify basic-0.1.aiarc --full
+        if ($LASTEXITCODE -ne 0) { throw 'Archive verification failed.' }
+        .\aiarc.exe extract basic-0.1.aiarc --output restored
+        if ($LASTEXITCODE -ne 0) { throw 'Archive extraction failed.' }
+    } finally {
+        Pop-Location
+    }
+}
+```
+
+どちらの手順でも`docs/a.txt`を一覧表示し、サンプルを完全検証したうえで、`restored/docs/a.txt`に復元します。
+
 ## ビルドと最初のアーカイブ
 
 Rust 1.100.1とCコンパイラを使う。macOSではXcode Command Line Tools、LinuxではCツールチェーン、Windows MSVCではVisual Studio Build ToolsのC++ワークロードが必要。通常のrustup環境では `rust-toolchain.toml` がツールチェーンを選択する。この作業ディレクトリで用意した専用環境を使う場合は、ルートで一度 `source .local-ia/env` を実行する。
@@ -239,6 +302,8 @@ S3互換の差分同期はローカルのエミュレーターとCloudflare R2�
 出力の親には自分が管理する既存ディレクトリを選ぶ。入力ルートと出力親の途中にもシンボリックリンクを含めない。macOSの `/tmp` や `/var` を使用する場合は、確認済みの作業場所で `pwd -P` により物理パスを取得できる。Windowsでは他ユーザーへアクセス権を継承しない親を使う。アーカイブ・元データを同時に編集するプロセスがある場合、厳密なスナップショットにはファイルシステム側の機能が必要。
 
 ## 検証と設計資料
+
+Windows・Linux向けの配布候補は、現物のZIP・tar.gzを使ってローカルや手動のGitHub Actionsで検査できます。[CLI配布物の検証手順（英語）](cli-package-check.md)
 
 ### 公開ドキュメントのリンク検査
 

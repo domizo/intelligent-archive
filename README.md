@@ -68,6 +68,10 @@ The integration panel compares **Installed** and **Bundled Version**. When it sh
 
 ## Quick start
 
+Use the prebuilt CLI to verify and open the sample archive without a Rust toolchain. [Linux x86_64](docs/usage.en.md#linux-x86_64) · [Windows x64](docs/usage.en.md#windows-x64)
+
+### Build from source
+
 Install Rust and a C compiler, then run these commands from the repository root on macOS or Linux. The sample Basic archive works without an AI model or a search index. [Build prerequisites and Windows executable](docs/usage.en.md#build-and-create-your-first-archive)
 
 ```sh
@@ -120,4 +124,4 @@ On a roughly 1 GiB non-repeating synthetic dataset, listing files read **0 B of 
 
 ## License
 
-Intelligent Archive's own code is available under the MIT License. Third-party dependencies carry their own licenses, and the macOS distribution includes their notices. [MIT License](LICENSE)
+Intelligent Archive's own code is available under the MIT License. The macOS, Linux, and Windows distributions include the applicable third-party license notices. [MIT License](LICENSE)

@@ -129,6 +129,69 @@ aiarc="$PWD/target/phase4/release/aiarc"
 
 Set `--allow-host HOST`, `--max-transfer-bytes N`, or `--max-requests N` between `remote` and the operation. `--stats new-stats.json` records requests, bytes transferred, and cache hits. The reader stops if the object changes or a response range differs from the request. When streaming an entire file to stdout, check the command's exit status. The documented local test creates a synthetic archive and a loopback server. [Phase 4 commands and verification (Japanese)](phase4.md)
 
+## Use the prebuilt CLI
+
+Release `v0.2.1` provides prebuilt Linux and Windows CLIs. The executable reports `aiarc 0.1.0`. Each package includes the MIT license and third-party notices. Run the instructions for your platform in a new, empty working directory. They check the package against the release's SHA-256 list before running the CLI. [Release and checksums](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.1) · [Sample Basic archive](../fixtures/basic-0.1.aiarc)
+
+### Linux x86_64
+
+The binary requires glibc 2.34 or later. Run the following in a shell with `curl`, `tar`, and `sha256sum`.
+
+```sh
+(
+  set -e
+  release='https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
+  bundle='aiarc-v0.2.1-linux-x86_64.tar.gz'
+  curl --proto '=https' --proto-redir '=https' -fLO "$release/$bundle"
+  curl --proto '=https' --proto-redir '=https' -fLO "$release/SHA256SUMS"
+  awk -v bundle="$bundle" '$2 == bundle { print }' SHA256SUMS | sha256sum --check -
+  tar -xzf "$bundle"
+  cd "${bundle%.tar.gz}"
+  curl --proto '=https' --proto-redir '=https' -fLO https://raw.githubusercontent.com/domizo/intelligent-archive/18d9439b89eab060756c584f11e5cea08432f6f0/fixtures/basic-0.1.aiarc
+  ./aiarc --version
+  ./aiarc list basic-0.1.aiarc
+  ./aiarc verify basic-0.1.aiarc --full
+  ./aiarc extract basic-0.1.aiarc --output restored
+)
+```
+
+### Windows x64
+
+Run the following in PowerShell. The executable is unsigned, so Windows may display a SmartScreen warning.
+
+```powershell
+& {
+    $ErrorActionPreference = 'Stop'
+    $release = 'https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
+    $bundle = 'aiarc-v0.2.1-windows-x86_64.zip'
+    Invoke-WebRequest -UseBasicParsing -Uri "$release/$bundle" -OutFile $bundle
+    Invoke-WebRequest -UseBasicParsing -Uri "$release/SHA256SUMS" -OutFile SHA256SUMS
+    $pattern = '^([0-9a-fA-F]{64})\s+' + [regex]::Escape($bundle) + '$'
+    $checksum = @(Select-String -LiteralPath SHA256SUMS -Pattern $pattern)
+    if ($checksum.Count -ne 1 -or
+        (Get-FileHash -LiteralPath $bundle -Algorithm SHA256).Hash -ne $checksum[0].Matches[0].Groups[1].Value) {
+        throw 'The package SHA-256 did not match SHA256SUMS.'
+    }
+    Expand-Archive -LiteralPath $bundle -DestinationPath .
+    Push-Location ($bundle -replace '\.zip$', '')
+    try {
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://raw.githubusercontent.com/domizo/intelligent-archive/18d9439b89eab060756c584f11e5cea08432f6f0/fixtures/basic-0.1.aiarc' -OutFile basic-0.1.aiarc
+        .\aiarc.exe --version
+        if ($LASTEXITCODE -ne 0) { throw 'CLI startup failed.' }
+        .\aiarc.exe list basic-0.1.aiarc
+        if ($LASTEXITCODE -ne 0) { throw 'Archive listing failed.' }
+        .\aiarc.exe verify basic-0.1.aiarc --full
+        if ($LASTEXITCODE -ne 0) { throw 'Archive verification failed.' }
+        .\aiarc.exe extract basic-0.1.aiarc --output restored
+        if ($LASTEXITCODE -ne 0) { throw 'Archive extraction failed.' }
+    } finally {
+        Pop-Location
+    }
+}
+```
+
+Both examples list `docs/a.txt`, fully verify the sample, and restore the file to `restored/docs/a.txt`.
+
 ## Build and create your first archive
 
 Install Rust 1.100.1 and a C compiler. Use the Xcode Command Line Tools on macOS, a C toolchain on Linux, or the Visual Studio Build Tools C++ workload for Windows MSVC. A normal rustup setup selects the toolchain in `rust-toolchain.toml`. A developer checkout with a prepared `.local-ia/env` can load it with `source .local-ia/env` from the repository root.
@@ -235,6 +298,8 @@ Basic preserves regular file bytes, portable UTF-8 paths, and empty directories.
 Choose an existing output parent you control. Use physical paths for the input root and output parent, including their ancestors. On macOS, `pwd -P` can resolve the physical path of a trusted working directory under `/tmp` or `/var`. On Windows, choose a parent that does not inherit permissions for other users. Use filesystem snapshots when you need a consistent point-in-time view of data that other processes can edit concurrently.
 
 ## Verification and design references
+
+See [Check CLI packages before release](cli-package-check.md) for the Windows and Linux package verifier and its manual GitHub Actions workflow.
 
 ### Public documentation link checks
 
