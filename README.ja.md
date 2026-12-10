@@ -16,7 +16,7 @@
 
 [![macOS版をダウンロード（Apple Silicon、macOS 14以降）](docs/assets/readme/download-macos-ja.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
 
-[Windows x64版CLI（.zip）](https://github.com/domizo/intelligent-archive/releases/download/v0.2.1/aiarc-v0.2.1-windows-x86_64.zip) · [Linux x86_64版CLI（.tar.gz）](https://github.com/domizo/intelligent-archive/releases/download/v0.2.1/aiarc-v0.2.1-linux-x86_64.tar.gz) · [CLIの使い方とSHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.1)
+[Windows x64版CLI（.zip）](https://github.com/domizo/intelligent-archive/releases/download/v0.2.2/aiarc-v0.2.2-windows-x86_64.zip) · [Linux x86_64版CLI（.tar.gz）](https://github.com/domizo/intelligent-archive/releases/download/v0.2.2/aiarc-v0.2.2-linux-x86_64.tar.gz) · [CLIの使い方とSHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.2)
 
 [English](README.md) · **日本語**
 

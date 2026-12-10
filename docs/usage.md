@@ -133,7 +133,7 @@ aiarc="$PWD/target/phase4/release/aiarc"
 
 ## 配布済みCLIを使う
 
-`v0.2.1`は、LinuxとWindows向けのCLI配布版です。実行ファイルは`aiarc 0.1.0`と表示します。各パッケージにMITライセンスと依存ライブラリのライセンス表示を収録しています。空の作業フォルダーで対象OSの手順を実行します。CLIを起動する前に、配布されたSHA-256の一覧とパッケージを照合します。[リリースとチェックサム](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.1)・[Basicサンプル](../fixtures/basic-0.1.aiarc)
+`v0.2.2`は、LinuxとWindows向けのCLI配布版です。実行ファイルは`aiarc 0.1.0`と表示します。各パッケージにMITライセンスと依存ライブラリのライセンス表示を収録しています。空の作業フォルダーで対象OSの手順を実行します。CLIを起動する前に、配布されたSHA-256の一覧とパッケージを照合します。[リリースとチェックサム](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.2)・[Basicサンプル](../fixtures/basic-0.1.aiarc)
 
 ### Linux x86_64
 
@@ -142,8 +142,8 @@ glibc 2.34以降が必要です。`curl`、`tar`、`sha256sum`が使えるシェ
 ```sh
 (
   set -e
-  release='https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
-  bundle='aiarc-v0.2.1-linux-x86_64.tar.gz'
+  release='https://github.com/domizo/intelligent-archive/releases/download/v0.2.2'
+  bundle='aiarc-v0.2.2-linux-x86_64.tar.gz'
   curl --proto '=https' --proto-redir '=https' -fLO "$release/$bundle"
   curl --proto '=https' --proto-redir '=https' -fLO "$release/SHA256SUMS"
   awk -v bundle="$bundle" '$2 == bundle { print }' SHA256SUMS | sha256sum --check -
@@ -164,8 +164,8 @@ PowerShellで実行します。実行ファイルは未署名のため、Windows
 ```powershell
 & {
     $ErrorActionPreference = 'Stop'
-    $release = 'https://github.com/domizo/intelligent-archive/releases/download/v0.2.1'
-    $bundle = 'aiarc-v0.2.1-windows-x86_64.zip'
+    $release = 'https://github.com/domizo/intelligent-archive/releases/download/v0.2.2'
+    $bundle = 'aiarc-v0.2.2-windows-x86_64.zip'
     Invoke-WebRequest -UseBasicParsing -Uri "$release/$bundle" -OutFile $bundle
     Invoke-WebRequest -UseBasicParsing -Uri "$release/SHA256SUMS" -OutFile SHA256SUMS
     $pattern = '^([0-9a-fA-F]{64})\s+' + [regex]::Escape($bundle) + '$'
