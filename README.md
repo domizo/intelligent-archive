@@ -1,14 +1,28 @@
+<div align="center">
+
+<img src="docs/assets/readme/app-icon.png" width="96" height="96" alt="">
+
 # Intelligent Archive
 
-English · [Japanese](README.ja.md)
+*Preview and search your archives without extracting them.*
+
+Pack files losslessly in `.aiarc`. With Codex or Claude, trace search results to original paths and byte ranges.
+
+<p>
+  <a href="https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0"><img src="docs/assets/readme/badge-release-en.png" height="26" alt="Release v0.2.0"></a>
+  <a href="#codex-and-claude-access"><img src="docs/assets/readme/badge-ai.png" height="26" alt="Codex and Claude integration"></a>
+  <a href="LICENSE"><img src="docs/assets/readme/badge-license-en.png" height="26" alt="MIT License"></a>
+</p>
 
 [![Download for macOS (Apple Silicon, macOS 14 or later)](docs/assets/readme/download-macos-en.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
 
-Intelligent Archive puts files and directories into one lossless `.aiarc` archive. **Preview files, search with Codex or Claude, and read exact byte ranges without extracting the archive.** Search results can point back to the original file path and byte range.
-
-![A thin mint-green sheet sliding out of a layered dark-green archive case](docs/assets/readme/intelligent-archive-hero.webp)
+**English** · [Japanese](README.ja.md)
 
 [Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
+
+</div>
+
+![A thin mint-green sheet sliding out of a layered dark-green archive case](docs/assets/readme/intelligent-archive-hero.webp)
 
 > The notarized macOS release passed Gatekeeper and installation checks on Apple Silicon. [Release notes](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0) · [SHA-256 checksums](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/SHA256SUMS) · [DMG verification](docs/macos-app-distribution.en.md#build-27-notarization-and-gatekeeper-verification)
 

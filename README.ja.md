@@ -1,14 +1,28 @@
+<div align="center">
+
+<img src="docs/assets/readme/app-icon.png" width="96" height="96" alt="">
+
 # Intelligent Archive
 
-[English](README.md) · 日本語
+**アーカイブを展開せずに、プレビューと検索。**
+
+ファイルを `.aiarc` に可逆圧縮。CodexやClaudeの検索結果から、原本のパスとバイト範囲を確認できます。
+
+<p>
+  <a href="https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0"><img src="docs/assets/readme/badge-release-ja.png" height="26" alt="リリース v0.2.0"></a>
+  <a href="#codexとclaudeでアーカイブを読む"><img src="docs/assets/readme/badge-ai.png" height="26" alt="Codex・Claude連携"></a>
+  <a href="LICENSE"><img src="docs/assets/readme/badge-license-ja.png" height="26" alt="MITライセンス"></a>
+</p>
 
 [![macOS版をダウンロード（Apple Silicon、macOS 14以降）](docs/assets/readme/download-macos-ja.svg)](https://github.com/domizo/intelligent-archive/releases/download/v0.2.0/Intelligent-Archive-0.2.0-27-macos-arm64.dmg)
 
-Intelligent Archiveは、ファイルとディレクトリを1つの `.aiarc` に可逆圧縮するアーカイバです。**展開せずにプレビューし、CodexやClaudeで検索して、原本の必要な範囲を読めます。** 検索結果から、根拠になった原本のパスとバイト範囲を確認できます。
-
-![深緑のアーカイブケースから淡い緑の薄い一片が引き出されている](docs/assets/readme/intelligent-archive-hero.webp)
+[English](README.md) · **日本語**
 
 [CodexとClaudeで読む](#codexとclaudeでアーカイブを読む) · [クイックスタート](#クイックスタート) · [macOSアプリ](#macosアプリとfinder) · [ローカルAIとMCP](#ローカルaiとmcp) · [対応環境](#対応環境) · [利用ガイド](docs/usage.md)
+
+</div>
+
+![深緑のアーカイブケースから淡い緑の薄い一片が引き出されている](docs/assets/readme/intelligent-archive-hero.webp)
 
 > 公証済みのmacOS版DMGは、Apple Silicon実機でGatekeeper判定とインストール確認に合格しました。[リリースノートとSHA-256](https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0)・[DMGの検証結果](docs/macos-app-distribution.md#ビルド27の公証とgatekeeper検証)
 
