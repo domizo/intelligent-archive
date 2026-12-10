@@ -6,7 +6,7 @@
 
 *Preview and search your archives without extracting them.*
 
-Pack files losslessly in `.aiarc`. With Codex or Claude, trace search results to original paths and byte ranges.
+Pack many files into one lossless `.aiarc`. Connect Codex or Claude to search that archive and read what it needs.
 
 <p>
   <a href="https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0"><img src="docs/assets/readme/badge-release-en.png" height="26" alt="Release v0.2.0"></a>
@@ -33,6 +33,8 @@ Pack files losslessly in `.aiarc`. With Codex or Claude, trace search results to
 - **Trace search results back to the source.** Search by filename or scan the contents of selected files. The CLI and MCP can return the original bytes, and the macOS app shows the paths and byte ranges used in a local AI answer.
 
 ## Codex and Claude access
+
+After setup, attach a single Basic `.aiarc` in a local Codex Desktop chat or select it in the Intelligent Archive extension for Claude Desktop. You can ask the assistant to search the collection and cite the original file paths and byte ranges it used.
 
 Use an existing Basic `.aiarc` as it is. The reader lists files from metadata and decompresses the chunks needed for a requested byte range. A scoped text search can scan selected files in an unindexed Basic archive. [How direct access works](spec/ai-access.en.md)
 

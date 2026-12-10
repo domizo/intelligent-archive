@@ -6,7 +6,7 @@
 
 **アーカイブを展開せずに、プレビューと検索。**
 
-ファイルを `.aiarc` に可逆圧縮。CodexやClaudeの検索結果から、原本のパスとバイト範囲を確認できます。
+多数のファイルを1つの `.aiarc` に可逆圧縮。連携したCodexやClaudeは、その1ファイルから必要な内容を読めます。
 
 <p>
   <a href="https://github.com/domizo/intelligent-archive/releases/tag/v0.2.0"><img src="docs/assets/readme/badge-release-ja.png" height="26" alt="リリース v0.2.0"></a>
@@ -33,6 +33,8 @@
 - **検索結果から原本に戻る。** ファイル名での検索や、範囲を絞った本文検索ができます。CLI・MCPから原本バイトを取得し、macOSのローカルAI画面では参照したパスとバイト範囲を確認できます。
 
 ## CodexとClaudeでアーカイブを読む
+
+連携を設定したら、Codex DesktopのローカルチャットにBasic `.aiarc` を1つ添付するか、Claude DesktopのIntelligent Archive拡張で1つ選びます。そのアーカイブを検索し、根拠となる原本のパスとバイト範囲も示すよう依頼できます。
 
 既存のBasic `.aiarc` をそのまま使えます。一覧はメタデータから取得し、原本の範囲を指定して読むときは、必要な圧縮チャンクを読み込みます。索引のないBasicでも、対象を絞って本文を検索できます。[直接アクセスの仕様](spec/ai-access.md)
 
