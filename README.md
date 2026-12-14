@@ -20,7 +20,7 @@ Pack many files into one lossless `.aiarc`. Connect Codex or Claude to search th
 
 **English** · [Japanese](README.ja.md)
 
-[Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
+[Indexed search](#search-one-indexed-archive) · [Benchmarks](#search-benchmarks) · [Codex and Claude](#codex-and-claude-access) · [Quick start](#quick-start) · [macOS app](#macos-app-and-finder) · [Local AI and MCP](#local-ai-and-mcp) · [Supported platforms](#supported-platforms) · [Usage guide](docs/usage.en.md)
 
 </div>
 
@@ -33,6 +33,36 @@ Pack many files into one lossless `.aiarc`. Connect Codex or Claude to search th
 - **Read just the bytes you need.** Listings come from metadata. A byte-range read processes the compressed chunks that overlap the requested range. You can also extract individual files.
 - **Find and preview files before extracting them.** Open an `.aiarc` in the macOS app and search by path, or press Space in Finder to browse it in Quick Look. Both display images, play and seek through videos, and show up to 64 KiB of supported plain text from existing Basic archives without writing the original files to disk. The app also lets you turn pages in supported PDFs.
 - **Trace search results back to the source.** Search by filename or scan the contents of selected files. The CLI and MCP can return the original bytes, and the macOS app shows the paths and byte ranges used in a local AI answer.
+
+## Search one indexed archive
+
+The development build stores the originals and their search index in **one `.aiarc` file**. Codex can reuse the verified index across searches on the same connection. The reader checks each quoted passage against the original without extracting files to disk.
+
+![Documents go into one .aiarc file with an embedded index. A magnifying glass highlights the index, and a checkmark marks the verified passage.](docs/assets/readme/indexed-archive-flow.webp)
+
+**What you can try today.** The macOS download above (build 27) can open the sample and read the originals. The CLI built from this repository can also search the text and verify the quoted bytes by scanning the files. Creating and using the index was tested in an unreleased development build.
+
+1. **Choose an archive.** Download and open the [indexed sample](fixtures/indexed-policies.aiarc). In the development build, you can also press **⌘N**, select files, choose **Basic** or **Preview**, check **Embed search index** and click **Create**. The app reports how many files it indexed.
+2. **Connect Codex.** Click the link icon → **Codex Desktop** → **Connect the Open Archive with MCP** → **Copy Codex Setup**. Review the prompt and paste it into a Codex chat in a trusted local project. The connection allows read access to the whole archive. [Setup and privacy](docs/desktop-ai-setup.md#copy-a-setup-prompt-for-the-open-archive)
+3. **Check the source.** Once connected, try this request with the sample.
+
+**Example prompt** — Find “dispatch cutoff” under `docs/` in the connected archive. Quote the full sentence and verify it against the original. Give the internal path, byte range and SHA-256 of the quoted bytes.
+
+> The dispatch cutoff is 17:30 JST.
+>
+> `docs/shipping.txt` · bytes `[17, 50)` · [Verify the 33 bytes and SHA-256](docs/embedded-search.en.md#check-the-sample)
+
+### Search benchmarks
+
+In the development build, a repeat search of **991 small files** with source verification took **0.441 ms** with the index, down from 4.961 ms. Across **16 MiB of logs**, it took **0.766 ms**, down from 32.412 ms.
+
+[![Median time saved on repeat queries in Codex, from 2.7% for a Japanese query over six files to 97.6% for 128 logs.](docs/assets/readme/codex-embedded-search-en.svg)](docs/assets/readme/codex-embedded-search-en.svg)
+
+These are medians of 30 repeats per method on synthetic Basic archives, using the same query and Codex MCP connection. They exclude model response time. The 991-file test went from ten calls to one.
+
+**When to leave it off.** For a one-off search, validating the index can take longer than scanning the files. In a separate test including MCP startup, the log search took 38.429 ms without the index and 56.232 ms with it. The index added 15.3% to the log archive. The checkbox is off by default.
+
+[All five comparisons and test conditions](docs/embedded-search.en.md#repeat-searches) · [Check the sample with the public CLI](docs/embedded-search.en.md#check-the-sample)
 
 ## Codex and Claude access
 

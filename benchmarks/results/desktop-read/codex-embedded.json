@@ -1,0 +1,1826 @@
+{
+  "seed": 1214,
+  "trials_per_method": 30,
+  "p95": "nearest rank",
+  "os_version": "27.2.1",
+  "arch": "arm64",
+  "python": "3.10.11",
+  "transport": "stdio",
+  "registered_tools": [
+    "get_bootstrap",
+    "get_context",
+    "get_metadata",
+    "get_preview",
+    "get_summary",
+    "inspect_archive",
+    "list_archives",
+    "list_files",
+    "read_range",
+    "read_text",
+    "search"
+  ],
+  "model_turns_started": 0,
+  "driver_sha256": "33c1856e8a5045d9be5edbef35f058c3c3378d72010047c90f670bd548a02845",
+  "helpers_sha256": {
+    "crates/aiarc-mcp/tests/codex_client.py": "4a7daf6a76e8513dec24449e6e9aae503a2e599249c326d16d85d992bdaf8e5d",
+    "crates/aiarc-mcp/tests/stdio.py": "446c2c813ef42be373a3fffcbe26ce6e89180ed8f313925a41749f8ea87ada21",
+    "benchmarks/desktop_verified_search.py": "6426ccac8e9e95240a2c11fe8c983a8256823c739d5e6d2abca58a77be22e02c",
+    "benchmarks/desktop_indexed_search.py": "59e15cdb59789ae5ecdaad332ee6b9ff204b522cad4067bcfc29379590f69c62",
+    "benchmarks/desktop_embedded_search.py": "b6e2cf2ff407eccb1e1267c36ff0d0160f67b66eaec38378d2a28e66a200e218"
+  },
+  "cli_sha256": {
+    "baseline": "258f41180bf760d3ff62b8afe44976ea85f02770be8fdb607b484450318ff2fd",
+    "indexed": "258f41180bf760d3ff62b8afe44976ea85f02770be8fdb607b484450318ff2fd",
+    "embedded": "8fbbd125603dacb5e9cc05852166b61e4539fe05806711fae4e433860ece84da"
+  },
+  "catalog": {
+    "codex": "codex-cli 0.177.4",
+    "fixture": {
+      "archive_sha256": "79953b4fa9183a2e6ce36dc276a18c22b5794f7ae7fe1c36e6ad9eed7ecce27e",
+      "archive_bytes": 280700,
+      "logical_bytes": 210606,
+      "files": 1000,
+      "truth": {
+        "current_ja": {
+          "path": "current/返品ポリシー.md",
+          "match": [
+            8090,
+            8114
+          ],
+          "read": [
+            8090,
+            8143
+          ],
+          "sha256": "c6b41a6f49a9fc58a94a7eac6779a95b9341bfc3cac6e7022657beb291aa0d4c",
+          "files": 6,
+          "bytes": 64878,
+          "query": "破損品の返品期限",
+          "prefix": "current"
+        },
+        "current_en": {
+          "path": "current/shipping.md",
+          "match": [
+            8094,
+            8109
+          ],
+          "read": [
+            8090,
+            8123
+          ],
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9",
+          "files": 6,
+          "bytes": 64878,
+          "query": "dispatch cutoff",
+          "prefix": "current"
+        },
+        "notes100": {
+          "path": "notes/batch-00/catalog-0099.py",
+          "match": [
+            35,
+            55
+          ],
+          "read": [
+            35,
+            55
+          ],
+          "sha256": "daa2b646ce37b81d280405d8e701c351f680ae90018167948fcae7e003204451",
+          "files": 100,
+          "bytes": 4650,
+          "query": "SCENARIO_NUMBER = 99",
+          "prefix": "notes/batch-00"
+        },
+        "notes991": {
+          "path": "notes/batch-09/catalog-0989.py",
+          "match": [
+            35,
+            56
+          ],
+          "read": [
+            35,
+            56
+          ],
+          "sha256": "e615df72d32d80b473de7b838eef5a9f39bc5a2c0402cea1e9c50cc3518d2656",
+          "files": 991,
+          "bytes": 47085,
+          "query": "SCENARIO_NUMBER = 989",
+          "prefix": "notes"
+        }
+      },
+      "scope": {
+        "current": [
+          6,
+          64878
+        ],
+        "notes/batch-00": [
+          100,
+          4650
+        ],
+        "notes/batch-01": [
+          100,
+          4760
+        ],
+        "notes/batch-09": [
+          91,
+          4355
+        ],
+        "notes/batch-02": [
+          100,
+          4760
+        ],
+        "notes/batch-07": [
+          100,
+          4760
+        ],
+        "notes/batch-06": [
+          100,
+          4760
+        ],
+        "notes/batch-03": [
+          100,
+          4760
+        ],
+        "notes/batch-05": [
+          100,
+          4760
+        ],
+        "notes/batch-08": [
+          100,
+          4760
+        ],
+        "notes/batch-04": [
+          100,
+          4760
+        ],
+        "notes": [
+          991,
+          47085
+        ]
+      },
+      "opening_io": {
+        "baseline": {
+          "bytes": 134095,
+          "cache_hits": 0,
+          "calls": 4,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        },
+        "indexed": {
+          "bytes": 236383,
+          "cache_hits": 0,
+          "calls": 6,
+          "chunks_decoded": 0,
+          "index_bytes": 102288,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 102288,
+          "unique_chunks_decoded": 0
+        }
+      },
+      "indexed_scope": {
+        "notes/batch-00/catalog-0099.py": {
+          "complete": true,
+          "eligible_files": 100,
+          "failed_files": 0,
+          "index_skipped_files": 99,
+          "limited_files": 0,
+          "scanned_bytes": 56,
+          "searched_files": 100,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 20
+        },
+        "current/返品ポリシー.md": {
+          "complete": true,
+          "eligible_files": 6,
+          "failed_files": 0,
+          "index_skipped_files": 5,
+          "limited_files": 0,
+          "scanned_bytes": 16208,
+          "searched_files": 6,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 53
+        },
+        "notes/batch-09/catalog-0989.py": {
+          "complete": true,
+          "eligible_files": 991,
+          "failed_files": 0,
+          "index_skipped_files": 990,
+          "limited_files": 0,
+          "scanned_bytes": 57,
+          "searched_files": 991,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 21
+        },
+        "current/shipping.md": {
+          "complete": true,
+          "eligible_files": 6,
+          "failed_files": 0,
+          "index_skipped_files": 5,
+          "limited_files": 0,
+          "scanned_bytes": 16188,
+          "searched_files": 6,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 33
+        }
+      },
+      "originals_and_archive_intact": true
+    },
+    "index_sha256": "3e1c58879f684f0ff29daa8565e33af14034dbefcddf8002bd5bd93cd980c4d6",
+    "blocks": 1,
+    "warmup_per_block": 3,
+    "timed_trials": 360,
+    "search_calls_per_trial": {
+      "current_ja": {
+        "embedded": 1,
+        "baseline": 1,
+        "indexed": 1
+      },
+      "current_en": {
+        "baseline": 1,
+        "embedded": 1,
+        "indexed": 1
+      },
+      "notes100": {
+        "embedded": 1,
+        "indexed": 1,
+        "baseline": 1
+      },
+      "notes991": {
+        "embedded": 1,
+        "baseline": 10,
+        "indexed": 1
+      }
+    },
+    "mcp_request_io_unique": {
+      "current_ja": {
+        "baseline": [
+          {
+            "bytes": 0,
+            "cache_hits": 7,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 64878,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "indexed": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16208,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "embedded": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16208,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ]
+      },
+      "current_en": {
+        "baseline": [
+          {
+            "bytes": 0,
+            "cache_hits": 7,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 64878,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "indexed": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16188,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "embedded": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16188,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ]
+      },
+      "notes100": {
+        "baseline": [
+          {
+            "bytes": 0,
+            "cache_hits": 101,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 4650,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "indexed": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 56,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "embedded": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 56,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ]
+      },
+      "notes991": {
+        "baseline": [
+          {
+            "bytes": 0,
+            "cache_hits": 992,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 47085,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "indexed": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 57,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "embedded": [
+          {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 57,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ]
+      }
+    },
+    "samples_ns": {
+      "current_ja": {
+        "baseline": [
+          423791,
+          456583,
+          456333,
+          513958,
+          575625,
+          435917,
+          460500,
+          487833,
+          472583,
+          440125,
+          463208,
+          491875,
+          424458,
+          430667,
+          479708,
+          429375,
+          441292,
+          493667,
+          518500,
+          461542,
+          467125,
+          442500,
+          464209,
+          507500,
+          505542,
+          472208,
+          681625,
+          437375,
+          452834,
+          430417
+        ],
+        "indexed": [
+          445250,
+          414417,
+          406375,
+          437958,
+          459708,
+          401625,
+          439459,
+          477417,
+          491917,
+          580333,
+          519375,
+          372500,
+          405750,
+          486000,
+          406625,
+          396208,
+          418041,
+          409000,
+          574292,
+          443750,
+          404583,
+          426792,
+          409166,
+          436875,
+          458208,
+          484291,
+          585875,
+          407292,
+          451000,
+          415500
+        ],
+        "embedded": [
+          385334,
+          442792,
+          482875,
+          443291,
+          419833,
+          434792,
+          378209,
+          478000,
+          530833,
+          459375,
+          575083,
+          425750,
+          450708,
+          571500,
+          388666,
+          362667,
+          541625,
+          449459,
+          580083,
+          481916,
+          416000,
+          546375,
+          385875,
+          434250,
+          439333,
+          516125,
+          458917,
+          482792,
+          492334,
+          425334
+        ]
+      },
+      "current_en": {
+        "baseline": [
+          431666,
+          447000,
+          475583,
+          510000,
+          478250,
+          424500,
+          452959,
+          388375,
+          404250,
+          525541,
+          424042,
+          472041,
+          428750,
+          466917,
+          413750,
+          461083,
+          435459,
+          467750,
+          488166,
+          514625,
+          458625,
+          523917,
+          443375,
+          477125,
+          494750,
+          447291,
+          466042,
+          604958,
+          401583,
+          489708
+        ],
+        "indexed": [
+          444583,
+          354750,
+          405041,
+          495542,
+          519208,
+          391500,
+          465292,
+          276750,
+          466541,
+          502042,
+          504083,
+          399208,
+          384625,
+          461542,
+          360666,
+          517458,
+          465292,
+          394666,
+          469000,
+          471542,
+          454334,
+          496958,
+          436292,
+          531250,
+          524209,
+          453000,
+          430792,
+          695666,
+          367041,
+          448834
+        ],
+        "embedded": [
+          385958,
+          395334,
+          507792,
+          552208,
+          436083,
+          346166,
+          418541,
+          401042,
+          420167,
+          374375,
+          395667,
+          388583,
+          434292,
+          423000,
+          387000,
+          320542,
+          383750,
+          359666,
+          384667,
+          405250,
+          423833,
+          547458,
+          483000,
+          589375,
+          431875,
+          476416,
+          418417,
+          511458,
+          504917,
+          524833
+        ]
+      },
+      "notes100": {
+        "baseline": [
+          543083,
+          551042,
+          541666,
+          596917,
+          501041,
+          685291,
+          455167,
+          526958,
+          466250,
+          601375,
+          466958,
+          467291,
+          557375,
+          527000,
+          550000,
+          523125,
+          576625,
+          538042,
+          553125,
+          576833,
+          510417,
+          537750,
+          536458,
+          560333,
+          528667,
+          585875,
+          639750,
+          500833,
+          647042,
+          515625
+        ],
+        "indexed": [
+          421250,
+          322208,
+          492292,
+          378500,
+          410875,
+          344458,
+          437541,
+          287167,
+          497833,
+          496708,
+          554583,
+          388625,
+          428583,
+          342834,
+          393500,
+          456500,
+          506125,
+          374542,
+          400333,
+          423292,
+          402375,
+          435500,
+          414083,
+          424500,
+          428292,
+          391000,
+          423417,
+          478417,
+          403083,
+          419041
+        ],
+        "embedded": [
+          431583,
+          423250,
+          385417,
+          418542,
+          420083,
+          357792,
+          466792,
+          359250,
+          377375,
+          475291,
+          397958,
+          513750,
+          368916,
+          348375,
+          381083,
+          526792,
+          471708,
+          326792,
+          519083,
+          369875,
+          542291,
+          414042,
+          431291,
+          364666,
+          512041,
+          461541,
+          595667,
+          460917,
+          421000,
+          379459
+        ]
+      },
+      "notes991": {
+        "baseline": [
+          4736875,
+          5487792,
+          4399084,
+          4807917,
+          4595875,
+          4914917,
+          4920708,
+          4255542,
+          4888209,
+          5025250,
+          4722542,
+          5079166,
+          4526125,
+          4962625,
+          5056834,
+          4517917,
+          4958375,
+          4989208,
+          5381000,
+          5068042,
+          5105083,
+          5002334,
+          5053583,
+          5059709,
+          4911125,
+          5248125,
+          6565666,
+          5139416,
+          4570583,
+          4948250
+        ],
+        "indexed": [
+          393834,
+          492917,
+          446375,
+          497417,
+          412791,
+          450666,
+          378750,
+          369458,
+          407292,
+          469583,
+          412250,
+          398708,
+          391708,
+          523042,
+          370833,
+          390417,
+          457209,
+          511000,
+          427500,
+          537500,
+          536417,
+          411583,
+          565042,
+          506083,
+          362709,
+          430416,
+          425250,
+          541708,
+          529334,
+          492666
+        ],
+        "embedded": [
+          351792,
+          365500,
+          346750,
+          523083,
+          479208,
+          404458,
+          455666,
+          576125,
+          566875,
+          478542,
+          509792,
+          431583,
+          432625,
+          454791,
+          439250,
+          529542,
+          411375,
+          359708,
+          443625,
+          385542,
+          361959,
+          512500,
+          441083,
+          421041,
+          616250,
+          405834,
+          440417,
+          554167,
+          390000,
+          443250
+        ]
+      }
+    },
+    "summary_ms": {
+      "current_ja": {
+        "baseline": {
+          "n": 30,
+          "p50": 0.462375,
+          "p95": 0.575625
+        },
+        "indexed": {
+          "n": 30,
+          "p50": 0.4374165,
+          "p95": 0.580333
+        },
+        "embedded": {
+          "n": 30,
+          "p50": 0.4500835,
+          "p95": 0.575083
+        }
+      },
+      "current_en": {
+        "baseline": {
+          "n": 30,
+          "p50": 0.4635625,
+          "p95": 0.525541
+        },
+        "indexed": {
+          "n": 30,
+          "p50": 0.457938,
+          "p95": 0.53125
+        },
+        "embedded": {
+          "n": 30,
+          "p50": 0.419354,
+          "p95": 0.552208
+        }
+      },
+      "notes100": {
+        "baseline": {
+          "n": 30,
+          "p50": 0.539854,
+          "p95": 0.647042
+        },
+        "indexed": {
+          "n": 30,
+          "p50": 0.4201455,
+          "p95": 0.506125
+        },
+        "embedded": {
+          "n": 30,
+          "p50": 0.4205415,
+          "p95": 0.542291
+        }
+      },
+      "notes991": {
+        "baseline": {
+          "n": 30,
+          "p50": 4.9605,
+          "p95": 5.487792
+        },
+        "indexed": {
+          "n": 30,
+          "p50": 0.4383955,
+          "p95": 0.541708
+        },
+        "embedded": {
+          "n": 30,
+          "p50": 0.44075,
+          "p95": 0.576125
+        }
+      }
+    },
+    "embedded_fixture": {
+      "files": 1000,
+      "logical_bytes": 210606,
+      "truth": {
+        "current_ja": {
+          "path": "current/返品ポリシー.md",
+          "match": [
+            8090,
+            8114
+          ],
+          "read": [
+            8090,
+            8143
+          ],
+          "sha256": "c6b41a6f49a9fc58a94a7eac6779a95b9341bfc3cac6e7022657beb291aa0d4c",
+          "files": 6,
+          "bytes": 64878,
+          "query": "破損品の返品期限",
+          "prefix": "current"
+        },
+        "current_en": {
+          "path": "current/shipping.md",
+          "match": [
+            8094,
+            8109
+          ],
+          "read": [
+            8090,
+            8123
+          ],
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9",
+          "files": 6,
+          "bytes": 64878,
+          "query": "dispatch cutoff",
+          "prefix": "current"
+        },
+        "notes100": {
+          "path": "notes/batch-00/catalog-0099.py",
+          "match": [
+            35,
+            55
+          ],
+          "read": [
+            35,
+            55
+          ],
+          "sha256": "daa2b646ce37b81d280405d8e701c351f680ae90018167948fcae7e003204451",
+          "files": 100,
+          "bytes": 4650,
+          "query": "SCENARIO_NUMBER = 99",
+          "prefix": "notes/batch-00"
+        },
+        "notes991": {
+          "path": "notes/batch-09/catalog-0989.py",
+          "match": [
+            35,
+            56
+          ],
+          "read": [
+            35,
+            56
+          ],
+          "sha256": "e615df72d32d80b473de7b838eef5a9f39bc5a2c0402cea1e9c50cc3518d2656",
+          "files": 991,
+          "bytes": 47085,
+          "query": "SCENARIO_NUMBER = 989",
+          "prefix": "notes"
+        }
+      },
+      "scope": {
+        "current": [
+          6,
+          64878
+        ],
+        "notes/batch-00": [
+          100,
+          4650
+        ],
+        "notes/batch-01": [
+          100,
+          4760
+        ],
+        "notes/batch-09": [
+          91,
+          4355
+        ],
+        "notes/batch-02": [
+          100,
+          4760
+        ],
+        "notes/batch-07": [
+          100,
+          4760
+        ],
+        "notes/batch-06": [
+          100,
+          4760
+        ],
+        "notes/batch-03": [
+          100,
+          4760
+        ],
+        "notes/batch-05": [
+          100,
+          4760
+        ],
+        "notes/batch-08": [
+          100,
+          4760
+        ],
+        "notes/batch-04": [
+          100,
+          4760
+        ],
+        "notes": [
+          991,
+          47085
+        ]
+      },
+      "archive_sha256": "43c59f0bb196480611ef1052ac6a8af014a0043a8e10b624039a74751a77d969",
+      "archive_bytes": 382988,
+      "index_bytes": 102224,
+      "growth_bytes": 102288,
+      "opening_io": {
+        "embedded": {
+          "bytes": 134159,
+          "cache_hits": 0,
+          "calls": 4,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        }
+      },
+      "input_archive_sha256": "79953b4fa9183a2e6ce36dc276a18c22b5794f7ae7fe1c36e6ad9eed7ecce27e",
+      "receipt": {
+        "coverage": {
+          "excluded": 0,
+          "failed": 1,
+          "indexed": 999,
+          "known": true,
+          "limited": 0,
+          "segments": 0,
+          "selected": 1000,
+          "total_files": 1000,
+          "unsupported": 0,
+          "vector_rows": 0
+        },
+        "index_bytes": 102224,
+        "index_sha256": "0001f688b2ac14b06652ef9d357ad4e0f6406d50ef11bc1a88c23a0ebf3e4a94",
+        "literal_only": true,
+        "logical_input_bytes": 210606,
+        "schema_version": 1,
+        "storage": "embedded"
+      },
+      "indexed_scope": {
+        "current/返品ポリシー.md": {
+          "complete": true,
+          "eligible_files": 6,
+          "failed_files": 0,
+          "index_skipped_files": 5,
+          "limited_files": 0,
+          "scanned_bytes": 16208,
+          "searched_files": 6,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 53
+        },
+        "notes/batch-00/catalog-0099.py": {
+          "complete": true,
+          "eligible_files": 100,
+          "failed_files": 0,
+          "index_skipped_files": 99,
+          "limited_files": 0,
+          "scanned_bytes": 56,
+          "searched_files": 100,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 20
+        },
+        "notes/batch-09/catalog-0989.py": {
+          "complete": true,
+          "eligible_files": 991,
+          "failed_files": 0,
+          "index_skipped_files": 990,
+          "limited_files": 0,
+          "scanned_bytes": 57,
+          "searched_files": 991,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 21
+        },
+        "current/shipping.md": {
+          "complete": true,
+          "eligible_files": 6,
+          "failed_files": 0,
+          "index_skipped_files": 5,
+          "limited_files": 0,
+          "scanned_bytes": 16188,
+          "searched_files": 6,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 33
+        }
+      },
+      "originals_and_archive_intact": true
+    },
+    "embedded_fresh_connection_probes": {
+      "current_ja": {
+        "first": {
+          "elapsed_ns": 875084,
+          "request_io": {
+            "bytes": 103101,
+            "cache_hits": 1,
+            "calls": 7,
+            "chunks_decoded": 6,
+            "index_bytes": 102224,
+            "logical_scan_bytes": 64878,
+            "original_data_bytes": 877,
+            "raw_decoded_bytes": 64878,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 6
+          },
+          "index_validation_bytes": 48670,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "current/返品ポリシー.md",
+          "match": {
+            "end": 8114,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 8143,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "sha256": "c6b41a6f49a9fc58a94a7eac6779a95b9341bfc3cac6e7022657beb291aa0d4c"
+        },
+        "repeat": {
+          "elapsed_ns": 422583,
+          "request_io": {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16208,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          },
+          "index_validation_bytes": 0,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "current/返品ポリシー.md",
+          "match": {
+            "end": 8114,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 8143,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "sha256": "c6b41a6f49a9fc58a94a7eac6779a95b9341bfc3cac6e7022657beb291aa0d4c"
+        }
+      },
+      "current_en": {
+        "first": {
+          "elapsed_ns": 806291,
+          "request_io": {
+            "bytes": 103101,
+            "cache_hits": 1,
+            "calls": 7,
+            "chunks_decoded": 6,
+            "index_bytes": 102224,
+            "logical_scan_bytes": 64878,
+            "original_data_bytes": 877,
+            "raw_decoded_bytes": 64878,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 6
+          },
+          "index_validation_bytes": 48690,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "current/shipping.md",
+          "match": {
+            "end": 8109,
+            "start": 8094,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 8123,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9"
+        },
+        "repeat": {
+          "elapsed_ns": 417625,
+          "request_io": {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16188,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          },
+          "index_validation_bytes": 0,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "current/shipping.md",
+          "match": {
+            "end": 8109,
+            "start": 8094,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 8123,
+            "start": 8090,
+            "type": "byte_range"
+          },
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9"
+        }
+      },
+      "notes100": {
+        "first": {
+          "elapsed_ns": 869083,
+          "request_io": {
+            "bytes": 106874,
+            "cache_hits": 1,
+            "calls": 101,
+            "chunks_decoded": 100,
+            "index_bytes": 102224,
+            "logical_scan_bytes": 4650,
+            "original_data_bytes": 4650,
+            "raw_decoded_bytes": 4650,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 100
+          },
+          "index_validation_bytes": 4594,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "notes/batch-00/catalog-0099.py",
+          "match": {
+            "end": 55,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 55,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "sha256": "daa2b646ce37b81d280405d8e701c351f680ae90018167948fcae7e003204451"
+        },
+        "repeat": {
+          "elapsed_ns": 390584,
+          "request_io": {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 56,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          },
+          "index_validation_bytes": 0,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "notes/batch-00/catalog-0099.py",
+          "match": {
+            "end": 55,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 55,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "sha256": "daa2b646ce37b81d280405d8e701c351f680ae90018167948fcae7e003204451"
+        }
+      },
+      "notes991": {
+        "first": {
+          "elapsed_ns": 4149125,
+          "request_io": {
+            "bytes": 149309,
+            "cache_hits": 1,
+            "calls": 992,
+            "chunks_decoded": 991,
+            "index_bytes": 102224,
+            "logical_scan_bytes": 47085,
+            "original_data_bytes": 47085,
+            "raw_decoded_bytes": 47085,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 991
+          },
+          "index_validation_bytes": 47028,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "notes/batch-09/catalog-0989.py",
+          "match": {
+            "end": 56,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 56,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "sha256": "e615df72d32d80b473de7b838eef5a9f39bc5a2c0402cea1e9c50cc3518d2656"
+        },
+        "repeat": {
+          "elapsed_ns": 612500,
+          "request_io": {
+            "bytes": 0,
+            "cache_hits": 2,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 57,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          },
+          "index_validation_bytes": 0,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "notes/batch-09/catalog-0989.py",
+          "match": {
+            "end": 56,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 56,
+            "start": 35,
+            "type": "byte_range"
+          },
+          "sha256": "e615df72d32d80b473de7b838eef5a9f39bc5a2c0402cea1e9c50cc3518d2656"
+        }
+      }
+    },
+    "embedded_single_file_only": true
+  },
+  "logs": {
+    "codex": "codex-cli 0.177.4",
+    "fixture": {
+      "archive_sha256": "65665961a1a96d10002960ecf20772564fc963acd93d1f3e91976e4bd769c2bd",
+      "archive_bytes": 3445519,
+      "logical_bytes": 16777216,
+      "files": 128,
+      "truth": {
+        "logs16m": {
+          "query": "dispatch cutoff",
+          "match": [
+            130119,
+            130134
+          ],
+          "read": [
+            130115,
+            130148
+          ],
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9",
+          "prefix": "records",
+          "path": "records/log-127.txt",
+          "files": 128,
+          "bytes": 16777216
+        }
+      },
+      "scope": {
+        "records": [
+          128,
+          16777216
+        ]
+      },
+      "opening_io": {
+        "baseline": {
+          "bytes": 22897,
+          "cache_hits": 0,
+          "calls": 4,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        },
+        "indexed": {
+          "bytes": 548441,
+          "cache_hits": 0,
+          "calls": 6,
+          "chunks_decoded": 0,
+          "index_bytes": 525544,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 525544,
+          "unique_chunks_decoded": 0
+        }
+      },
+      "indexed_scope": {
+        "records/log-127.txt": {
+          "complete": true,
+          "eligible_files": 128,
+          "failed_files": 0,
+          "index_skipped_files": 127,
+          "limited_files": 0,
+          "scanned_bytes": 131072,
+          "searched_files": 128,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 33
+        }
+      },
+      "originals_and_archive_intact": true
+    },
+    "index_sha256": "c0e1b9351860cec25e28984a4ec736ddecefb8d8f056df34ffa7a0be74a0501f",
+    "blocks": 3,
+    "warmup_per_block": 3,
+    "timed_trials": 90,
+    "search_calls_per_trial": {
+      "logs16m": {
+        "embedded": 1,
+        "baseline": 1,
+        "indexed": 1
+      }
+    },
+    "mcp_request_io_unique": {
+      "logs16m": {
+        "baseline": [
+          {
+            "bytes": 3422622,
+            "cache_hits": 129,
+            "calls": 256,
+            "chunks_decoded": 256,
+            "index_bytes": 0,
+            "logical_scan_bytes": 16777216,
+            "original_data_bytes": 3422622,
+            "raw_decoded_bytes": 16777216,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 256
+          }
+        ],
+        "indexed": [
+          {
+            "bytes": 0,
+            "cache_hits": 3,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 131072,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ],
+        "embedded": [
+          {
+            "bytes": 0,
+            "cache_hits": 3,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 131072,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          }
+        ]
+      }
+    },
+    "samples_ns": {
+      "logs16m": {
+        "baseline": [
+          32630583,
+          32597959,
+          32582000,
+          32414167,
+          32217333,
+          32627459,
+          32205417,
+          32395208,
+          32348917,
+          32506167,
+          32724375,
+          32421333,
+          32223792,
+          32557708,
+          32476042,
+          31999958,
+          32119250,
+          32309542,
+          31969625,
+          32386208,
+          32281500,
+          32476916,
+          32614167,
+          32710750,
+          32516333,
+          32129542,
+          32409833,
+          32539333,
+          32350625,
+          32366792
+        ],
+        "indexed": [
+          698375,
+          773708,
+          676625,
+          796791,
+          729583,
+          598458,
+          722542,
+          668875,
+          765000,
+          560208,
+          808083,
+          584334,
+          770834,
+          773958,
+          591417,
+          701333,
+          702292,
+          764542,
+          738583,
+          613417,
+          811709,
+          799542,
+          809000,
+          779417,
+          973208,
+          593250,
+          711000,
+          633000,
+          652292,
+          536250
+        ],
+        "embedded": [
+          806625,
+          551250,
+          750875,
+          538792,
+          885375,
+          626167,
+          802708,
+          787708,
+          695958,
+          570542,
+          767208,
+          704334,
+          940625,
+          798417,
+          750916,
+          787500,
+          823125,
+          597167,
+          719625,
+          639584,
+          837709,
+          780459,
+          719541,
+          700083,
+          830333,
+          802875,
+          778500,
+          764125,
+          761750,
+          865041
+        ]
+      }
+    },
+    "summary_ms": {
+      "logs16m": {
+        "baseline": {
+          "n": 30,
+          "p50": 32.412,
+          "p95": 32.71075
+        },
+        "indexed": {
+          "n": 30,
+          "p50": 0.716771,
+          "p95": 0.811709
+        },
+        "embedded": {
+          "n": 30,
+          "p50": 0.7656665,
+          "p95": 0.885375
+        }
+      }
+    },
+    "embedded_fixture": {
+      "files": 128,
+      "logical_bytes": 16777216,
+      "truth": {
+        "logs16m": {
+          "query": "dispatch cutoff",
+          "match": [
+            130119,
+            130134
+          ],
+          "read": [
+            130115,
+            130148
+          ],
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9",
+          "prefix": "records",
+          "path": "records/log-127.txt",
+          "files": 128,
+          "bytes": 16777216
+        }
+      },
+      "scope": {
+        "records": [
+          128,
+          16777216
+        ]
+      },
+      "archive_sha256": "2aa8a51a9ce2bbb38176ae89acdbc549e817496b6f86e6e8d757d7bb6ed57fe7",
+      "archive_bytes": 3971063,
+      "index_bytes": 525480,
+      "growth_bytes": 525544,
+      "opening_io": {
+        "embedded": {
+          "bytes": 22961,
+          "cache_hits": 0,
+          "calls": 4,
+          "chunks_decoded": 0,
+          "index_bytes": 0,
+          "logical_scan_bytes": 0,
+          "original_data_bytes": 0,
+          "raw_decoded_bytes": 0,
+          "sidecar_index_bytes": 0,
+          "unique_chunks_decoded": 0
+        }
+      },
+      "input_archive_sha256": "65665961a1a96d10002960ecf20772564fc963acd93d1f3e91976e4bd769c2bd",
+      "receipt": {
+        "coverage": {
+          "excluded": 0,
+          "failed": 0,
+          "indexed": 128,
+          "known": true,
+          "limited": 0,
+          "segments": 0,
+          "selected": 128,
+          "total_files": 128,
+          "unsupported": 0,
+          "vector_rows": 0
+        },
+        "index_bytes": 525480,
+        "index_sha256": "506cdae10e4e4a899d6ce06492e7cbc8251b795e6d8ab383bddcb3a6035ce3fa",
+        "literal_only": true,
+        "logical_input_bytes": 16777216,
+        "schema_version": 1,
+        "storage": "embedded"
+      },
+      "indexed_scope": {
+        "records/log-127.txt": {
+          "complete": true,
+          "eligible_files": 128,
+          "failed_files": 0,
+          "index_skipped_files": 127,
+          "limited_files": 0,
+          "scanned_bytes": 131072,
+          "searched_files": 128,
+          "stopped_by": null,
+          "target_count_exact": true,
+          "unindexed_files": 0,
+          "unsupported_files": 0,
+          "verification_bytes": 33
+        }
+      },
+      "originals_and_archive_intact": true
+    },
+    "embedded_fresh_connection_probes": {
+      "logs16m": {
+        "first": {
+          "elapsed_ns": 50514292,
+          "request_io": {
+            "bytes": 3948102,
+            "cache_hits": 2,
+            "calls": 257,
+            "chunks_decoded": 256,
+            "index_bytes": 525480,
+            "logical_scan_bytes": 16777216,
+            "original_data_bytes": 3422622,
+            "raw_decoded_bytes": 16777216,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 256
+          },
+          "index_validation_bytes": 16646144,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "records/log-127.txt",
+          "match": {
+            "end": 130134,
+            "start": 130119,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 130148,
+            "start": 130115,
+            "type": "byte_range"
+          },
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9"
+        },
+        "repeat": {
+          "elapsed_ns": 819541,
+          "request_io": {
+            "bytes": 0,
+            "cache_hits": 3,
+            "calls": 0,
+            "chunks_decoded": 0,
+            "index_bytes": 0,
+            "logical_scan_bytes": 131072,
+            "original_data_bytes": 0,
+            "raw_decoded_bytes": 0,
+            "sidecar_index_bytes": 0,
+            "unique_chunks_decoded": 0
+          },
+          "index_validation_bytes": 0,
+          "route": [
+            "embedded_literal_index",
+            "literal_index_filter",
+            "bounded_original_literal",
+            "verify_original_range"
+          ],
+          "path": "records/log-127.txt",
+          "match": {
+            "end": 130134,
+            "start": 130119,
+            "type": "byte_range"
+          },
+          "quote": {
+            "end": 130148,
+            "start": 130115,
+            "type": "byte_range"
+          },
+          "sha256": "a94fc771a7fd96fd18d737542a2fc51841d4d2ec78cb332112a1d01bd65224a9"
+        }
+      }
+    },
+    "embedded_single_file_only": true
+  },
+  "timed_trials": 450,
+  "config_added_and_removed": true
+}

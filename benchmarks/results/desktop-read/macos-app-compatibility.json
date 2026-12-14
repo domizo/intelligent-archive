@@ -1,0 +1,42 @@
+{
+  "app_executable_sha256": "444be991bb57a5f804d56bdee9bba3969deaf1d869ee3b72a3c5b306b50dfbde",
+  "cli_sha256": "97ba093b6a9d6a5bea2fba5486dbfd552d511153e77cd831a12ed93a8ce5484c",
+  "build27_cli_sha256": "e457db536311a7b5d3d7614df8dca6e5bdea82accab494321473c9386fa63210",
+  "artifacts": {
+    "Basic-Indexed": {
+      "sha256": "f83e09dac347a33614e90d3184743ddc3d8b7bc21a5e27a754ede1c3d1870e18",
+      "bytes": 1208,
+      "profile": "Basic",
+      "indexed": true,
+      "full_verify_both": true,
+      "original_files_compared_both": 3,
+      "original_path_and_isolated_copy_identical": true
+    },
+    "Preview-Indexed": {
+      "sha256": "ef8b0345877ee5ce5ef3185a045fe46934c1fbe079e15ccc5a1dd0c77901020d",
+      "bytes": 1844,
+      "profile": "Preview",
+      "indexed": true,
+      "full_verify_both": true,
+      "original_files_compared_both": 3,
+      "original_path_and_isolated_copy_identical": true
+    },
+    "Basic-Plain": {
+      "sha256": "b92f7f799e6194833037785458342e0b4409e5ef5c7f9f0dc709961b6780d3b1",
+      "bytes": 821,
+      "profile": "Basic",
+      "indexed": false,
+      "full_verify_both": true,
+      "original_files_compared_both": 3
+    },
+    "Mixed-Indexed": {
+      "sha256": "265a27fad9b013f34751f496ea6374e01797c4e12f39a1da212d029eedc6053b",
+      "bytes": 1944,
+      "profile": "Basic",
+      "indexed": true,
+      "full_verify_both": true,
+      "original_files_compared_both": 4
+    }
+  },
+  "basic_same_as_post_pack_index": true
+}

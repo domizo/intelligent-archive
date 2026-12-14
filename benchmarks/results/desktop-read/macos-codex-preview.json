@@ -1,0 +1,235 @@
+{
+  "codex": "codex-cli 0.177.4",
+  "model_turns_started": 0,
+  "config_added_and_removed": true,
+  "authorized_archives": 1,
+  "archive_sha256": "ef8b0345877ee5ce5ef3185a045fe46934c1fbe079e15ccc5a1dd0c77901020d",
+  "cli_sha256": "97ba093b6a9d6a5bea2fba5486dbfd552d511153e77cd831a12ed93a8ce5484c",
+  "profile": "preview",
+  "opening_io": {
+    "bytes": 1209,
+    "cache_hits": 0,
+    "calls": 5,
+    "chunks_decoded": 0,
+    "index_bytes": 0,
+    "logical_scan_bytes": 0,
+    "original_data_bytes": 0,
+    "raw_decoded_bytes": 0,
+    "sidecar_index_bytes": 0,
+    "unique_chunks_decoded": 0
+  },
+  "searches": [
+    {
+      "query": "破損品の返品期限",
+      "repeat": false,
+      "path": "docs/returns.txt",
+      "match": {
+        "end": 37,
+        "start": 13,
+        "type": "byte_range"
+      },
+      "original": {
+        "byte_length": 56,
+        "locator": {
+          "end": 69,
+          "start": 13,
+          "type": "byte_range"
+        },
+        "sha256": "d9d6c37f0b619dfabe8e28d8b825097e3a5adf4196829112cb782083eda0958a",
+        "text": "破損品の返品期限は受領後14日以内です。"
+      },
+      "route": [
+        "embedded_literal_index",
+        "literal_index_filter",
+        "bounded_original_literal",
+        "verify_original_range"
+      ],
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 3,
+        "failed_files": 0,
+        "index_skipped_files": 2,
+        "index_validation_bytes": 86,
+        "limited_files": 0,
+        "scanned_bytes": 70,
+        "searched_files": 3,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 56
+      },
+      "request_io": {
+        "bytes": 479,
+        "cache_hits": 1,
+        "calls": 4,
+        "chunks_decoded": 3,
+        "index_bytes": 323,
+        "logical_scan_bytes": 156,
+        "original_data_bytes": 156,
+        "raw_decoded_bytes": 156,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 3
+      }
+    },
+    {
+      "query": "dispatch cutoff",
+      "repeat": false,
+      "path": "docs/shipping.txt",
+      "match": {
+        "end": 36,
+        "start": 21,
+        "type": "byte_range"
+      },
+      "original": {
+        "byte_length": 33,
+        "locator": {
+          "end": 50,
+          "start": 17,
+          "type": "byte_range"
+        },
+        "sha256": "4ccb4b2092f166b96780d5efb484004ca9df04e1d03ac2c97ed5078389584af1",
+        "text": "The dispatch cutoff is 17:30 JST."
+      },
+      "route": [
+        "embedded_literal_index",
+        "literal_index_filter",
+        "bounded_original_literal",
+        "verify_original_range"
+      ],
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 3,
+        "failed_files": 0,
+        "index_skipped_files": 2,
+        "index_validation_bytes": 70,
+        "limited_files": 0,
+        "scanned_bytes": 51,
+        "searched_files": 3,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 33
+      },
+      "request_io": {
+        "bytes": 0,
+        "cache_hits": 3,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 121,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    },
+    {
+      "query": "破損品の返品期限",
+      "repeat": true,
+      "path": "docs/returns.txt",
+      "match": {
+        "end": 37,
+        "start": 13,
+        "type": "byte_range"
+      },
+      "original": {
+        "byte_length": 56,
+        "locator": {
+          "end": 69,
+          "start": 13,
+          "type": "byte_range"
+        },
+        "sha256": "d9d6c37f0b619dfabe8e28d8b825097e3a5adf4196829112cb782083eda0958a",
+        "text": "破損品の返品期限は受領後14日以内です。"
+      },
+      "route": [
+        "embedded_literal_index",
+        "literal_index_filter",
+        "bounded_original_literal",
+        "verify_original_range"
+      ],
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 3,
+        "failed_files": 0,
+        "index_skipped_files": 2,
+        "index_validation_bytes": 0,
+        "limited_files": 0,
+        "scanned_bytes": 70,
+        "searched_files": 3,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 56
+      },
+      "request_io": {
+        "bytes": 0,
+        "cache_hits": 2,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 70,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    },
+    {
+      "query": "dispatch cutoff",
+      "repeat": true,
+      "path": "docs/shipping.txt",
+      "match": {
+        "end": 36,
+        "start": 21,
+        "type": "byte_range"
+      },
+      "original": {
+        "byte_length": 33,
+        "locator": {
+          "end": 50,
+          "start": 17,
+          "type": "byte_range"
+        },
+        "sha256": "4ccb4b2092f166b96780d5efb484004ca9df04e1d03ac2c97ed5078389584af1",
+        "text": "The dispatch cutoff is 17:30 JST."
+      },
+      "route": [
+        "embedded_literal_index",
+        "literal_index_filter",
+        "bounded_original_literal",
+        "verify_original_range"
+      ],
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 3,
+        "failed_files": 0,
+        "index_skipped_files": 2,
+        "index_validation_bytes": 0,
+        "limited_files": 0,
+        "scanned_bytes": 51,
+        "searched_files": 3,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 33
+      },
+      "request_io": {
+        "bytes": 0,
+        "cache_hits": 2,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 51,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    }
+  ]
+}

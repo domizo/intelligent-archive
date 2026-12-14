@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="474" viewBox="0 0 1060 474" lang="ja" role="img" aria-labelledby="title desc">
+<title id="title">Codexでの再検索と原本照合</title>
+<desc id="desc">同じ接続で同じ語を検索   ·   各30回の中央値   ·   Apple M3 Max</desc>
+<rect width="1060" height="474" rx="16" fill="#faf7f1"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Hiragino Sans, Noto Sans JP, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="36" y="51" text-anchor="start" font-size="31" font-weight="700" fill="#192f38">Codexでの再検索と原本照合</text>
+<text x="37" y="85" text-anchor="start" font-size="19" font-weight="400" fill="#48585f">同じ接続で同じ語を検索   ·   各30回の中央値   ·   Apple M3 Max</text>
+<text x="37" y="137" text-anchor="start" font-size="18" font-weight="600" fill="#465962">対象</text>
+<text x="407" y="137" text-anchor="end" font-size="18" font-weight="600" fill="#465962">索引なし</text>
+<text x="568" y="137" text-anchor="end" font-size="18" font-weight="600" fill="#465962">内蔵索引</text>
+<text x="610" y="137" text-anchor="start" font-size="18" font-weight="600" fill="#465962">所要時間の短縮率</text>
+<text x="1023" y="137" text-anchor="end" font-size="18" font-weight="600" fill="#465962">速度比</text>
+<path d="M36 155 H1024" stroke="#d6d4cc"/>
+<text x="37" y="193" text-anchor="start" font-size="20" font-weight="600" fill="#192f38">ログ128件・計16 MiB</text>
+<text x="407" y="193" text-anchor="end" font-size="21" font-weight="500" fill="#49585f">32.412 ms</text>
+<text x="568" y="193" text-anchor="end" font-size="21" font-weight="650" fill="#192f38">0.766 ms</text>
+<rect x="610" y="178" width="212" height="14" fill="#e4e1da"/>
+<rect x="610" y="178" width="206.992" height="14" fill="#376888"/>
+<text x="903" y="193" text-anchor="end" font-size="19" font-weight="500" fill="#375166">97.6%</text>
+<text x="1023" y="193" text-anchor="end" font-size="23" font-weight="700" fill="#214e69">42.33×</text>
+<path d="M36 215 H1024" stroke="#d6d4cc"/>
+<text x="37" y="253" text-anchor="start" font-size="20" font-weight="600" fill="#192f38">小ファイル991件</text>
+<text x="407" y="253" text-anchor="end" font-size="21" font-weight="500" fill="#49585f">4.961 ms</text>
+<text x="568" y="253" text-anchor="end" font-size="21" font-weight="650" fill="#192f38">0.441 ms</text>
+<rect x="610" y="238" width="212" height="14" fill="#e4e1da"/>
+<rect x="610" y="238" width="193.163" height="14" fill="#376888"/>
+<text x="903" y="253" text-anchor="end" font-size="19" font-weight="500" fill="#375166">91.1%</text>
+<text x="1023" y="253" text-anchor="end" font-size="23" font-weight="700" fill="#214e69">11.25×</text>
+<path d="M36 275 H1024" stroke="#d6d4cc"/>
+<text x="37" y="313" text-anchor="start" font-size="20" font-weight="600" fill="#192f38">小ファイル100件</text>
+<text x="407" y="313" text-anchor="end" font-size="21" font-weight="500" fill="#49585f">0.540 ms</text>
+<text x="568" y="313" text-anchor="end" font-size="21" font-weight="650" fill="#192f38">0.421 ms</text>
+<rect x="610" y="298" width="212" height="14" fill="#e4e1da"/>
+<rect x="610" y="298" width="46.854" height="14" fill="#376888"/>
+<text x="903" y="313" text-anchor="end" font-size="19" font-weight="500" fill="#375166">22.1%</text>
+<text x="1023" y="313" text-anchor="end" font-size="23" font-weight="700" fill="#214e69">1.28×</text>
+<path d="M36 335 H1024" stroke="#d6d4cc"/>
+<text x="37" y="373" text-anchor="start" font-size="20" font-weight="600" fill="#192f38">6件・英語で検索</text>
+<text x="407" y="373" text-anchor="end" font-size="21" font-weight="500" fill="#49585f">0.464 ms</text>
+<text x="568" y="373" text-anchor="end" font-size="21" font-weight="650" fill="#192f38">0.419 ms</text>
+<rect x="610" y="358" width="212" height="14" fill="#e4e1da"/>
+<rect x="610" y="358" width="20.218" height="14" fill="#376888"/>
+<text x="903" y="373" text-anchor="end" font-size="19" font-weight="500" fill="#375166">9.5%</text>
+<text x="1023" y="373" text-anchor="end" font-size="23" font-weight="700" fill="#214e69">1.11×</text>
+<path d="M36 395 H1024" stroke="#d6d4cc"/>
+<text x="37" y="433" text-anchor="start" font-size="20" font-weight="600" fill="#192f38">6件・日本語で検索</text>
+<text x="407" y="433" text-anchor="end" font-size="21" font-weight="500" fill="#49585f">0.462 ms</text>
+<text x="568" y="433" text-anchor="end" font-size="21" font-weight="650" fill="#192f38">0.450 ms</text>
+<rect x="610" y="418" width="212" height="14" fill="#e4e1da"/>
+<rect x="610" y="418" width="5.636" height="14" fill="#376888"/>
+<text x="903" y="433" text-anchor="end" font-size="19" font-weight="500" fill="#375166">2.7%</text>
+<text x="1023" y="433" text-anchor="end" font-size="23" font-weight="700" fill="#214e69">1.03×</text>
+</g>
+</svg>

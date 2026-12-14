@@ -1,0 +1,231 @@
+{
+  "cli_sha256": "8fbbd125603dacb5e9cc05852166b61e4539fe05806711fae4e433860ece84da",
+  "model_turns_started": 0,
+  "codex": "codex-cli 0.177.4",
+  "catalog": [
+    {
+      "query": "SCENARIO_NUMBER = 989",
+      "path": "notes/batch-09/catalog-0989.py",
+      "locator": {
+        "end": 56,
+        "start": 35,
+        "type": "byte_range"
+      },
+      "sha256": "e615df72d32d80b473de7b838eef5a9f39bc5a2c0402cea1e9c50cc3518d2656",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 991,
+        "failed_files": 0,
+        "index_skipped_files": 990,
+        "index_validation_bytes": 47028,
+        "limited_files": 0,
+        "scanned_bytes": 57,
+        "searched_files": 991,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 21
+      },
+      "request_io": {
+        "bytes": 149309,
+        "cache_hits": 1,
+        "calls": 992,
+        "chunks_decoded": 991,
+        "index_bytes": 102224,
+        "logical_scan_bytes": 47085,
+        "original_data_bytes": 47085,
+        "raw_decoded_bytes": 47085,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 991
+      }
+    },
+    {
+      "query": "SCENARIO_NUMBER = 984",
+      "path": "notes/batch-09/catalog-0984.py",
+      "locator": {
+        "end": 56,
+        "start": 35,
+        "type": "byte_range"
+      },
+      "sha256": "2176374513529b034394a0d7de2c1eb08dad733e60f92b26d7210a45b6f85057",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 991,
+        "failed_files": 0,
+        "index_skipped_files": 990,
+        "index_validation_bytes": 57,
+        "limited_files": 0,
+        "scanned_bytes": 57,
+        "searched_files": 991,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 21
+      },
+      "request_io": {
+        "bytes": 0,
+        "cache_hits": 3,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 114,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    },
+    {
+      "query": "SCENARIO_NUMBER = 949",
+      "path": "notes/batch-09/catalog-0949.py",
+      "locator": {
+        "end": 56,
+        "start": 35,
+        "type": "byte_range"
+      },
+      "sha256": "b55ef28c060e1055c45b38a816b4a9d0f42524d130714709e1c0d5c5be423097",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 991,
+        "failed_files": 0,
+        "index_skipped_files": 990,
+        "index_validation_bytes": 0,
+        "limited_files": 0,
+        "scanned_bytes": 57,
+        "searched_files": 991,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 21
+      },
+      "request_io": {
+        "bytes": 0,
+        "cache_hits": 2,
+        "calls": 0,
+        "chunks_decoded": 0,
+        "index_bytes": 0,
+        "logical_scan_bytes": 57,
+        "original_data_bytes": 0,
+        "raw_decoded_bytes": 0,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 0
+      }
+    }
+  ],
+  "logs": [
+    {
+      "query": "dispatch cutoff",
+      "path": "records/log-127.txt",
+      "locator": {
+        "end": 130134,
+        "start": 130119,
+        "type": "byte_range"
+      },
+      "sha256": "23bde54b6740ec33d330fb91df23e70db477a4178ee5d27c010dee90afd826ec",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 128,
+        "failed_files": 0,
+        "index_skipped_files": 127,
+        "index_validation_bytes": 16646144,
+        "limited_files": 0,
+        "scanned_bytes": 131072,
+        "searched_files": 128,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 15
+      },
+      "request_io": {
+        "bytes": 3948102,
+        "cache_hits": 2,
+        "calls": 257,
+        "chunks_decoded": 256,
+        "index_bytes": 525480,
+        "logical_scan_bytes": 16777216,
+        "original_data_bytes": 3422622,
+        "raw_decoded_bytes": 16777216,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 256
+      }
+    },
+    {
+      "query": "job=042 seq=0245",
+      "path": "records/log-042.txt",
+      "locator": {
+        "end": 31376,
+        "start": 31360,
+        "type": "byte_range"
+      },
+      "sha256": "8b7bc8b9b6b57fa4354dcf355e213fc102b0cf4ec396342b6546171f709b0b50",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 128,
+        "failed_files": 0,
+        "index_skipped_files": 118,
+        "index_validation_bytes": 131072,
+        "limited_files": 0,
+        "scanned_bytes": 1310720,
+        "searched_files": 128,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 16
+      },
+      "request_io": {
+        "bytes": 267548,
+        "cache_hits": 12,
+        "calls": 17,
+        "chunks_decoded": 17,
+        "index_bytes": 0,
+        "logical_scan_bytes": 1441792,
+        "original_data_bytes": 267548,
+        "raw_decoded_bytes": 1310720,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 17
+      }
+    },
+    {
+      "query": "job=073 seq=0057",
+      "path": "records/log-073.txt",
+      "locator": {
+        "end": 7312,
+        "start": 7296,
+        "type": "byte_range"
+      },
+      "sha256": "5a1417d08ca4d49ad4beca0c6c143255437cdac7bf014823ad1c5c21f9bf1f07",
+      "scope_coverage": {
+        "complete": true,
+        "eligible_files": 128,
+        "failed_files": 0,
+        "index_skipped_files": 118,
+        "index_validation_bytes": 0,
+        "limited_files": 0,
+        "scanned_bytes": 1310720,
+        "searched_files": 128,
+        "stopped_by": null,
+        "target_count_exact": true,
+        "unindexed_files": 0,
+        "unsupported_files": 0,
+        "verification_bytes": 16
+      },
+      "request_io": {
+        "bytes": 266934,
+        "cache_hits": 11,
+        "calls": 21,
+        "chunks_decoded": 21,
+        "index_bytes": 0,
+        "logical_scan_bytes": 1310720,
+        "original_data_bytes": 266934,
+        "raw_decoded_bytes": 1310720,
+        "sidecar_index_bytes": 0,
+        "unique_chunks_decoded": 21
+      }
+    }
+  ]
+}
