@@ -67,12 +67,12 @@ LLMがZstandard等の圧縮バイナリをそのまま言語として理解す�
 | §12 更新・暗号化 | 今回は変更しない。 |
 | §14 P0/P1で停止する指示 | 今回は安全性・互換性のCoreゲートを通過したうえで DA-0〜DA-4 を追加実装する。その他のフェーズ拡大はしない。 |
 
-フェーズ番号は既存 `docs/status.md` の記載と矛盾させない。既存P2/P3を一律に改名したり、macOS開発の成果を取り消したりしない。追加タスクIDは `DA-*` とし、元のR01〜R17とトレース可能にする。
+フェーズ番号はローカルの工程表 `docs/internal/status.md` と矛盾させない。既存P2/P3を一律に改名したり、macOS開発の成果を取り消したりしない。追加タスクIDは `DA-*` とし、元のR01〜R17とトレース可能にする。
 
 ### 2.1 実装前に必ず調査すること（DA-0）
 
 1. `git status --short`、現在のブランチ、差分、ローカル作業状態を確認する。ユーザーの未コミット変更を消さない。
-2. `AGENTS.md`、既存開発仕様、`spec/`、`docs/status.md`、Cargo workspace/lockfile、CI設定を確認する。
+2. `AGENTS.md`、既存開発仕様、`spec/`、`docs/status.md`、ローカルの工程表がある場合は `docs/internal/status.md`、Cargo workspace/lockfile、CI設定を確認する。
 3. 実際のReader/Writer、`ReadAt`、一覧、範囲読込、ハッシュ検証、キャッシュ、エラー型、既存MCP/検索機能を調べる。
 4. 現行バイナリの版、セクション登録、メタデータの正本、既存fixtureを把握する。前回の0.1案がそのまま実装されているとは仮定しない。
 5. 現在のテストを実行し、既存失敗と追加変更による失敗を区別する。Coreゲートが不足する場合は、直接アクセスに必要な安全性・可逆性・読込範囲の欠落を先に修正する。
@@ -594,7 +594,7 @@ MCPがないAIホストにはSDK/CLIアダプタで利用可能にする。既�
 
 既存構成に合わせて追加・更新し、同じ情報を複数の正本へ重複させない。
 
-- `docs/status.md`: DA要件、タスク、テスト結果、残件。
+- `docs/status.md`: 公開向けの実装・検証状況。ローカルの `docs/internal/status.md` でDA要件、タスク、詳細なテスト結果、残件を管理する。
 - `docs/decisions/`: 既存Readerの再利用、索引格納方式、予算、互換性、MCP契約のADR。
 - `spec/ai-access.md`: API/JSON Schema、locator、capability、エラー、coverage、バージョン契約。
 - `spec/ai-context.md`: 存在する場合は整合させる。原本・派生・出典・失効規約。

@@ -111,5 +111,5 @@ Windowsで作った8,443,851 Bの合成アーカイブで日本語全文検索�
 wheelは1,725,529 B、SHA-256は `e0b71009166c874510aa92f510fff99d347fbc64f441d575356e224e124d7833`。保管した証跡ZIPのSHA-256は `2677cfa9aaab9b432f52e20dba79c9159e9f3f1c0bdc8f6520b0d8fcb536a235`。リポジトリのルートで次を実行すると、保存済みの証跡だけで再照合できる。
 
 ```sh
-python3 tests/windows/check_sdk.py --evidence docs/evidence/phase4-python-windows-2026-12-08.zip
+python3 tests/windows/check_sdk.py --evidence docs/internal/evidence/phase4-python-windows-2026-12-08.zip
 ```

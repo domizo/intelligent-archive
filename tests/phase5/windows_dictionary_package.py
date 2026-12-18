@@ -49,7 +49,7 @@ def assert_unchanged_inputs(evidence):
 def pinned_payload(args):
     current = args.current.read_bytes()
     old = args.legacy.read_bytes()
-    expected = assert_unchanged_inputs(ROOT / "docs/evidence/phase5-dictionary-2026-12-08.zip")
+    expected = assert_unchanged_inputs(ROOT / "docs/internal/evidence/phase5-dictionary-2026-12-08.zip")
     assert sha256(current).hexdigest() == expected and sha256(old).hexdigest() == LEGACY_SHA256
     fixtures = ROOT / "fixtures"
     vector = fixtures / "dictionary-0.1.aiarc"

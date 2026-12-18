@@ -335,4 +335,4 @@ cargo +nightly fuzz run parse_archive -- -max_total_time=60 -max_len=16384 -rss_
 - [Development specification](../DEVELOPMENT_SPEC.en.md) and [format specification and reference fixtures](../spec/format-0.1.en.md)
 - [Architecture](architecture.en.md) and [design decisions](adr/README.en.md)
 - [Security and dependency audit](security.en.md) and [direct access benchmarks](ai-direct-access.en.md#performance)
-- Historical records in Japanese include [Phase 0](phase0.md), [Phase 1](phase1.md), [development status](status.md), [verification results](verification.md), [native Windows and NTFS procedures](windows-native.md), [archive exchange](windows.md), [Core CI reproduction](r06.md), and [benchmark reproduction](../benchmarks/README.md).
+- Historical records in Japanese include [Phase 0](phase0.md), [Phase 1](phase1.md), [development status](status.md), [verification results](verification.md), native Windows and NTFS procedures (local record), [archive exchange](windows.md), [Core CI reproduction](r06.md), and [benchmark reproduction](../benchmarks/README.md).

@@ -111,5 +111,5 @@ Seven Japanese full-text searches on a Windows-generated 8,443,851-byte syntheti
 The Windows wheel was 1,725,529 bytes with SHA-256 `e0b71009166c874510aa92f510fff99d347fbc64f441d575356e224e124d7833`. The retained evidence ZIP has SHA-256 `2677cfa9aaab9b432f52e20dba79c9159e9f3f1c0bdc8f6520b0d8fcb536a235`. Verify the retained local ZIP from the repository root.
 
 ```sh
-python3 tests/windows/check_sdk.py --evidence docs/evidence/phase4-python-windows-2026-12-08.zip
+python3 tests/windows/check_sdk.py --evidence docs/internal/evidence/phase4-python-windows-2026-12-08.zip
 ```

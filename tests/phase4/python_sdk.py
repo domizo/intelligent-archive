@@ -134,7 +134,7 @@ def check(cli, root, model_fixture=None):
 
     if model_fixture is None:
         model_fixture = root / "mac-vector.aiarc"
-        with zipfile.ZipFile(ROOT / "docs/evidence/phase3-local-2026-12-08.zip") as z:
+        with zipfile.ZipFile(ROOT / "docs/internal/evidence/phase3-local-2026-12-08.zip") as z:
             model_fixture.write_bytes(z.read("exchange/mac-english-vector.aiarc"))
     models = json.loads(local("models", "--json"))["models"]
     with ia.open(model_fixture) as vectors:

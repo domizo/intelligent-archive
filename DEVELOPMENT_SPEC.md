@@ -1,6 +1,6 @@
 # Intelligent Archive — 開発指示書
 
-既存BasicからのAI直接アクセスには[追加開発指示書](spec/Intelligent_Archive_AI_Direct_Access_Addendum.md)も適用する。追加タスクDA-0〜DA-4は§4・§6・§10を具体化し、既存のワイヤ形式を共用する。[工程表](docs/status.md#ai-direct-access)
+既存BasicからのAI直接アクセスには[追加開発指示書](spec/Intelligent_Archive_AI_Direct_Access_Addendum.md)も適用する。追加タスクDA-0〜DA-4は§4・§6・§10を具体化し、既存のワイヤ形式を共用する。[開発状況](docs/status.md#ai-direct-access)
 
 - 文書版: 1.0 / 2026-12-08
 - 対象: Codex および開発担当者
@@ -188,7 +188,7 @@ intelligent-archive/
 ├── rust-toolchain.toml
 ├── docs/
 │   ├── architecture.md
-│   ├── status.md                # 実装済み/未実装/課題/次の作業
+│   ├── status.md                # 公開向け実装・検証状況
 │   ├── decisions/               # ADR
 │   └── security.md
 ├── spec/
@@ -861,7 +861,7 @@ Fuzzは任意入力を安全に扱うための検証。パーサを直接呼ぶf
 - [ ] P1-09: P1性能再測定、PoCとの差・未達目標の整理
 - [ ] P1-10: 依存/セキュリティ点検、使用手順、成果報告・次フェーズの論点
 
-`docs/status.md`で完了チェックと対応コミット/ファイル/テストを追跡する。P2以降のタスクはP1報告後に別途細分化する。
+ローカル開発では `docs/internal/status.md` で完了チェックと対応コミット/ファイル/テストを追跡し、公開向けの実装・検証状況を `docs/status.md` にまとめる。P2以降のタスクはP1報告後に別途細分化する。
 
 ### 14.3 CI・品質ゲート
 

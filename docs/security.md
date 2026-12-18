@@ -20,7 +20,7 @@ Phase 3ではSQLiteの大きさ・スキーマ・処理量を制限し、原本d
 
 Cargo.lockの112パッケージ（プロジェクト3件を含む）を確認した。当初選んだlru 0.16.4にRustSecがメモリ安全性のアドバイザリを報告したため、修正版0.19.2に更新した。最終ロックに対する `cargo audit --deny warnings` は成功。ローカルDBのコミットは `3fb8d8a3cefedbe6f98a6ecea0b2af55080e800b`、照合時点の登録は1,627件。 [RustSec RUSTSEC-2026-0253](https://rustsec.org/advisories/RUSTSEC-2026-0253.html)
 
-`cargo deny check` のadvisories・bans・licenses・sourcesはすべて成功。io-lifetimes、windows-link、windows-sysに推移的な複数世代の警告がある。この時点で製品ライセンスは選定中で、後にMITを採用した。minicbor 2.3.1に限ってBlue Oak Model License 1.0.0を許可した。配布する場合は上流の通知条件を確認し、ライセンス文または指定リンクを添える。[製品ライセンスの決定](product-license-options.md)・[Blue Oak Model License](https://blueoakcouncil.org/license/1.0.0)
+`cargo deny check` のadvisories・bans・licenses・sourcesはすべて成功。io-lifetimes、windows-link、windows-sysに推移的な複数世代の警告がある。この時点で製品ライセンスは選定中で、後にMITを採用した。minicbor 2.3.1に限ってBlue Oak Model License 1.0.0を許可した。配布する場合は上流の通知条件を確認し、ライセンス文または指定リンクを添える。製品ライセンスの決定（内部保管）・[Blue Oak Model License](https://blueoakcouncil.org/license/1.0.0)
 
 主な採用版はfastcdc 3.2.1、blake3 1.8.9、zstd 0.13.6、zstd-sys 2.2.0（Zstd 1.6.0）、minicbor 2.3.1、cap-std / cap-fs-ext 4.0.3。利用可能なライセンスの式と選択肢は各crateの同梱マニフェスト、供給元とチェックサムはCargo.lockを参照。依存検査は公表済みデータとの照合であり、ネイティブコードの完全監査や、未発見の問題の不存在は保証しない。
 

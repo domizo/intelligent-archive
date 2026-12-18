@@ -18,7 +18,7 @@ from phase3_probe import matches_windows_test_address
 
 RUN = ROOT / "target/phase3"
 MAC_CLI = ROOT / "target/intelligence/release/aiarc"
-MAC_EVIDENCE = ROOT / "docs/evidence/phase3-local-2026-12-08.zip"
+MAC_EVIDENCE = ROOT / "docs/internal/evidence/phase3-local-2026-12-08.zip"
 MAC_EVIDENCE_SHA256 = "4fa20cb2b860ed9ac7be4ea5b187f729c0fec6d7320b423e849f1e63afb712f5"
 ARCHIVE = "mac-english-vector.aiarc"
 MODEL = "apple-word-en"

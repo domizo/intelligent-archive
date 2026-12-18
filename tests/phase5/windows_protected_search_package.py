@@ -20,7 +20,7 @@ from phase3_package import PYTHON_SHA, PYTHON_ZIP, embedded_python, write_kit  #
 TARGET = "x86_64-pc-windows-gnullvm"
 RUN = ROOT / "target/phase5-protected-search-native"
 BUILDS = ROOT / "target/phase5-closeout"
-EVIDENCE = ROOT / "docs/evidence/phase5-closeout-2026-12-09.zip"
+EVIDENCE = ROOT / "docs/internal/evidence/phase5-closeout-2026-12-09.zip"
 EVIDENCE_SHA = "10818e90a85dc8b85585a11ec0d71506d7fd8f8940d79ab36793be8b7d2426cf"
 KIT_NAME = "protected-search"
 PROBE = "windows_protected_search_probe.py"

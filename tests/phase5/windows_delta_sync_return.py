@@ -17,6 +17,16 @@ sys.path.insert(0, str(ROOT / "tests/windows"))
 from check_return import read_regular  # noqa: E402
 from phase3_probe import matches_windows_test_address  # noqa: E402
 
+
+def matches_kit_input(name, data, expected):
+    if data == expected:
+        return True
+    # Earlier fixed kits contain the original probe with a local test address.
+    # The developer's archived probe remains available for exact comparison.
+    original = ROOT / "docs/internal/originals/tests/windows/phase3_probe.py"
+    return name == "phase3_probe.py" and original.is_file() and data == read_regular(original, 128 << 10)
+
+
 ARCHIVE_BYTES = 4 << 20
 CONTROL_LIMITS = {"receipt.json": 128 << 10, "run.log": 128 << 10}
 BOOTSTRAP_LIMITS = {"macos.aiarc": ARCHIVE_BYTES, "manifest.json": 128 << 10,

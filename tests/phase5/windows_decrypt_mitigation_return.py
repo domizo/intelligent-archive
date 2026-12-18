@@ -10,7 +10,7 @@ import zipfile
 
 from windows_decrypt_mitigation_package import INPUTS, JOB, PYTHON_SHA, TARGET
 from windows_decrypt_mitigation_probe import CLI, INHERITED_ACL, PRIVATE_ACL, digest
-from windows_delta_sync_return import matches_windows_test_address, read_member, read_regular
+from windows_delta_sync_return import matches_kit_input, matches_windows_test_address, read_member, read_regular
 
 
 CORPUS = {
@@ -70,7 +70,7 @@ def verify_kit(raw, executable):
             data = read_member(bundle, entry, limit)
             assert digest(data) == hashes[name], f"kit hash differs: {name}"
             if name in expected:
-                assert data == expected[name], f"kit file differs from local build input: {name}"
+                assert matches_kit_input(name, data, expected[name]), f"kit file differs from local build input: {name}"
     return manifest
 
 

@@ -1,6 +1,6 @@
 # macOSアプリとQuick Lookの配布準備
 
-2026-12-09（JST）。`Intelligent Archive.app` 0.2.0（ビルド2）と同梱のQuick Look拡張を、macOS 26.6.2 arm64とXcode 27.2でReleaseアーカイブにした。対象はmacOS 14.0以上のApple Silicon。今回の署名はローカルのad hocで、Developer ID署名・公証と、署名後のFinder実機再検証は承認後に行う。[配布全体の準備](release-distribution-signing.md)
+2026-12-09（JST）。`Intelligent Archive.app` 0.2.0（ビルド2）と同梱のQuick Look拡張を、macOS 26.6.2 arm64とXcode 27.2でReleaseアーカイブにした。対象はmacOS 14.0以上のApple Silicon。今回の署名はローカルのad hocで、Developer ID署名・公証と、署名後のFinder実機再検証は承認後に行う。配布全体の準備（内部保管）
 
 ## 実機で確認した内容
 
@@ -55,7 +55,7 @@ ditto -c -k --keepParent --sequesterRsrc "$app" "$out/Local-Rehearsal.zip"
 
 ビルド済みの配布物はmacOSに絞る。Apple Silicon向けの `Intelligent Archive.app` 0.2.0（Quick Lookプレビューとサムネイルを同梱）と `aiarc` CLI 0.1.0を、新しいローカル作業領域に固定した。各実行ファイルのSHA-256を既存の証跡に照合し、アドホック署名とローカルパスの検出0件を確認した。CLIはAPFS上で復号中断後の残留0 B、再試行と原本照合、既存出力と競合時の保持を再確認した。
 
-アプリの最低ターゲットはmacOS 14.0、CLIのMach-Oの最低ターゲットはmacOS 11.0。この作業時点では仮IDを含む候補をmacOS 26.6.2 arm64で確認した。承認済みのIDで署名した履歴は下記に記載する。 [正式署名と公証の手順](release-distribution-signing.md)
+アプリの最低ターゲットはmacOS 14.0、CLIのMach-Oの最低ターゲットはmacOS 11.0。この作業時点では仮IDを含む候補をmacOS 26.6.2 arm64で確認した。承認済みのIDで署名した履歴は下記に記載する。 正式署名と公証の手順（内部保管）
 
 ## Developer ID署名済みのローカル候補
 
@@ -76,7 +76,7 @@ ditto -c -k --keepParent --sequesterRsrc "$app" "$out/Local-Rehearsal.zip"
 
 GUI版の正式配布形式は、署名・公証済みのDMGとする。DMGを開き、`Intelligent Archive.app` を「アプリケーション」へドラッグして一度起動する。更新時は旧版を終了し、同じ場所のアプリを新版で置き換えてから起動する。新版は起動時にmacOSのサービス一覧を再読み込みする。CLIは別のDMGで配布する。 [Finderでの操作手順](phase5-finder-service.md)・[Appleのサービス登録手順](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/SysServices/Articles/providing.html)
 
-GUI版DMGのルートに製品のMITライセンス `LICENSE`、依存ライセンス `Third-Party Licenses`、英語の `Getting Started.md`、日本語の `初回設定.md` を配置する。両ライセンスはインストール後もアプリの `Contents/Resources` で確認できる。書き出したClaude拡張には製品の `LICENSE` と、同梱CLIの依存ライセンス `licenses/` を収録する。CLI用DMGの手順では製品の `LICENSE` と全機能付きCLIの依存ライセンスを同梱する。[英語ガイド](macos-local-ai-setup.en.md)・[日本語ガイド](macos-local-ai-setup.md)・[配布の署名手順](release-distribution-signing.md#承認後のmacosアプリ手順)
+GUI版DMGのルートに製品のMITライセンス `LICENSE`、依存ライセンス `Third-Party Licenses`、英語の `Getting Started.md`、日本語の `初回設定.md` を配置する。両ライセンスはインストール後もアプリの `Contents/Resources` で確認できる。書き出したClaude拡張には製品の `LICENSE` と、同梱CLIの依存ライセンス `licenses/` を収録する。CLI用DMGの手順では製品の `LICENSE` と全機能付きCLIの依存ライセンスを同梱する。[英語ガイド](macos-local-ai-setup.en.md)・[日本語ガイド](macos-local-ai-setup.md)・配布の署名手順（内部保管）
 
 正式版は同じBundle ID `dev.domizo.intelligentarchive` と配布用のファイル名を使い、配布ビルドごとに `CFBundleVersion` を上げる。公開前に、公証済みDMGからの新規インストールと、同一IDの旧版を同じ場所で置き換える操作の両方を確認する。確認項目は通常のGatekeeper設定での起動、Finderの圧縮メニュー、`.aiarc` の関連付け、Quick Lookの表示とする。 [Appleのビルド番号仕様](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleversion)・[配布物の検証手順](https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution)
 
@@ -96,7 +96,7 @@ GUI版DMGのルートに製品のMITライセンス `LICENSE`、依存ライセ�
 
 Rustのfmt、Clippy、Releaseビルド、既定85件・全機能87件に合格。各テスト構成に既存の除外1件。署名分岐6件と依存ライセンス4件も合格し、`cargo deny` の4分類は合格、重複警告は既存の10件だった。
 
-この上書き検証では公証前のローカルDMGを使用した。公証とダウンロードした配布物のGatekeeper判定は次節に記録した。ビルド27でのモデル推論と外部AIクライアントの再設定はこの上書き試験の範囲外。別配布の単体CLI用DMGは別工程で扱う。[公証とGatekeeperの説明](https://support.apple.com/en-us/102445)・[公証手順](release-distribution-signing.md)
+この上書き検証では公証前のローカルDMGを使用した。公証とダウンロードした配布物のGatekeeper判定は次節に記録した。ビルド27でのモデル推論と外部AIクライアントの再設定はこの上書き試験の範囲外。別配布の単体CLI用DMGは別工程で扱う。[公証とGatekeeperの説明](https://support.apple.com/en-us/102445)・公証手順（内部保管）
 
 ## ビルド27の公証とGatekeeper検証
 

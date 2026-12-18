@@ -17,9 +17,9 @@ JOB = "windows-release-security-native"
 PROBE = "windows_release_security_probe.py"
 TARGET = "x86_64-pc-windows-gnullvm"
 WINDOWS_CLI_SHA = "cb675d6dbdd45d48800d1ed8db819c89adc556c75f2bf83bc2164f6a4ad26056"
-REVIEW_EVIDENCE = ROOT / "docs/evidence/release-security-review-2026-12-09.zip"
+REVIEW_EVIDENCE = ROOT / "docs/internal/evidence/release-security-review-2026-12-09.zip"
 REVIEW_SHA = "06fa3d7dcb57b41e76def0e13bd0e0169d998f53310843a75d474f4f95728ff0"
-FIXTURE_EVIDENCE = ROOT / "docs/evidence/phase5-protected-search-native-2026-12-09.zip"
+FIXTURE_EVIDENCE = ROOT / "docs/internal/evidence/phase5-protected-search-native-2026-12-09.zip"
 FIXTURE_EVIDENCE_SHA = "0905fb1eed6f7c9c6a3253e0be47bcc38d8f3db535d9e36871b0b5fa9e72d5a0"
 FIXTURE_HASHES = {
     "macos.sealed.aiarc": "39d895a8fef9360f7c9661738fb60d21efeb20addcaf6316f5f6257992a8c8f8",

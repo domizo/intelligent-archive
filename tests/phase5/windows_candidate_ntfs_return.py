@@ -19,7 +19,7 @@ from windows_candidate_ntfs_package import (
     frozen_candidate,
 )
 from windows_decrypt_interrupt_return import INHERITED_FILE_ACL, PRIVATE_DIRECTORY_ACL
-from windows_delta_sync_return import matches_windows_test_address, read_member, read_regular
+from windows_delta_sync_return import matches_kit_input, matches_windows_test_address, read_member, read_regular
 from windows_protected_search_return import HASH, PYTHON_MEMBER, QUERIES, ROOT, TARGET, digest
 from windows_release_security_return import (
     CHECKS as HISTORICAL_CHECKS,
@@ -90,7 +90,7 @@ def kit_files(raw, fixtures, frozen):
             data = read_member(bundle, entry, limit)
             assert digest(data) == hashes[name], f"kit SHA-256 differs: {name}"
             if name in expected:
-                assert data == expected[name], f"kit content differs from the fixed input: {name}"
+                assert matches_kit_input(name, data, expected[name]), f"kit content differs from the fixed input: {name}"
     return manifest, meta
 
 

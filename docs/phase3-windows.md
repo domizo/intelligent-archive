@@ -47,7 +47,7 @@ Windows APIでネイティブAMD64の実行（`IsWow64Process2`）、固定ド�
 保存した証跡をMacで再照合するには、プロジェクトのルートから次を実行する。
 
 ```sh
-python3 tests/windows/check_phase3.py --evidence docs/evidence/phase3-windows-2026-12-08.zip
+python3 tests/windows/check_phase3.py --evidence docs/internal/evidence/phase3-windows-2026-12-08.zip
 ```
 
 ## Windows実機での再実行

@@ -192,7 +192,7 @@ intelligent-archive/
 ├── rust-toolchain.toml
 ├── docs/
 │   ├── architecture.md
-│   ├── status.md                # Status, issues, and next tasks
+│   ├── status.md                # Public implementation and verification status
 │   ├── decisions/               # ADRs
 │   └── security.md
 ├── spec/
@@ -869,7 +869,7 @@ Codex tracks progress using these IDs.
 - [ ] P1-09: Remeasure P1 performance, compare it with the PoC, and document unmet targets.
 - [ ] P1-10: Review dependencies and security, document usage, report results, and list questions for the next phase.
 
-In the [project status (Japanese)](docs/status.md), track completion and the corresponding commits, files, and tests. Break down P2 and later tasks separately after reporting P1.
+Track completion and corresponding commits, files, and tests in the local internal status document at `docs/internal/status.md`. Summarize public implementation and verification status in the [project status (Japanese)](docs/status.md). Break down P2 and later tasks separately after reporting P1.
 
 ### 14.3 CI and quality gates
 

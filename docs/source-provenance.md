@@ -11,7 +11,7 @@ Intelligent Archive 0.2.0（ビルド27、Apple Silicon）の公証済みGUI版�
 
 ## ビルド内容の照合
 
-macOSのRust Coreは `aiarc-ffi` の既定構成、同梱CLIは `aiarc-cli` の `mcp` 機能でビルドする。署名と公証チケットは配布工程で付与するため、ソースからのローカルビルドでは実行コードを照合する。コンパイラが使うソースパスやツールチェーンの違いも再ビルド結果に影響する。[Coreのビルド設定](../script/build_macos_core.sh)・[CLIのビルド設定](../script/build_release_cli.py)・[署名と公証](release-distribution-signing.md)
+macOSのRust Coreは `aiarc-ffi` の既定構成、同梱CLIは `aiarc-cli` の `mcp` 機能でビルドする。署名と公証チケットは配布工程で付与するため、ソースからのローカルビルドでは実行コードを照合する。コンパイラが使うソースパスやツールチェーンの違いも再ビルド結果に影響する。[Coreのビルド設定](../script/build_macos_core.sh)・[CLIのビルド設定](../script/build_release_cli.py)・署名と公証（内部保管）
 
 公開用ソースから再ビルドし、アプリ、Quick Look拡張2本、XPC、MCP対応CLIの `__TEXT,__text` をビルド27と照合した。アプリとQuick Lookプレビュー拡張では、Swiftの生成コードにソースパス長に応じて変わる命令が各1個あった。コンパイラから見えるパス長をそろえたビルドで、この2点も一致した。
 

@@ -15,7 +15,7 @@ PYTHON_ZIP = "python-3.13.17-embed-amd64.zip"
 PYTHON_SHA = "9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38"
 FIXTURE_NAME = "mac-english-vector.aiarc"
 FIXTURE_SHA = "b0f5abd78b215eda7682e768cea8219f71a730915860956df3c04e100fc4a9a4"
-EVIDENCE = "docs/evidence/phase3-local-2026-12-08.zip"
+EVIDENCE = "docs/internal/evidence/phase3-local-2026-12-08.zip"
 
 
 def add_runtime_options(parser):

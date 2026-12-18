@@ -54,7 +54,7 @@ def load_json(data):
 
 
 def read_evidence(name, expected_hash, limit, entries):
-    raw = read_regular(ROOT / "docs/evidence" / name, limit)
+    raw = read_regular(ROOT / "docs/internal/evidence" / name, limit)
     assert digest(raw) == expected_hash, name
     with zipfile.ZipFile(io.BytesIO(raw)) as bundle:
         return {path: read_member(bundle, bundle.getinfo(path), maximum)

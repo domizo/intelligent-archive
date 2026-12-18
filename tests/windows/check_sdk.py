@@ -18,9 +18,9 @@ from phase3_package import PYTHON_SHA
 
 
 RUN = ROOT / "target/phase4-python"
-SDK_EVIDENCE = ROOT / "docs/evidence/phase4-python-2026-12-08.zip"
+SDK_EVIDENCE = ROOT / "docs/internal/evidence/phase4-python-2026-12-08.zip"
 SDK_EVIDENCE_SHA = "49ae3e47a170dc787fc1556874604f97f91f86680027c446a2586c1b65bc8035"
-EXCHANGE_EVIDENCE = ROOT / "docs/evidence/phase3-windows-2026-12-08.zip"
+EXCHANGE_EVIDENCE = ROOT / "docs/internal/evidence/phase3-windows-2026-12-08.zip"
 EXCHANGE_EVIDENCE_SHA = "72a16aa37273929cf02d0d5ca37d1acdf9efa4026d78fb74123ddbcf33f52857"
 TAG = "cp310-abi3-win_amd64"
 RETURN_LIMITS = {"receipt.json": 128 << 10, "run.log": 128 << 10}

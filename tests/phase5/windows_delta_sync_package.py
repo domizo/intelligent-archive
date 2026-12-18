@@ -17,7 +17,7 @@ from phase3_package import PYTHON_SHA, PYTHON_ZIP, embedded_python, write_kit  #
 
 DEFAULT_RUN = ROOT / "target/phase5-delta-sync-native"
 TARGET = "x86_64-pc-windows-gnullvm"
-EVIDENCE = ROOT / "docs/evidence/phase5-delta-sync-2026-12-08.zip"
+EVIDENCE = ROOT / "docs/internal/evidence/phase5-delta-sync-2026-12-08.zip"
 EVIDENCE_SHA256 = "f103a0fedda517ef74adbe7aa4e6e1e495bf02251c27f220df209e92a70a8fef"
 LEGACY_SHA256 = "1aa94e0b0961323b3692025ed901b1d3553c8291c4c004f1132ba37c2ee23250"
 HASH = re.compile(r"[0-9a-f]{64}\Z")

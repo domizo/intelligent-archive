@@ -2,7 +2,7 @@
 
 English · [日本語](macos-app-distribution.md)
 
-On December 9, 2026 (JST), a Release archive of `Intelligent Archive.app` 0.2.0 (build 2) and the bundled Quick Look extensions was built on macOS 26.6.2 arm64 with Xcode 27.2. The target was Apple Silicon with macOS 14.0 or later. This rehearsal used local ad hoc signing. Developer ID signing, notarization, and another Finder test with the signed app followed separate approval. [Distribution and signing preparation (Japanese)](release-distribution-signing.md)
+On December 9, 2026 (JST), a Release archive of `Intelligent Archive.app` 0.2.0 (build 2) and the bundled Quick Look extensions was built on macOS 26.6.2 arm64 with Xcode 27.2. The target was Apple Silicon with macOS 14.0 or later. This rehearsal used local ad hoc signing. Developer ID signing, notarization, and another Finder test with the signed app followed separate approval. Distribution and signing preparation (Japanese) (local record)
 
 ## Live verification results
 
@@ -57,7 +57,7 @@ ditto -c -k --keepParent --sequesterRsrc "$app" "$out/Local-Rehearsal.zip"
 
 Prebuilt distribution was scoped to macOS. A new local workspace held a fixed copy of `Intelligent Archive.app` 0.2.0 for Apple Silicon, including Quick Look preview and thumbnail extensions, and the `aiarc` CLI 0.1.0. The SHA-256 of each executable matched prior evidence. Ad hoc signatures passed verification and local path scans found zero matches. On APFS, the CLI was retested for zero bytes of plaintext remaining after interrupted decryption, byte-for-byte verification on retry, and preservation of existing or concurrently created output.
 
-The app targets macOS 14.0 at minimum. The CLI Mach-O targets macOS 11.0 at minimum. At this stage, the candidate with provisional identifiers was tested on macOS 26.6.2 arm64. The next section records signing with the approved identifiers. [Distribution signing and notarization procedure (Japanese)](release-distribution-signing.md)
+The app targets macOS 14.0 at minimum. The CLI Mach-O targets macOS 11.0 at minimum. At this stage, the candidate with provisional identifiers was tested on macOS 26.6.2 arm64. The next section records signing with the approved identifiers. Distribution signing and notarization procedure (Japanese) (local record)
 
 ## Local candidates signed with Developer ID
 
@@ -78,7 +78,7 @@ The SHA-256 checks matched for all 21 items in the candidates and evidence. At t
 
 The GUI distribution format is a signed and notarized DMG. Open it, drag `Intelligent Archive.app` to **Applications**, and launch it once. To update, quit the previous version, replace the app in the same location, and launch the new copy. The updated app reloads the macOS Services list at startup. The distribution plan calls for a separate CLI DMG. [Finder instructions](phase5-finder-service.en.md) · [Apple’s Services registration guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/SysServices/Articles/providing.html)
 
-The GUI DMG root includes the project’s MIT `LICENSE`, `Third-Party Licenses`, the English `Getting Started.md`, and the Japanese `初回設定.md`. Both license sets remain available in the installed app under `Contents/Resources`. The exported Claude extension contains the project’s `LICENSE` and a `licenses/` directory for the bundled CLI’s dependencies. The separate CLI DMG procedure includes the project’s `LICENSE` and dependency notices for the full-featured CLI. [English setup guide](macos-local-ai-setup.en.md) · [Japanese setup guide](macos-local-ai-setup.md) · [Distribution signing procedure (Japanese)](release-distribution-signing.md#承認後のmacosアプリ手順)
+The GUI DMG root includes the project’s MIT `LICENSE`, `Third-Party Licenses`, the English `Getting Started.md`, and the Japanese `初回設定.md`. Both license sets remain available in the installed app under `Contents/Resources`. The exported Claude extension contains the project’s `LICENSE` and a `licenses/` directory for the bundled CLI’s dependencies. The separate CLI DMG procedure includes the project’s `LICENSE` and dependency notices for the full-featured CLI. [English setup guide](macos-local-ai-setup.en.md) · [Japanese setup guide](macos-local-ai-setup.md) · Distribution signing procedure (Japanese) (local record)
 
 Use the bundle identifier `dev.domizo.intelligentarchive` and the distribution naming convention for subsequent releases. Increment `CFBundleVersion` for each distribution build. Before publishing, verify a fresh install from a notarized DMG and an in-place update of an older version with the same identifier. Check startup with standard Gatekeeper settings, the Finder compression action, the `.aiarc` file association, and Quick Look. [Apple’s bundle version specification](https://developer.apple.com/documentation/bundleresources/information-property-list/cfbundleversion) · [Apple’s distribution verification guide](https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution)
 
@@ -98,7 +98,7 @@ On December 9, 2026 (JST), Intelligent Archive 0.2.0 build 27 was created on mac
 
 Rust formatting, Clippy, and the Release build passed. There were 85 passing default tests and 87 all-feature tests, with one existing exclusion in each configuration. Six signing configuration checks and four dependency license checks passed. All four cargo-deny categories passed, with ten existing duplicate dependency warnings.
 
-This in-place update used the local DMG before notarization. The next section records notarization and Gatekeeper’s verdict for the downloaded artifact. Model inference and external AI client reconfiguration were outside the scope of this build 27 update test. The standalone CLI DMG was tracked separately. [Apple’s explanation of notarization and Gatekeeper](https://support.apple.com/en-us/102445) · [Notarization procedure (Japanese)](release-distribution-signing.md)
+This in-place update used the local DMG before notarization. The next section records notarization and Gatekeeper’s verdict for the downloaded artifact. Model inference and external AI client reconfiguration were outside the scope of this build 27 update test. The standalone CLI DMG was tracked separately. [Apple’s explanation of notarization and Gatekeeper](https://support.apple.com/en-us/102445) · Notarization procedure (Japanese) (local record)
 
 ## Build 27 notarization and Gatekeeper verification
 

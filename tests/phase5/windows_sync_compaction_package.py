@@ -17,7 +17,7 @@ from phase3_package import PYTHON_SHA, PYTHON_ZIP, embedded_python, write_kit  #
 
 TARGET = "x86_64-pc-windows-gnullvm"
 RUN = ROOT / "target/phase5-sync-compaction-native"
-EVIDENCE = ROOT / "docs/evidence/phase5-sync-compaction-2026-12-08.zip"
+EVIDENCE = ROOT / "docs/internal/evidence/phase5-sync-compaction-2026-12-08.zip"
 EVIDENCE_SHA = "ced2766175e9643345eceb4a63df12554bb2d2c11e2e902d772a1df926cbadc0"
 PREVIOUS_KIT = ROOT / "target/phase5-delta-sync-native/windows-kit/delta-sync-kit.zip"
 PREVIOUS_KIT_SHA = "2b72c1ccdec415ddb63754a3d0fbc4969648d37fb1559bc6a2e300ef7097c315"

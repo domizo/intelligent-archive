@@ -20,7 +20,7 @@ def main():
     parser.add_argument("--legacy", type=Path, default=ROOT / ".local-ia/native-kit/bin/aiarc.exe")
     parser.add_argument("--python", type=Path, default=ROOT / ".local-ia/r06/toolchain/downloads" / PYTHON_ZIP)
     args = parser.parse_args()
-    evidence = ROOT / "docs/evidence/phase5-protection-2026-12-08.zip"
+    evidence = ROOT / "docs/internal/evidence/phase5-protection-2026-12-08.zip"
     assert sha256(evidence.read_bytes()).hexdigest() == "abfd34740d354c1c068422f7f46ee50c3242afd496e10b6ce9fe8993d75f4573"
     with zipfile.ZipFile(evidence) as z:
         summary = json.loads(z.read("summary.json"))

@@ -11,7 +11,7 @@ from windows_dictionary_package import ROOT, dictionary_bytes
 from windows_dictionary_return import read_return_files
 
 
-EVIDENCE = ROOT / "docs/evidence/phase5-dictionary-native-2026-12-08.zip"
+EVIDENCE = ROOT / "docs/internal/evidence/phase5-dictionary-native-2026-12-08.zip"
 EVIDENCE_SHA256 = "1ac3165e209a90d1010976c93ff40609f465b9924daa7fa265a200150275ea5a"
 
 

@@ -340,6 +340,6 @@ cargo +nightly fuzz run parse_archive -- -max_total_time=60 -max_len=16384 -rss_
 - [アーキテクチャ](architecture.md)と[設計判断](adr/)
 - [Phase 0検証報告](phase0.md)・[Phase 1実装・検証報告](phase1.md)
 - [進捗・ゲート判定](status.md)、[テスト結果](verification.md)、[安全性・依存監査](security.md)
-- [ネイティブWindows・NTFSでの検証手順](windows-native.md)と[アーカイブ交換の実績](windows.md)
+- ネイティブWindows・NTFSでの検証手順（内部保管）と[アーカイブ交換の実績](windows.md)
 - [macOS・Linux・WindowsでCore CIを実行した記録と再現手順](r06.md)
 - [性能比較の実測値](benchmarks.md)・[ベンチマークの再実行方法](../benchmarks/README.md)

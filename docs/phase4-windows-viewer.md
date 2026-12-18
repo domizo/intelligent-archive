@@ -41,7 +41,7 @@ MacのRust workspaceはfmt、全featureのClippy、releaseビルドが成功し�
 保存済みの証跡は、Windowsに再接続せずに照合できる。
 
 ```sh
-python3 tests/windows/check_viewer.py --evidence docs/evidence/phase4-windows-viewer-2026-12-08.zip
+python3 tests/windows/check_viewer.py --evidence docs/internal/evidence/phase4-windows-viewer-2026-12-08.zip
 ```
 
 実機で新しく測るときはDLLをビルドし、MacのFinder試料と、前回のWindows SDK試験で使ったCPython 3.13.17 x64組み込み配布物を用意する。`python3 tests/windows/viewer_package.py` が入力ハッシュを検査して専用キットを作る。指定PCで `target/phase4-windows/windows-kit/START-VIEWER.cmd` を起動し、同じフォルダーに戻った結果ZIPを `python3 tests/windows/check_viewer.py <返却ZIP>` に渡す。[Finder試料の再生成手順](phase2.md#ビルド配置再検証)・[キット作成](../tests/windows/viewer_package.py)

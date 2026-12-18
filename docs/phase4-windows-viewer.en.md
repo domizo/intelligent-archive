@@ -41,7 +41,7 @@ The Mac workspace passed formatting, all-features Clippy, and the release build.
 Use the retained evidence ZIP to check the previous results without reconnecting to Windows. The ZIP is a local verification artifact.
 
 ```sh
-python3 tests/windows/check_viewer.py --evidence docs/evidence/phase4-windows-viewer-2026-12-08.zip
+python3 tests/windows/check_viewer.py --evidence docs/internal/evidence/phase4-windows-viewer-2026-12-08.zip
 ```
 
 For a new native run, build the DLL and prepare the Finder fixtures and the CPython 3.13.17 x64 embeddable distribution used in the SDK test. `python3 tests/windows/viewer_package.py` checks the input hashes and produces the test kit. On Windows, start `target/phase4-windows/windows-kit/START-VIEWER.cmd`, then pass the results ZIP from that folder to `python3 tests/windows/check_viewer.py`. [macOS fixture setup](phase2.en.md) · [Test kit builder](../tests/windows/viewer_package.py)

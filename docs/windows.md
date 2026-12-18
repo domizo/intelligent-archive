@@ -43,7 +43,7 @@ python3 tests/windows/check_return.py target/validation/windows-recheck/AIARC-ch
 python3 tests/windows/check_return.py --exchange-only target/validation/results.zip
 ```
 
-送付した初回キットは4,749,565バイト、SHA-256は `27ee3d24870eb020b7bdfb0f8ca3acf0c3d4d6132f055bea5158566090954cbd`。初回ZIPを `target/validation/first-run-kit/` に保存した。実行ファイルと交換用入力は両キットで同一。事前検査では再配置した5本のテストがWine上で24/24件成功した。Windows用の起動ファイルはZIPのSHA-256を確認し、専用の新規ディレクトリで検証を行う。 [セットアップと返却手順](windows-native.md)
+送付した初回キットは4,749,565バイト、SHA-256は `27ee3d24870eb020b7bdfb0f8ca3acf0c3d4d6132f055bea5158566090954cbd`。初回ZIPを `target/validation/first-run-kit/` に保存した。実行ファイルと交換用入力は両キットで同一。事前検査では再配置した5本のテストがWine上で24/24件成功した。Windows用の起動ファイルはZIPのSHA-256を確認し、専用の新規ディレクトリで検証を行う。 セットアップと返却手順（内部保管）
 
 ## クロスビルド
 
